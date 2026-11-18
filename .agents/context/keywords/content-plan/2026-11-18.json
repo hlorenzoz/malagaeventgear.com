@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-18",
+  "run": {
+    "status": "ok",
+    "reason": "Sin candidatos hoy: content-candidates devolvio 0 candidatos. Solo hay newFaqs sin asignar, que no son candidatos a decidir.",
+    "candidatesReviewed": 0,
+    "tier": { "level": 100, "value": 149.5, "export": "2026-09-29" }
+  },
+  "todo": [],
+  "items": []
+}
