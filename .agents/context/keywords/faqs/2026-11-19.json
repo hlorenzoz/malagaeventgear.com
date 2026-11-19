@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-19",
+  "run": {
+    "status": "ok",
+    "calls": [
+      { "tool": "google_suggestions", "args": "stage lighting for weddings, technical support for events (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "trending wedding rental ideas, audio visual rental for small businesses (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "audio visual rental for sports events, audio visual rental for trade shows (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "audio visual rental for training sessions, audio visual rental for virtual events (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "av equipment needed for a conference, destination wedding av costa del sol (en, es)", "outcome": "ok" }
+    ]
+  },
+  "seeds": [
+    "stage-lighting-for-weddings",
+    "technical-support-for-events",
+    "trending-wedding-rental-ideas",
+    "audio-visual-rental-for-small-businesses",
+    "audio-visual-rental-for-sports-events",
+    "audio-visual-rental-for-trade-shows",
+    "audio-visual-rental-for-training-sessions",
+    "audio-visual-rental-for-virtual-events",
+    "av-equipment-needed-for-a-conference",
+    "destination-wedding-av-costa-del-sol"
+  ],
+  "suggestions": [
+    { "seed": "stage-lighting-for-weddings", "phrase": "why is lighting important in theatre" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "why is lighting important in concerts" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "why do we light the stage and what do we use to light the stage" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "how much do stage lights cost" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "who do lighting designers work with" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "who event lights" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "who do lighting designers report to" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "when do lighting designers usually work" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "when lighting a stage what is most important" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "what are the lights on a stage called" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "what lighting do you need for wedding" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "how much are stage lights" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "how much does lighting cost for a wedding" },
+    { "seed": "stage-lighting-for-weddings", "phrase": "how does stage lighting work" },
+    { "seed": "technical-support-for-events", "phrase": "why technical support" },
+    { "seed": "technical-support-for-events", "phrase": "what is a support team" },
+    { "seed": "trending-wedding-rental-ideas", "phrase": "why have a wedding" },
+    { "seed": "audio-visual-rental-for-trade-shows", "phrase": "is audio visual a trade" },
+    { "seed": "audio-visual-rental-for-training-sessions", "phrase": "how much does it cost to rent a studio for music" },
+    { "seed": "av-equipment-needed-for-a-conference", "phrase": "what av equipment do i need for a conference" },
+    { "seed": "av-equipment-needed-for-a-conference", "phrase": "what equipment is needed" }
+  ]
+}
