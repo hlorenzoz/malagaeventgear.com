@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-22",
+  "run": {
+    "status": "ok",
+    "calls": [
+      { "tool": "google_suggestions", "args": "timeline for reserving wedding rentals, timing your wedding rental bookings (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "weather considerations for outdoor rentals, audio system calibration (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "audio video rental near me, audio visual hire near me (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "audio visual rental companies, audio visual rental company (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "audio visual rental for charity fundraisers, audio visual rental for conferences (en, es)", "outcome": "ok" }
+    ]
+  },
+  "seeds": [
+    "timeline-for-reserving-wedding-rentals",
+    "timing-your-wedding-rental-bookings",
+    "weather-considerations-for-outdoor-rentals",
+    "audio-system-calibration",
+    "audio-video-rental-near-me",
+    "audio-visual-hire-near-me",
+    "audio-visual-rental-companies",
+    "audio-visual-rental-company",
+    "audio-visual-rental-for-charity-fundraisers",
+    "audio-visual-rental-for-conferences"
+  ],
+  "suggestions": [
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "what time are weddings in spain" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "why do weddings take so long" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "who finalizes weddings" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "how long reception wedding" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "how long is a wedding from start to finish" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "how much wedding gift spain" },
+    { "seed": "timing-your-wedding-rental-bookings", "phrase": "what time are weddings in spain" },
+    { "seed": "timing-your-wedding-rental-bookings", "phrase": "what time do weddings usually start and end" },
+    { "seed": "timing-your-wedding-rental-bookings", "phrase": "how many hours to book wedding venue" },
+    { "seed": "timing-your-wedding-rental-bookings", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "weather-considerations-for-outdoor-rentals", "phrase": "are air tents good in wind" },
+    { "seed": "weather-considerations-for-outdoor-rentals", "phrase": "which weather conditions can be expected during summer over land in the centre of a cold air pool" },
+    { "seed": "audio-system-calibration", "phrase": "why is calibration necessary" },
+    { "seed": "audio-system-calibration", "phrase": "why calibration is important" },
+    { "seed": "audio-system-calibration", "phrase": "when to calibrate" },
+    { "seed": "audio-system-calibration", "phrase": "how to use adaptiq audio calibration system" },
+    { "seed": "audio-system-calibration", "phrase": "how to calibrate sound system" },
+    { "seed": "audio-system-calibration", "phrase": "how to calibrate speakers" },
+    { "seed": "audio-video-rental-near-me", "phrase": "what were the video rental stores" },
+    { "seed": "audio-video-rental-near-me", "phrase": "how much does it cost to rent a video camera" },
+    { "seed": "audio-video-rental-near-me", "phrase": "where to rent video equipment" },
+    { "seed": "audio-video-rental-near-me", "phrase": "is there a video rental store near me" },
+    { "seed": "audio-visual-hire-near-me", "phrase": "how much does it cost to hire a sound technician" },
+    { "seed": "audio-visual-hire-near-me", "phrase": "how much does it cost to hire a videographer" },
+    { "seed": "audio-visual-hire-near-me", "phrase": "how much is it to hire a videographer" },
+    { "seed": "audio-visual-rental-companies", "phrase": "what is an audiovisual platform" },
+    { "seed": "audio-visual-rental-companies", "phrase": "what is the largest audio visual rental company" },
+    { "seed": "audio-visual-rental-company", "phrase": "do rental cars have microphones" },
+    { "seed": "audio-visual-rental-company", "phrase": "do enterprise rentals have cameras" },
+    { "seed": "audio-visual-rental-company", "phrase": "what is the largest audio visual rental company" },
+    { "seed": "audio-visual-rental-company", "phrase": "how to start an audio visual company" },
+    { "seed": "audio-visual-rental-for-charity-fundraisers", "phrase": "how to fundraise for a short film" }
+  ]
+}
