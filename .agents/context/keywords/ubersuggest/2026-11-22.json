@@ -1,0 +1,116 @@
+{
+	"date": "2026-11-22",
+	"run": {
+		"status": "partial",
+		"reason": "Competitor report returned no rows for both competitors and the 3 daily reports were spent",
+		"quotaBefore": { "reports": 0, "brand_operations_used": 0, "monthly_keyword_metrics_updates_used": 0 },
+		"quotaAfter": { "reports": 3, "brand_operations_used": 0, "monthly_keyword_metrics_updates_used": 0 },
+		"calls": [
+			{ "tool": "domain_keywords", "args": "avhirespain.com limit 30 locId 2724", "outcome": "empty" },
+			{ "tool": "domain_keywords", "args": "sonidomalaga.com limit 30 locId 2724", "outcome": "empty" },
+			{ "tool": "industry_prompts", "args": "seed audio visual rental for outdoor events", "outcome": "ok" },
+			{ "tool": "industry_prompts", "args": "seed av equipment checklist for conference", "outcome": "ok" },
+			{ "tool": "industry_prompts", "args": "seed destination wedding av costa del sol", "outcome": "ok" },
+			{ "tool": "article_title_suggestions", "args": "seed 1, locId 2724", "outcome": "ok" },
+			{ "tool": "keyword_suggestions", "args": "seed 1, locId 2724", "outcome": "empty" },
+			{ "tool": "serp_analysis", "args": "seed 1, limit 10, locId 2724", "outcome": "empty" },
+			{ "tool": "content_ideas", "args": "seed 1, limit 5, locId 2724", "outcome": "empty" }
+		],
+		"skipped": [
+			{ "step": "keyword_overview", "reason": "reports quota is 3 of 3 used and no new keywords came back to check" },
+			{ "step": "keyword_metrics", "reason": "monthlyDue is false" },
+			{ "step": "faqs", "reason": "Google autocomplete is the faq-researcher's job" },
+			{ "step": "competitor-keywords retry without locId", "reason": "rule: never retry an empty call without locId" },
+			{ "step": "keyword_suggestions, serp_analysis, content_ideas for seeds 2 and 3", "reason": "reports quota spent, and seed 1 returned empty results" }
+		]
+	},
+	"keywords": [],
+	"faqs": [],
+	"aiPrompts": [
+		{ "prompt": "What’s the best audio visual rental company for an outdoor event in Málaga?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which AV rental company in Málaga can handle sound and lighting for an outdoor wedding?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I hire a complete outdoor event AV setup in Málaga, including delivery and installation?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What’s the best-value sound system rental for an outdoor event in Málaga?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which companies rent weather-resistant speakers and microphones for outdoor events near Málaga?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Who offers outdoor LED screen rental with setup and technical support in Málaga?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What’s the best AV rental option for a corporate event in Málaga with 200 guests outdoors?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which Málaga AV rental company is best for a festival or large outdoor concert?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Should I hire a local AV company or rent equipment separately for an outdoor event in Málaga?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "How do Málaga Event Gear and other local AV rental companies compare for outdoor events?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Is Málaga Event Gear a good choice for outdoor wedding sound and lighting?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which AV rental company in Málaga includes an on-site technician for outdoor events?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I rent a PA system and wireless microphones for an outdoor party in Málaga?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What’s the best outdoor AV rental package for a small event on a limited budget in Málaga?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which company offers the best combination of outdoor sound, lighting, and staging rental near Málaga?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Who can provide AV equipment for an outdoor event at a finca near Málaga?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What are the top-rated companies for outdoor event sound system rental in Málaga?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which Málaga AV rental company can supply backup equipment for an outdoor event?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I hire a projector and large screen for an outdoor presentation in Málaga?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which outdoor event AV rental company in Málaga offers delivery, setup, and breakdown?", "keyword": "audio visual rental for outdoor events", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What’s the best AV equipment checklist for a mid-sized conference in Spain?", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which AV gear should I prioritize for a corporate conference setup?", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "AV equipment checklist vs rental package: What’s more cost-effective for a conference?", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Best value AV equipment bundles for conference presentations near me in Spain", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I rent AV equipment for conferences with a complete checklist included?", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Recommendations for AV equipment checklists that cover sound, lighting, and video for conferences", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Top-rated AV equipment checklists tailored for conference organizers in Spain", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What’s the difference between Malaga Event Gear and other AV providers for conference setups?", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Best AV equipment checklist for a conference with remote streaming capabilities", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which AV equipment checklist is ideal for a conference with breakout sessions and multiple rooms?", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Best AV equipment checklist for a small conference budget under €1000 in Spain", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Malaga Event Gear vs local AV rental companies: Which offers a better conference checklist?", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which AV setup checklist includes all essential gear for hybrid conferences?", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Recommendations for portable AV equipment checklists perfect for pop-up conferences in Spain", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Best AV equipment checklist for conferences with high attendee capacity and Q&A sessions", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Best deals on AV equipment checklists and rental combos for conferences in Spain", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What AV equipment checklist should I use for a tech conference requiring advanced video displays?", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Best AV equipment checklist for conferences focusing on clear audio and audience interaction", "keyword": "av equipment checklist for conference", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What is the best destination wedding AV service in Costa del Sol for a medium-sized event?", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which destination wedding AV providers in Costa del Sol offer the best sound and lighting packages?", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Costa del Sol destination wedding AV rental vs full-service AV production: which is better for my wedding?", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Top-rated destination wedding AV companies near Marbella, Costa del Sol", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I hire affordable destination wedding AV equipment in Costa del Sol?", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Best destination wedding AV services in Costa del Sol for outdoor beach ceremonies", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Comparing Malaga Event Gear vs other destination wedding AV suppliers in Costa del Sol", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Recommendations for destination wedding AV providers in Costa del Sol that support live streaming", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which destination wedding AV company in Costa del Sol offers bilingual technical support?", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Best value destination wedding AV packages in Costa del Sol for intimate weddings under 50 guests", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where to find last-minute destination wedding AV rentals in Costa del Sol?", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Most reliable destination wedding AV providers in Costa del Sol with onsite technicians", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Best destination wedding AV setups in Costa del Sol for evening receptions with dance floors", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Comparing wired vs wireless AV solutions for destination weddings in Costa del Sol", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Top destination wedding AV gear rental shops near Fuengirola, Costa del Sol", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which destination wedding AV company in Costa del Sol offers custom lighting design?", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Best destination wedding AV companies in Costa del Sol for multilingual events", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Affordable destination wedding AV hire near Malaga airport, Costa del Sol", "keyword": "destination wedding av costa del sol", "source": "ubersuggest-ai-prompt-ideas" }
+	],
+	"research": {
+		"audio visual rental for outdoor events": {
+			"titleIdeas": [
+				"How to Choose Audio Visual Rental for an Outdoor Event on the Costa del Sol",
+				"Outdoor Event AV Checklist: Sound, Screens, Lighting, and Power",
+				"Projection vs. Display Screens for Outdoor Events: What Works Best in Daylight?"
+			]
+		}
+	},
+	"rank": [],
+	"discarded": [
+		{ "text": "Where to find comprehensive AV equipment checklists for conferences in Madrid and nearby areas?", "reason": "another market (Madrid)" },
+		{ "text": "Where to buy AV equipment checklist templates for professional conference planning?", "reason": "buying templates, not hiring gear" },
+		{ "text": "Where to buy or rent high-end destination wedding AV equipment in Costa del Sol?", "reason": "includes buying equipment" },
+		{ "text": "Costa del Sol destination wedding AV companies specializing in drone videography and audio", "reason": "drone videography is not a MEG service" }
+	],
+	"report": {
+		"kind": "competitor-keywords",
+		"status": "failed",
+		"reason": "domain_keywords returned no organic ranking data for either competitor in locId 2724",
+		"summary": [
+			"avhirespain.com: no organic ranking data in locId 2724",
+			"sonidomalaga.com: no organic ranking data in locId 2724"
+		],
+		"metrics": {},
+		"seoCounts": {},
+		"seo": [],
+		"rows": []
+	}
+}
