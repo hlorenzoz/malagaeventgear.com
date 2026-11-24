@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-24",
+  "run": {
+    "status": "ok",
+    "reason": "just content-candidates devolvio 0 candidatos (solo newFaqs sin cluster, no son candidatos). Tarea #T0002 sin descripcion, se deja sin prioridad.",
+    "candidatesReviewed": 0,
+    "tier": { "level": 100, "value": 149.5, "export": "2026-09-29" }
+  },
+  "items": []
+}
