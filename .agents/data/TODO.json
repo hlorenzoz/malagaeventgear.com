@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-19",
+  "updated": "2026-11-25",
   "tasks": [
     {
       "id": "#T0085",
@@ -48,6 +48,34 @@
         "- Respetar el cupo de posts nuevos por día y SDD para lo que no sea contenido.",
         "",
         "Entregable final: un documento de plan del clúster (keywords, estructura, enlaces, orden de publicación por tier) para aprobación del usuario, y después las tareas hijas en TODO.json. Esta tarea no escribe posts."
+      ]
+    },
+    {
+      "id": "#T0207",
+      "estado": "pendiente",
+      "prioridad": "alta",
+      "tipo": "contenido",
+      "titulo": "Post nuevo /blog/incentive-trip-event-planning/ (idea 2 de #T0035)",
+      "anotada": "2026-11-25",
+      "hecha": null,
+      "origen": "usuario",
+      "notas": [],
+      "descripcion": [
+        "Supporting post del silo event-technology-service, despues de awards-ceremony-production. Ver odd/tasks/content-batch-2026-11-25.md S4."
+      ]
+    },
+    {
+      "id": "#T0208",
+      "estado": "pendiente",
+      "prioridad": "alta",
+      "tipo": "contenido",
+      "titulo": "Post nuevo /blog/company-offsite-av-malaga/ (idea 11 de #T0035)",
+      "anotada": "2026-11-25",
+      "hecha": null,
+      "origen": "usuario",
+      "notas": [],
+      "descripcion": [
+        "Supporting post del silo event-technology-service, ultimo de la cadena. El pilar mueve su enlace aqui. Ver odd/tasks/content-batch-2026-11-25.md S5."
       ]
     },
     {
@@ -747,145 +775,6 @@
       ]
     },
     {
-      "id": "#T0175",
-      "estado": "pendiente",
-      "prioridad": "media",
-      "tipo": "keywords",
-      "titulo": "Recuperar \"av hire\": cayo de 4 a 53",
-      "anotada": "2026-11-02",
-      "hecha": null,
-      "origen": "ubersuggest (rank-tracking, rank/av-hire)",
-      "notas": [],
-      "descripcion": [
-        "Base: mejor posicion de los ultimos 90 dias.",
-        "Reporte rank-tracking de ubersuggest del 2026-11-02."
-      ]
-    },
-    {
-      "id": "#T0176",
-      "estado": "pendiente",
-      "prioridad": "media",
-      "tipo": "keywords",
-      "titulo": "Recuperar \"audiovisual rental\": cayo de 6 a 10",
-      "anotada": "2026-11-02",
-      "hecha": null,
-      "origen": "ubersuggest (rank-tracking, rank/audiovisual-rental)",
-      "notas": [],
-      "descripcion": [
-        "Base: mejor posicion de los ultimos 90 dias.",
-        "Reporte rank-tracking de ubersuggest del 2026-11-02."
-      ]
-    },
-    {
-      "id": "#T0177",
-      "estado": "pendiente",
-      "prioridad": "media",
-      "tipo": "keywords",
-      "titulo": "Recuperar \"event av spain\": dejo de rankear (era 7)",
-      "anotada": "2026-11-02",
-      "hecha": null,
-      "origen": "ubersuggest (rank-tracking, rank/event-av-spain)",
-      "notas": [],
-      "descripcion": [
-        "Base: mejor posicion de los ultimos 90 dias.",
-        "Reporte rank-tracking de ubersuggest del 2026-11-02."
-      ]
-    },
-    {
-      "id": "#T0178",
-      "estado": "pendiente",
-      "prioridad": "media",
-      "tipo": "keywords",
-      "titulo": "Recuperar \"sound equipment rental\": cayo de 8 a 14",
-      "anotada": "2026-11-02",
-      "hecha": null,
-      "origen": "ubersuggest (rank-tracking, rank/sound-equipment-rental)",
-      "notas": [],
-      "descripcion": [
-        "Base: mejor posicion de los ultimos 90 dias.",
-        "Reporte rank-tracking de ubersuggest del 2026-11-02."
-      ]
-    },
-    {
-      "id": "#T0156",
-      "estado": "pendiente",
-      "prioridad": "media",
-      "tipo": "keywords",
-      "titulo": "Recuperar \"speaker and microphone rental\": cayo de 1 a 7",
-      "anotada": "2026-10-26",
-      "hecha": null,
-      "origen": "ubersuggest (rank-tracking, rank/speaker-and-microphone-rental)",
-      "notas": [],
-      "descripcion": [
-        "Base: mejor posicion de los ultimos 90 dias.",
-        "Reporte rank-tracking de ubersuggest del 2026-10-26."
-      ]
-    },
-    {
-      "id": "#T0157",
-      "estado": "pendiente",
-      "prioridad": "media",
-      "tipo": "keywords",
-      "titulo": "Recuperar \"sound system rental for events\": dejo de rankear (era 12)",
-      "anotada": "2026-10-26",
-      "hecha": null,
-      "origen": "ubersuggest (rank-tracking, rank/sound-system-rental-for-events)",
-      "notas": [],
-      "descripcion": [
-        "Base: mejor posicion de los ultimos 90 dias.",
-        "Reporte rank-tracking de ubersuggest del 2026-10-26."
-      ]
-    },
-    {
-      "id": "#T0158",
-      "estado": "pendiente",
-      "prioridad": "media",
-      "tipo": "keywords",
-      "titulo": "Recuperar \"speaker rental\": cayo de 6 a 52",
-      "anotada": "2026-10-26",
-      "hecha": null,
-      "origen": "ubersuggest (rank-tracking, rank/speaker-rental)",
-      "notas": [],
-      "descripcion": [
-        "Base: mejor posicion de los ultimos 90 dias.",
-        "Reporte rank-tracking de ubersuggest del 2026-10-26."
-      ]
-    },
-    {
-      "id": "#T0161",
-      "estado": "pendiente",
-      "prioridad": "media",
-      "tipo": "keywords",
-      "titulo": "Recuperar \"rent tv screen\": cayo de 3 a 6",
-      "anotada": "2026-10-26",
-      "hecha": null,
-      "origen": "ubersuggest (rank-tracking, rank/rent-tv-screen)",
-      "notas": [],
-      "descripcion": [
-        "Base: mejor posicion de los ultimos 90 dias.",
-        "Reporte rank-tracking de ubersuggest del 2026-10-26."
-      ]
-    },
-    {
-      "id": "#T0125",
-      "estado": "pendiente",
-      "prioridad": "media",
-      "tipo": "keywords",
-      "titulo": "Recuperar \"malaga wedding packages all inclusive\": dejo de rankear (era 28)",
-      "anotada": "2026-10-12",
-      "hecha": null,
-      "origen": "ubersuggest (rank-tracking, rank/malaga-wedding-packages-all-inclusive)",
-      "notas": [
-        "commit del post en 13 idiomas: seccion H2 y FAQ con el vocabulario all inclusive que la reescritura de julio habia quitado. La caida que marca Ubersuggest NO esta confirmada: el export de GSC del 2026-10-13 es un total de 12 meses",
-        "sin serie por consulta",
-        "reabierta por ubersuggest el 2026-10-26"
-      ],
-      "descripcion": [
-        "Base: mejor posicion de los ultimos 90 dias.",
-        "Reporte rank-tracking de ubersuggest del 2026-10-12."
-      ]
-    },
-    {
       "id": "#T0110",
       "estado": "pendiente",
       "prioridad": "media",
@@ -1274,6 +1163,142 @@
       ]
     },
     {
+      "id": "#T0175",
+      "estado": "bloqueada",
+      "prioridad": "media",
+      "tipo": "keywords",
+      "titulo": "Recuperar \"av hire\": cayo de 4 a 53",
+      "anotada": "2026-11-02",
+      "hecha": null,
+      "origen": "ubersuggest (rank-tracking, rank/av-hire)",
+      "notas": [
+        "bloqueada hasta terminar las traducciones de todos los posts"
+      ],
+      "descripcion": [
+        "Base: mejor posicion de los ultimos 90 dias.",
+        "Reporte rank-tracking de ubersuggest del 2026-11-02."
+      ]
+    },
+    {
+      "id": "#T0176",
+      "estado": "bloqueada",
+      "prioridad": "media",
+      "tipo": "keywords",
+      "titulo": "Recuperar \"audiovisual rental\": cayo de 6 a 10",
+      "anotada": "2026-11-02",
+      "hecha": null,
+      "origen": "ubersuggest (rank-tracking, rank/audiovisual-rental)",
+      "notas": [
+        "bloqueada hasta terminar las traducciones de todos los posts"
+      ],
+      "descripcion": [
+        "Base: mejor posicion de los ultimos 90 dias.",
+        "Reporte rank-tracking de ubersuggest del 2026-11-02."
+      ]
+    },
+    {
+      "id": "#T0177",
+      "estado": "bloqueada",
+      "prioridad": "media",
+      "tipo": "keywords",
+      "titulo": "Recuperar \"event av spain\": dejo de rankear (era 7)",
+      "anotada": "2026-11-02",
+      "hecha": null,
+      "origen": "ubersuggest (rank-tracking, rank/event-av-spain)",
+      "notas": [
+        "bloqueada hasta terminar las traducciones de todos los posts"
+      ],
+      "descripcion": [
+        "Base: mejor posicion de los ultimos 90 dias.",
+        "Reporte rank-tracking de ubersuggest del 2026-11-02."
+      ]
+    },
+    {
+      "id": "#T0178",
+      "estado": "bloqueada",
+      "prioridad": "media",
+      "tipo": "keywords",
+      "titulo": "Recuperar \"sound equipment rental\": cayo de 8 a 14",
+      "anotada": "2026-11-02",
+      "hecha": null,
+      "origen": "ubersuggest (rank-tracking, rank/sound-equipment-rental)",
+      "notas": [
+        "bloqueada hasta terminar las traducciones de todos los posts"
+      ],
+      "descripcion": [
+        "Base: mejor posicion de los ultimos 90 dias.",
+        "Reporte rank-tracking de ubersuggest del 2026-11-02."
+      ]
+    },
+    {
+      "id": "#T0156",
+      "estado": "bloqueada",
+      "prioridad": "media",
+      "tipo": "keywords",
+      "titulo": "Recuperar \"speaker and microphone rental\": cayo de 1 a 7",
+      "anotada": "2026-10-26",
+      "hecha": null,
+      "origen": "ubersuggest (rank-tracking, rank/speaker-and-microphone-rental)",
+      "notas": [
+        "bloqueada hasta terminar las traducciones de todos los posts"
+      ],
+      "descripcion": [
+        "Base: mejor posicion de los ultimos 90 dias.",
+        "Reporte rank-tracking de ubersuggest del 2026-10-26."
+      ]
+    },
+    {
+      "id": "#T0157",
+      "estado": "bloqueada",
+      "prioridad": "media",
+      "tipo": "keywords",
+      "titulo": "Recuperar \"sound system rental for events\": dejo de rankear (era 12)",
+      "anotada": "2026-10-26",
+      "hecha": null,
+      "origen": "ubersuggest (rank-tracking, rank/sound-system-rental-for-events)",
+      "notas": [
+        "bloqueada hasta terminar las traducciones de todos los posts"
+      ],
+      "descripcion": [
+        "Base: mejor posicion de los ultimos 90 dias.",
+        "Reporte rank-tracking de ubersuggest del 2026-10-26."
+      ]
+    },
+    {
+      "id": "#T0158",
+      "estado": "bloqueada",
+      "prioridad": "media",
+      "tipo": "keywords",
+      "titulo": "Recuperar \"speaker rental\": cayo de 6 a 52",
+      "anotada": "2026-10-26",
+      "hecha": null,
+      "origen": "ubersuggest (rank-tracking, rank/speaker-rental)",
+      "notas": [
+        "bloqueada hasta terminar las traducciones de todos los posts"
+      ],
+      "descripcion": [
+        "Base: mejor posicion de los ultimos 90 dias.",
+        "Reporte rank-tracking de ubersuggest del 2026-10-26."
+      ]
+    },
+    {
+      "id": "#T0161",
+      "estado": "bloqueada",
+      "prioridad": "media",
+      "tipo": "keywords",
+      "titulo": "Recuperar \"rent tv screen\": cayo de 3 a 6",
+      "anotada": "2026-10-26",
+      "hecha": null,
+      "origen": "ubersuggest (rank-tracking, rank/rent-tv-screen)",
+      "notas": [
+        "bloqueada hasta terminar las traducciones de todos los posts"
+      ],
+      "descripcion": [
+        "Base: mejor posicion de los ultimos 90 dias.",
+        "Reporte rank-tracking de ubersuggest del 2026-10-26."
+      ]
+    },
+    {
       "id": "#T0152",
       "estado": "bloqueada",
       "prioridad": "media",
@@ -1293,6 +1318,26 @@
         "Keywords: led screen rental price, led screens rental (gsc pos 10 1 impr), sin volumen",
         "Por qué: Misma intención: precio de alquiler de pantallas LED. /blog/tv-screen-rental/ ya tiene los FAQs 'Do you rent an LED screen?' y la sección 'What We Don't Stock: LED Video Walls and Modular LED Panels', pero ningún FAQ responde al precio. Se añade un FAQ en ese post (no post nuevo, evita canibalizar).",
         "Cada cambio va en los 13 idiomas en el mismo cambio y mueve updatedDate."
+      ]
+    },
+    {
+      "id": "#T0125",
+      "estado": "bloqueada",
+      "prioridad": "media",
+      "tipo": "keywords",
+      "titulo": "Recuperar \"malaga wedding packages all inclusive\": dejo de rankear (era 28)",
+      "anotada": "2026-10-12",
+      "hecha": null,
+      "origen": "ubersuggest (rank-tracking, rank/malaga-wedding-packages-all-inclusive)",
+      "notas": [
+        "commit del post en 13 idiomas: seccion H2 y FAQ con el vocabulario all inclusive que la reescritura de julio habia quitado. La caida que marca Ubersuggest NO esta confirmada: el export de GSC del 2026-10-13 es un total de 12 meses",
+        "sin serie por consulta",
+        "reabierta por ubersuggest el 2026-10-26",
+        "bloqueada hasta terminar las traducciones de todos los posts"
+      ],
+      "descripcion": [
+        "Base: mejor posicion de los ultimos 90 dias.",
+        "Reporte rank-tracking de ubersuggest del 2026-10-12."
       ]
     },
     {
