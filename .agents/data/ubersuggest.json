@@ -1,7 +1,81 @@
 {
 	"version": 1,
-	"updated": "2026-11-24",
+	"updated": "2026-11-25",
 	"reports": [
+		{
+			"date": "2026-11-25",
+			"kind": "top-pages",
+			"status": "partial",
+			"reason": "traffic_value failed with HTTP 403 Insufficient scope. domain_top_pages returned a single page",
+			"calls": [
+				{
+					"tool": "user_limits",
+					"outcome": "ok"
+				},
+				{
+					"tool": "list_projects",
+					"outcome": "ok"
+				},
+				{
+					"tool": "domain_top_pages",
+					"outcome": "ok"
+				},
+				{
+					"tool": "domain_overview",
+					"outcome": "ok"
+				},
+				{
+					"tool": "traffic_value",
+					"outcome": "failed"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "article_title_suggestions",
+					"outcome": "ok"
+				},
+				{
+					"tool": "keyword_suggestions",
+					"outcome": "empty"
+				},
+				{
+					"tool": "serp_analysis",
+					"outcome": "empty"
+				},
+				{
+					"tool": "content_ideas",
+					"outcome": "empty"
+				},
+				{
+					"tool": "keyword_overview",
+					"outcome": "ok"
+				},
+				{
+					"tool": "user_limits",
+					"outcome": "ok"
+				}
+			],
+			"summary": [
+				"domain_overview: organic keywords 7, traffic 55, domainAuthority 2, backlinks 212, refDomains 160. Latest month 202610: searchTraffic 55, searchKw 7. Peak 202607: searchTraffic 535, searchKw 24.",
+				"domain_top_pages returned 1 page: /blog/audio-visual-rental-companies/ with traffic 0, backlinks 0.",
+				"Cost in reports: top-pages calls took reports from 0 to 1. traffic_value gave no data (403). The seed calls then took it to 2."
+			],
+			"findings": [],
+			"discovered": {
+				"keywords": 2,
+				"aiPrompts": 43
+			}
+		},
 		{
 			"date": "2026-11-24",
 			"kind": "backlinks",
