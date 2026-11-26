@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-25",
+  "taskId": "#T0207",
+  "slug": "incentive-trip-event-planning",
+  "searchTerm": "incentive trip event planning",
+  "status": "partial",
+  "reason": "Google position 3 (travelperk.com) redirected to another host and was not followed, so position 4 was read instead. Pages read were positions 1, 2 and 4. Search tool did not confirm localization.",
+  "serp": {
+    "query": "incentive trip event planning",
+    "localized": false,
+    "results": [
+      { "rank": 1, "url": "https://blog.webex.com/event-management/how-to-plan-incentive-events-that-wow/", "title": "How to plan incentive events that wow" },
+      { "rank": 2, "url": "https://www.cvent.com/en/blog/hospitality/incentive-travel", "title": "Incentive travel" },
+      { "rank": 3, "url": "https://www.eventmobi.com/blog/how-to-design-incentive-trips-top-performers/", "title": "How to design incentive trips for top performers" }
+    ]
+  },
+  "terms": [
+    { "term": "incentive trip", "kind": "entity", "seenIn": 3 },
+    { "term": "incentive program", "kind": "entity", "seenIn": 2 },
+    { "term": "team building", "kind": "entity", "seenIn": 2 },
+    { "term": "networking", "kind": "related", "seenIn": 2 },
+    { "term": "recognition", "kind": "related", "seenIn": 2 },
+    { "term": "qualifying performance goals", "kind": "related", "seenIn": 2 },
+    { "term": "all-expenses-paid trip", "kind": "related", "seenIn": 2 },
+    { "term": "event agenda", "kind": "related", "seenIn": 2 },
+    { "term": "hotel booking", "kind": "related", "seenIn": 2 },
+    { "term": "transportation", "kind": "related", "seenIn": 2 },
+    { "term": "registration", "kind": "related", "seenIn": 2 },
+    { "term": "destination selection", "kind": "related", "seenIn": 2 },
+    { "term": "excursion", "kind": "entity", "seenIn": 2 },
+    { "term": "budget", "kind": "related", "seenIn": 2 },
+    { "term": "gala dinner", "kind": "entity", "seenIn": 1 },
+    { "term": "trip itinerary", "kind": "related", "seenIn": 1 },
+    { "term": "return on investment", "kind": "related", "seenIn": 1 },
+    { "term": "top performers", "kind": "related", "seenIn": 1 },
+    { "term": "duty of care", "kind": "related", "seenIn": 1 },
+    { "term": "contingency planning", "kind": "related", "seenIn": 1 },
+    { "term": "portable microphone packs", "kind": "entity", "seenIn": 1 },
+    { "term": "audio announcements", "kind": "related", "seenIn": 1 },
+    { "term": "live polling", "kind": "related", "seenIn": 1 },
+    { "term": "What does incentive travel mean?", "kind": "question", "seenIn": 1 },
+    { "term": "Should I hire a professional incentive planner?", "kind": "question", "seenIn": 1 }
+  ],
+  "discarded": [
+    { "term": "casino outing", "reason": "activity of another market, no fit" },
+    { "term": "theme park day trip", "reason": "no fit with event AV" },
+    { "term": "charter cruise ship", "reason": "no fit with event AV" },
+    { "term": "professional sporting event box seats", "reason": "US market activity" },
+    { "term": "interactive leaderboard", "reason": "HR software, not event logistics" },
+    { "term": "tiered sponsorship packages", "reason": "provider specific marketing" }
+  ]
+}

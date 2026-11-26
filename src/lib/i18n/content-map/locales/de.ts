@@ -529,6 +529,16 @@ export default {
 			slug: 'hotel-av-oder-unabhaengiger-av-anbieter-malaga',
 			keyword: 'Hotel-AV oder unabhängiger AV-Anbieter in Malaga',
 			status: 'propuesta'
+		},
+		'incentive-trip-event-planning': {
+			slug: 'incentive-reise-malaga-planen',
+			keyword: 'Incentive-Reise nach Malaga',
+			status: 'propuesta'
+		},
+		'company-offsite-av-malaga': {
+			slug: 'av-technik-firmenoffsite-malaga',
+			keyword: 'AV-Technik für ein Firmenoffsite in Malaga',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

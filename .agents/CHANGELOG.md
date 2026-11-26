@@ -7,6 +7,15 @@ This project adheres to [Semantic Versioning](https://semver.org/) and follows [
 
 ## [Unreleased]
 
+### Added (blog): incentive-trip-event-planning y company-offsite-av-malaga (2026-11-26)
+- Lote `odd/tasks/content-batch-2026-11-25.md`, tareas #T0207 y #T0208 (ideas 2 y 11 de #T0035). Posts de soporte del silo event-technology-service, en ingles y 12 idiomas.
+- Cadena: awards-ceremony-production <-> incentive-trip-event-planning <-> company-offsite-av-malaga. El pilar mueve su unico enlace al silo a company-offsite-av-malaga.
+- Terminos del SERP en `.agents/context/keywords/nlp-terms/2026-11-25-T0207.json` y `...-T0208.json`.
+- Corregido antes de traducir: el tecnico es opcional en el Basic MICE Pack, el MICE Pack trae pantalla LED (no "suma" a lo del Basic), y lo que no es inventario propio lleva la formula de proveedores.
+
+### Changed (home): H2 "What do we offer?" y marcas reales en "Available Categories" (2026-11-26)
+- Tareas #T0101 y #T0102, en los 13 idiomas. Marcas y modelos tomados de packages.ts y del CSV de inventario 2026.09.26, sin traducir. Fechas de la home movidas en cada idioma.
+
 ### Changed (blog): sound-system-rental, H3 "Audio Equipment Rental: Speakers, Mixers and Microphones" (2026-11-17)
 - Tarea T0205, origen: plan de contenido diario 2026-11-17 (keywords audio equipment rental / audio system rental, google-ads 320/mes, GSC pos 19).
 - Nuevo H3 bajo "What's Included in a Sound System Rental", antes de "Sound and Light Rental in One Package", con su bullet en el Table of Contents. Solo hechos del CSV 2026.09.26 y del propio post, sin enlaces nuevos salvo /contact/.

@@ -2023,6 +2023,24 @@
       "answer": "PA sound for up to 80 guests, fairy light ambient lighting, wireless microphones, transport, setup and a live technician. See our audio visual rental for weddings guide for the full breakdown."
     }
   ],
+  "incentive-trip-event-planning": [
+    {
+      "question": "How far in advance should I plan an incentive trip?",
+      "answer": "As general advice, start as soon as the goal, the dates and the headcount are settled, and book the hotel rooms and the main venues first, because they have the fewest alternatives. For the audiovisual side we need at least 24 hours of notice, but a confirmed date with us is the safest way to make sure the equipment and the technician are free on your days."
+    },
+    {
+      "question": "Do you book the hotel rooms for an incentive group?",
+      "answer": "No, lodging is not our service. For group hotel bookings we work with our partner Top Group Express, a booking hub for group hotel stays whose service is for travel professionals such as travel agencies, DMCs and tour operators. We take care of the sound and the screens."
+    },
+    {
+      "question": "Which package suits an incentive group?",
+      "answer": "It depends on the size of each event. The Basic MICE Pack, at 295 euros ex VAT, covers a session of up to 40 guests with a projector, a screen and a gooseneck microphone. The MICE Pack, at 490 euros ex VAT, covers up to 120 guests and includes a technician. Send us the agenda and we match each event to a package."
+    },
+    {
+      "question": "Can you provide interpretation or live polling for the business session?",
+      "answer": "Not from our own inventory. Simultaneous interpretation and voting systems are arranged through a subcontracted partner for corporate and congress grade events. Contact us with the languages, the number of delegates and the format of the session, and we coordinate it with the partner."
+    }
+  ],
   "audio-visual-rental-for-remote-presentations": [
     {
       "question": "What equipment do I need for a remote presentation?",
@@ -2547,6 +2565,28 @@
     {
       "question": "Can you supply a large LED screen for an outdoor event?",
       "answer": "A large outdoor LED screen, such as a modular LED wall or a mobile LED screen, is not in our own inventory. For pictures we own projection screens and projectors, and one 60 inch LED display panel on a stand in the MICE Pack. That panel is a single flat screen, not a wall. We do not publish an outdoor rating for it, so our guidance for it is indoor venues. If your event needs something bigger, tell us the size, where it goes and the hours of the event, and we look for a solution with our suppliers, if there is one. Direct sun, which affects how bright the picture looks, and the power available at the venue shape what is possible."
+    }
+  ],
+  "company-offsite-av-malaga": [
+    {
+      "question": "What AV equipment do I need for a company offsite?",
+      "answer": "For the main session, a sound system, a wireless handheld microphone and a gooseneck microphone for the speaker, and a projector with a screen or a display for the slides. For the dinner, background music, a microphone for speeches and some light. The MICE Pack covers a plenary of up to 120 guests with a 60 inch LED display, both microphones and a technician for up to 6 hours, and the Eco Pack suits a dinner of up to 50."
+    },
+    {
+      "question": "Can you set up sound in a villa or finca with no equipment of its own?",
+      "answer": "Yes. We bring the speakers, the microphones, the cables and the stands, install them in the spaces you use and test them before the first session. Tell us where the power points are and how a van reaches the rooms, and we plan the setup around it."
+    },
+    {
+      "question": "Can we use a projector outside on the terrace?",
+      "answer": "In practice, only after dark. A projected image is very hard to read outdoors in daylight, even with a 5000 lumen projector, so plan daytime slides indoors. Speakers and microphones work outdoors on flat, firm ground, with a covered plan B in case of rain."
+    },
+    {
+      "question": "Do you provide video conferencing or live streaming for remote colleagues?",
+      "answer": "Not from our own inventory: cameras, live streaming and video conferencing equipment are not part of it, and the Wi-Fi belongs to the venue. Tell us what your hybrid session needs and we look for a solution with our suppliers, if there is one. We do not promise availability or a price until we have checked."
+    },
+    {
+      "question": "What if the venue has little power or none outdoors?",
+      "answer": "Tell us where the power points are and we plan the cable runs with our own extension cables. A generator is not in our own inventory: if a space has no power at all, tell us early and we look for a solution with our suppliers, if there is one. Our battery powered uplights need no socket nearby, but we have not confirmed a weather rating for them, so using them outdoors depends on the conditions and on shelter."
     }
   ],
   "audio-visual-rental-for-small-businesses": [

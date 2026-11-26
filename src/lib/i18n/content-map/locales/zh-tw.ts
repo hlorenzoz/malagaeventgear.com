@@ -493,6 +493,16 @@ export default {
 			slug: '飯店自有影音還是獨立影音供應商',
 			keyword: '馬拉加 飯店自有影音還是獨立影音供應商',
 			status: 'propuesta'
+		},
+		'incentive-trip-event-planning': {
+			slug: '馬拉加獎勵旅遊活動規劃',
+			keyword: '馬拉加獎勵旅遊活動規劃',
+			status: 'propuesta'
+		},
+		'company-offsite-av-malaga': {
+			slug: '馬拉加公司外出會議影音租賃',
+			keyword: '馬拉加公司外出會議影音租賃',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

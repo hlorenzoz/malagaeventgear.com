@@ -553,6 +553,16 @@ export default {
 			slug: 'audiovisuel-hotel-ou-prestataire-independant-malaga',
 			keyword: "audiovisuel de l'hôtel ou prestataire indépendant à Malaga",
 			status: 'propuesta'
+		},
+		'incentive-trip-event-planning': {
+			slug: 'organiser-voyage-incentive-malaga',
+			keyword: 'organiser un voyage incentive à Malaga',
+			status: 'propuesta'
+		},
+		'company-offsite-av-malaga': {
+			slug: 'audiovisuel-seminaire-au-vert-malaga',
+			keyword: 'audiovisuel pour un séminaire au vert à Malaga',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

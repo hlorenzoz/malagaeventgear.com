@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-25",
+  "taskId": "#T0208",
+  "slug": "company-offsite-av-malaga",
+  "searchTerm": "company offsite av malaga",
+  "status": "partial",
+  "reason": "The query company offsite av returned mostly university campus AV pages (another sense), skipped. Pages read come from two related searches: company offsite malaga and company offsite AV equipment checklist retreat venue. Search tool did not confirm localization.",
+  "serp": {
+    "query": "company offsite av",
+    "localized": false,
+    "results": [
+      { "rank": 1, "url": "https://convene.com/catalyst/meeting-planners-venue-av-checklist/", "title": "Meeting Planners Venue AV and IT Checklist" },
+      { "rank": 2, "url": "https://www.cvent.com/en/blog/destinations/how-to-plan-team-offsite", "title": "How to plan a team offsite" },
+      { "rank": 3, "url": "https://www.naboo.app/en-gb/corporate-retreats/malaga", "title": "Your next corporate retreat in Malaga, made simple" }
+    ]
+  },
+  "terms": [
+    { "term": "microphones", "kind": "entity", "seenIn": 3 },
+    { "term": "display screen", "kind": "entity", "seenIn": 3 },
+    { "term": "leadership offsite", "kind": "entity", "seenIn": 2 },
+    { "term": "sales kickoff", "kind": "entity", "seenIn": 2 },
+    { "term": "all-hands", "kind": "entity", "seenIn": 2 },
+    { "term": "team building", "kind": "entity", "seenIn": 2 },
+    { "term": "hybrid event", "kind": "related", "seenIn": 2 },
+    { "term": "Wi-Fi", "kind": "related", "seenIn": 2 },
+    { "term": "recording", "kind": "related", "seenIn": 2 },
+    { "term": "breakout rooms", "kind": "entity", "seenIn": 1 },
+    { "term": "plenary room", "kind": "entity", "seenIn": 1 },
+    { "term": "venue buyout", "kind": "related", "seenIn": 1 },
+    { "term": "exclusive-use property", "kind": "related", "seenIn": 1 },
+    { "term": "boutique hotels", "kind": "entity", "seenIn": 1 },
+    { "term": "projector screens", "kind": "entity", "seenIn": 1 },
+    { "term": "podium and handheld microphones", "kind": "entity", "seenIn": 1 },
+    { "term": "audio dead zones", "kind": "related", "seenIn": 1 },
+    { "term": "equipment dry-run test", "kind": "related", "seenIn": 1 },
+    { "term": "on-site technology support", "kind": "related", "seenIn": 1 },
+    { "term": "video conferencing", "kind": "related", "seenIn": 1 },
+    { "term": "run-of-show document", "kind": "related", "seenIn": 1 },
+    { "term": "Can everyone in the room hear clearly?", "kind": "question", "seenIn": 1 },
+    { "term": "What display options does the venue offer?", "kind": "question", "seenIn": 1 },
+    { "term": "Is on-site technology support available?", "kind": "question", "seenIn": 1 },
+    { "term": "Which venue criteria matter most?", "kind": "question", "seenIn": 1 }
+  ],
+  "discarded": [
+    { "term": "Cvent Supplier Network", "reason": "platform name of one provider" },
+    { "term": "Naboo", "reason": "competitor name" },
+    { "term": "instant quotes", "reason": "marketing slogan" },
+    { "term": "single invoice", "reason": "commercial terms of one provider" },
+    { "term": "mountain lodge retreat", "reason": "venue type of another market" },
+    { "term": "Employee Net Promoter Score", "reason": "not AV vocabulary" }
+  ]
+}

@@ -560,6 +560,16 @@ export default {
 			slug: 'audiovisual-do-hotel-ou-fornecedor-independente-malaga',
 			keyword: 'audiovisual do hotel ou fornecedor independente em Málaga',
 			status: 'propuesta'
+		},
+		'incentive-trip-event-planning': {
+			slug: 'planejar-viagem-de-incentivo-malaga',
+			keyword: 'viagem de incentivo para Málaga',
+			status: 'propuesta'
+		},
+		'company-offsite-av-malaga': {
+			slug: 'audiovisual-offsite-de-empresa-malaga',
+			keyword: 'audiovisual para um offsite de empresa em Málaga',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

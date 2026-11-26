@@ -6073,6 +6073,103 @@
       "level": 3
     }
   ],
+  "incentive-trip-event-planning": [
+    {
+      "id": "brief-overview",
+      "text": "Brief Overview",
+      "level": 2
+    },
+    {
+      "id": "key-highlights",
+      "text": "Key Highlights",
+      "level": 2
+    },
+    {
+      "id": "the-pieces-of-an-incentive-trip",
+      "text": "The Pieces of an Incentive Trip",
+      "level": 2
+    },
+    {
+      "id": "what-to-quote-and-in-what-order",
+      "text": "What to Quote and in What Order",
+      "level": 2
+    },
+    {
+      "id": "hotel-rooms-for-the-group",
+      "text": "Hotel Rooms for the Group",
+      "level": 2
+    },
+    {
+      "id": "the-event-moments-that-need-sound-and-a-screen",
+      "text": "The Event Moments That Need Sound and a Screen",
+      "level": 2
+    },
+    {
+      "id": "the-welcome-dinner",
+      "text": "The Welcome Dinner",
+      "level": 3
+    },
+    {
+      "id": "the-business-session",
+      "text": "The Business Session",
+      "level": 3
+    },
+    {
+      "id": "the-awards-night",
+      "text": "The Awards Night",
+      "level": 3
+    },
+    {
+      "id": "team-building-and-off-site-days",
+      "text": "Team Building and Off Site Days",
+      "level": 3
+    },
+    {
+      "id": "what-we-supply-and-what-we-source",
+      "text": "What We Supply and What We Source",
+      "level": 2
+    },
+    {
+      "id": "real-multi-day-events-we-have-delivered",
+      "text": "Real Multi Day Events We Have Delivered",
+      "level": 2
+    },
+    {
+      "id": "where-we-deliver-and-how-to-book",
+      "text": "Where We Deliver and How to Book",
+      "level": 2
+    },
+    {
+      "id": "conclusion",
+      "text": "Conclusion",
+      "level": 2
+    },
+    {
+      "id": "faqs",
+      "text": "FAQs",
+      "level": 2
+    },
+    {
+      "id": "how-far-in-advance-should-i-plan-an-incentive-trip",
+      "text": "How far in advance should I plan an incentive trip?",
+      "level": 3
+    },
+    {
+      "id": "do-you-book-the-hotel-rooms-for-an-incentive-group",
+      "text": "Do you book the hotel rooms for an incentive group?",
+      "level": 3
+    },
+    {
+      "id": "which-package-suits-an-incentive-group",
+      "text": "Which package suits an incentive group?",
+      "level": 3
+    },
+    {
+      "id": "can-you-provide-interpretation-or-live-polling-for-the-business-session",
+      "text": "Can you provide interpretation or live polling for the business session?",
+      "level": 3
+    }
+  ],
   "audio-visual-rental-for-remote-presentations": [
     {
       "id": "brief-overview",
@@ -7497,6 +7594,108 @@
     {
       "id": "can-you-supply-a-large-led-screen-for-an-outdoor-event",
       "text": "Can you supply a large LED screen for an outdoor event?",
+      "level": 3
+    }
+  ],
+  "company-offsite-av-malaga": [
+    {
+      "id": "brief-overview",
+      "text": "Brief Overview",
+      "level": 2
+    },
+    {
+      "id": "key-highlights",
+      "text": "Key Highlights",
+      "level": 2
+    },
+    {
+      "id": "why-offsite-venues-often-have-no-av",
+      "text": "Why Offsite Venues Often Have No AV",
+      "level": 2
+    },
+    {
+      "id": "what-to-bring-for-the-main-session",
+      "text": "What to Bring for the Main Session",
+      "level": 2
+    },
+    {
+      "id": "sound-and-microphones",
+      "text": "Sound and Microphones",
+      "level": 3
+    },
+    {
+      "id": "projector-screen-or-display",
+      "text": "Projector, Screen or Display",
+      "level": 3
+    },
+    {
+      "id": "breakout-rooms-and-remote-colleagues",
+      "text": "Breakout Rooms and Remote Colleagues",
+      "level": 2
+    },
+    {
+      "id": "the-dinner-and-the-evening",
+      "text": "The Dinner and the Evening",
+      "level": 2
+    },
+    {
+      "id": "outdoor-sessions-and-power",
+      "text": "Outdoor Sessions and Power",
+      "level": 2
+    },
+    {
+      "id": "questions-to-ask-a-villa-finca-or-retreat-hotel",
+      "text": "Questions to Ask a Villa, Finca or Retreat Hotel",
+      "level": 2
+    },
+    {
+      "id": "what-we-supply-and-what-we-source",
+      "text": "What We Supply and What We Source",
+      "level": 2
+    },
+    {
+      "id": "real-corporate-events-on-the-costa-del-sol",
+      "text": "Real Corporate Events on the Costa del Sol",
+      "level": 2
+    },
+    {
+      "id": "where-we-deliver-and-how-to-book",
+      "text": "Where We Deliver and How to Book",
+      "level": 2
+    },
+    {
+      "id": "conclusion",
+      "text": "Conclusion",
+      "level": 2
+    },
+    {
+      "id": "faqs",
+      "text": "FAQs",
+      "level": 2
+    },
+    {
+      "id": "what-av-equipment-do-i-need-for-a-company-offsite",
+      "text": "What AV equipment do I need for a company offsite?",
+      "level": 3
+    },
+    {
+      "id": "can-you-set-up-sound-in-a-villa-or-finca-with-no-equipment-of-its-own",
+      "text": "Can you set up sound in a villa or finca with no equipment of its own?",
+      "level": 3
+    },
+    {
+      "id": "can-we-use-a-projector-outside-on-the-terrace",
+      "text": "Can we use a projector outside on the terrace?",
+      "level": 3
+    },
+    {
+      "id": "do-you-provide-video-conferencing-or-live-streaming-for-remote-colleagues",
+      "text": "Do you provide video conferencing or live streaming for remote colleagues?",
+      "level": 3
+    },
+    {
+      "id": "what-if-the-venue-has-little-power-or-none-outdoors",
+      "text": "What if the venue has little power or none outdoors?",
       "level": 3
     }
   ],

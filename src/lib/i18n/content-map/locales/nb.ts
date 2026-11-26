@@ -545,6 +545,16 @@ export default {
 			slug: 'hotellets-av-eller-uavhengig-av-leverandor-malaga',
 			keyword: 'hotellets AV eller uavhengig AV-leverandør i Malaga',
 			status: 'propuesta'
+		},
+		'incentive-trip-event-planning': {
+			slug: 'planlegge-incentivereise-malaga',
+			keyword: 'incentivereise til Malaga',
+			status: 'propuesta'
+		},
+		'company-offsite-av-malaga': {
+			slug: 'teknikk-firmaoffsite-malaga',
+			keyword: 'teknikk til firmaoffsite i Malaga',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

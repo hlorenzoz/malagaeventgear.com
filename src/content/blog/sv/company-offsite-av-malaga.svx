@@ -1,0 +1,161 @@
+---
+title: "AV-teknik för en företagsoffsite i Malaga: vad du tar med"
+description: "AV-teknik för en företagsoffsite i Malaga, Spanien: ljud, mikrofoner, projektion och ljus till hotell, villa eller finca utan egen AV, och frågor att ställa."
+excerpt: "Vad du tar med när er företagsoffsite eller retreat hålls på ett hotell, i en villa eller i en finca på Costa del Sol utan egen audiovisuell utrustning: ljud, mikrofoner, en duk, ljus och ström."
+publishDate: "2026-11-26"
+sourceUpdated: "2026-11-26"
+---
+
+<script>
+	import InlineCTA from '$lib/components/blog/InlineCTA.svelte';
+</script>
+
+AV-teknik för en företagsoffsite i Malaga, Spanien, handlar om en särskild situation: teamet lämnar kontoret för ett hotell, en villa eller en finca på Costa del Sol under en eller några dagar, med ett plenum, mindre arbetsgrupper, en middag och lite tid utomhus. Många platser som passar för en retreat är byggda för gäster och inte för möten, och har ingen egen ljudanläggning, skärm eller mikrofoner. Den här guiden går igenom vad du tar med till ett rum utan inbyggd AV, vad du frågar anläggningen och var vi kommer in.
+
+Malaga Event Gear (MEG) levererar ljud, mikrofoner, projektion, en bildskärm, belysning och en tekniker till företagsevenemang i Malaga och längs Costa del Sol. Vi är ingen eventbyrå, så lokalen, agendan, aktiviteterna och cateringen ligger kvar hos dig eller din planerare. Vår del hör till vår sida om [ljus- och scenteknik](/blog/event-technology-service/).
+
+## Innehållsförteckning
+
+-   [Kort översikt](#kort-översikt)
+-   [Det viktigaste](#det-viktigaste)
+-   [Varför platser för offsite ofta saknar AV](#varför-platser-för-offsite-ofta-saknar-av)
+-   [Vad du tar med till huvudpasset](#vad-du-tar-med-till-huvudpasset)
+    -   [Ljud och mikrofoner](#ljud-och-mikrofoner)
+    -   [Projektor, projektionsduk eller skärm](#projektor-projektionsduk-eller-skärm)
+-   [Grupprum och kollegor på distans](#grupprum-och-kollegor-på-distans)
+-   [Middagen och kvällen](#middagen-och-kvällen)
+-   [Pass utomhus och ström](#pass-utomhus-och-ström)
+-   [Frågor till en villa, en finca eller ett retreathotell](#frågor-till-en-villa-en-finca-eller-ett-retreathotell)
+-   [Vad vi levererar och vad vi ordnar](#vad-vi-levererar-och-vad-vi-ordnar)
+-   [Riktiga företagsevenemang på Costa del Sol](#riktiga-företagsevenemang-på-costa-del-sol)
+-   [Var vi levererar och hur du bokar](#var-vi-levererar-och-hur-du-bokar)
+-   [Slutsats](#slutsats)
+-   [Vanliga frågor](#vanliga-frågor)
+    -   [Vilken AV-utrustning behöver jag till en företagsoffsite?](#vilken-av-utrustning-behöver-jag-till-en-företagsoffsite)
+    -   [Kan ni rigga ljud i en villa eller finca utan egen utrustning?](#kan-ni-rigga-ljud-i-en-villa-eller-finca-utan-egen-utrustning)
+    -   [Kan vi använda en projektor ute på terrassen?](#kan-vi-använda-en-projektor-ute-på-terrassen)
+    -   [Erbjuder ni videokonferens eller livestreaming för kollegor på distans?](#erbjuder-ni-videokonferens-eller-livestreaming-för-kollegor-på-distans)
+    -   [Vad händer om lokalen har lite eller ingen ström utomhus?](#vad-händer-om-lokalen-har-lite-eller-ingen-ström-utomhus)
+
+## Kort översikt
+
+---
+
+En företagsoffsite utanför ett konferenshotell behöver en egen audiovisuell uppställning: en ljudanläggning och mikrofoner till anförandena, en projektor med projektionsduk eller en bildskärm till bilderna, en lugnare uppställning till middagen och tillräckligt med kabel och strömfördelning för att nå alla ytor ni använder, medan själva strömmen kommer från anläggningen. Utrustningen och kablarna levererar vi ur vårt eget lager, med paket från [Basic MICE Pack](/packages/basic-mice/) för upp till 40 gäster till [MICE Pack](/packages/mice/) för upp till 120. En tekniker som sköter ljudet och mikrofonerna ingår i MICE Pack och är tillval till Basic MICE Pack. Videokonferens, livestreaming och allt annat utanför vårt eget lager söker vi hos våra leverantörer, om det finns en lösning.
+
+## Det viktigaste
+
+---
+
+-   Ljud, trådbundna och trådlösa mikrofoner, projektorer, projektionsdukar, en LED-skärm på 60 tum och belysning ur vårt eget lager.
+-   Plenisalen, grupprummen och middagen behöver olika uppställningar. Berätta var och när varje pass hålls.
+-   Batteridrivna uplights behöver inget eluttag i närheten. Vi har inte bekräftat någon väderklassning för dem, så användning utomhus beror på förhållandena och på att det finns skydd.
+-   När ert paket inkluderar en tekniker sköter teknikern ljudet och mikrofonerna. Era talare sköter sina egna bilder.
+-   Kameror, livestreaming, videokonferens och elverk finns inte i vårt eget lager.
+
+-   **Vem levererar utrustningen?** Vårt team levererar, installerar, testar och hämtar utrustningen. Vi arbetar bara med leverans.
+-   **Vem sköter bilderna?** Ert team. När ert paket inkluderar en tekniker sköter teknikern ljudet och mikrofonerna.
+-   **Vad ligger kvar hos er?** Lokalen, agendan, aktiviteterna och cateringen. När det gäller utrustning som inte finns i vårt eget lager, berätta vad ni behöver så söker vi en lösning med våra leverantörer, om det finns någon.
+
+## Varför platser för offsite ofta saknar AV
+
+Ett konferenshotell säljer möteslokaler, så rummen har oftast en skärm och högtalare. Ett boutiquehotell, en finca på landet eller en villa som hyrs exklusivt säljer sovrum, utsikt och avskildhet: salongen för strategimötet har kanske en tv och inget annat, och terrassen för middagen inget ljud alls.
+
+Den första AV-frågan är alltså vad som ska med, och till vilket rum. Skriv ner programmet per yta: var ledningsgruppens offsitemöte eller mötet för hela företaget hålls, var teamen delar upp sig och var man äter. Varje yta får sin egen korta lista.
+
+## Vad du tar med till huvudpasset
+
+I plenumet, där hela teamet lyssnar på en talare i taget, spelar ljud och bild störst roll.
+
+### Ljud och mikrofoner
+
+En liten grupp runt ett bord kan kanske höra en talare utan hjälp, men en hel förmiddag med anföranden, ett större team eller ett rum som öppnar sig mot en terrass behöver en ljudanläggning. Testet är enkelt: hör alla i rummet tydligt, även på bakre raden?
+
+Våra högtalare är HK Audio PR:O, och våra mikrofoner är Audix. En trådlös handmikrofon räcker för talaren och frågorna från publiken. En gåshalsmikrofon på stativ eller i en talarstol i metakrylat passar till ett formellt anförande. För en talare som går runt och använder händerna har vi också trådlösa set med mygga Audix RAD-360 och en headsetmikrofon Audix HT5, som separata artiklar utanför standardpaketen. [MICE Pack](/packages/mice/) innehåller en gåshalsmikrofon och en trådlös handmikrofon med en tekniker på plats i upp till 6 timmar.
+
+### Projektor, projektionsduk eller skärm
+
+Till bilderna har du två alternativ. En projektor med projektionsduk ger den större bilden: [Basic MICE Pack](/packages/basic-mice/) använder en duk på 2x2 m med en projektor Vivitek D5 på 3000 lumen, och [Product Presentation Pack](/packages/product-presentation/) en projektor Christie LX505 på 5000 lumen för ett rum som förblir ljust. En bildskärm kräver inget mörklagt rum: MICE Pack innehåller en LED-skärm på 60 tum på ett stativ.
+
+Dagsljuset är det du bör kontrollera i en villa eller en finca. Stora fönster och glasdörrar mot trädgården bleker en projicerad bild, så fråga om rummet har gardiner eller persienner, eller välj bildskärmen. Ett kort test av utrustningen före första passet visar bilden i rummets verkliga ljus.
+
+## Grupprum och kollegor på distans
+
+Grupprummen är mindre, och de flesta behöver bara en skärm för att dela en laptop, eller ingenting alls. Berätta hur många som körs samtidigt och vad vart och ett behöver. Vårt antal projektorer och dukar är begränsat, så vi säger tidigt vad vi täcker ur vårt eget lager och vad vi skulle söka hos våra leverantörer.
+
+Om kollegor är med från ett annat kontor blir offsiten ett hybridevenemang. Kameror, livestreaming och utrustning för videokonferens finns inte i vårt eget lager, och wifi tillhör anläggningen. Berätta vad du har i åtanke så söker vi en lösning med våra leverantörer, om det finns någon.
+
+<InlineCTA />
+
+## Middagen och kvällen
+
+Middagen behöver bakgrundsmusik, en mikrofon till en skål eller ett kort tal och lite ljus när solen gått ner. För upp till 50 gäster innehåller [Eco Pack](/packages/eco/) 2 aktiva högtalare med stativ, en trådbunden dynamisk mikrofon och 2 RGBW-ljusbalkar med LED. Har ni ett större team, berätta antalet gäster och ytan.
+
+Vårt eget lager av belysning är litet: 2 ljusbalkar Eurolite LED KLS-200, ett Fresnel-washljus ADJ Encore FRI50Z och ett ADJ Element H6 Pack med 6 trådlösa, batteridrivna uplights som färgar en vägg eller en annan yta. Vi har inte bekräftat någon väderklassning för dem, så användning utomhus beror på förhållandena och på att det finns skydd. DMX-styrning och moving heads ingår inte: berätta vad du behöver så söker vi en lösning med våra leverantörer, om det finns någon. Villor och fincor har ofta grannar, så fråga anläggningen när musiken måste sluta.
+
+## Pass utomhus och ström
+
+Ett pass på en terrass eller i en trädgård behöver planeras. Högtalare på stativ behöver platt och stadigt underlag, vinden bär bort ljudet och vid regn behövs en plan B under tak. En projicerad bild är mycket svår att läsa utomhus i dagsljus, så håll projektionen inomhus eller lägg den efter mörkrets inbrott.
+
+Strömmen avgör mycket av uppställningen utomhus. Berätta var uttagen finns och hur långt de är från högtalarna och lamporna. Vi tar med förlängningssladdar och grenuttag, och vi äger en bärbar elcentral och en spänningsstabilisator. Ett elverk finns inte i vårt eget lager: saknar en yta ström, säg det tidigt så söker vi en lösning med våra leverantörer, om det finns någon.
+
+## Frågor till en villa, en finca eller ett retreathotell
+
+En anläggning med boende svarar snabbt på detta, och svaren formar AV-listan:
+
+-   **Vilka rum och utomhusytor kan vi använda, och när får utrustningen komma in?**
+-   **Vilka visningsalternativ har anläggningen redan, om några?** En tv i salongen kan kanske ta emot en laptop.
+-   **Var finns uttagen på varje yta, även på terrassen och i trädgården?**
+-   **Hur kommer en skåpbil fram till rummet?** Avståndet från parkeringen, trappsteg och smala gångar påverkar uppställningstiden.
+-   **Kan utrustningen stå kvar uppriggad i ett låst rum över natten?** På en tvådagars offsite sparar det en andra uppriggning.
+-   **Finns det en tidsgräns eller en ljudnivågräns för musik?**
+-   **Vad är plan B om det regnar?**
+-   **Är wifi tillräckligt starkt i mötesrummet?** Bara om ni planerar videosamtal.
+
+Skicka svaren till din AV-leverantör tillsammans med programmet.
+
+## Vad vi levererar och vad vi ordnar
+
+-   **Ur vårt eget lager:** högtalare från HK Audio, mikrofoner från Audix, projektorer och projektionsdukar, en LED-skärm på 60 tum, en talarstol i metakrylat, modulära scenpodier, belysningen som beskrivs ovan och en tekniker som sköter ljudet och mikrofonerna och löser ett fel på projektorn, duken eller en lampa.
+-   **Ordnat med partner och leverantörer:** ett elverk, en videovägg, kameror eller streaming, om det finns en lösning. Simultantolkning och röstningssystem samordnar vi med en partner som arbetar som underleverantör. Vi lovar varken tillgänglighet eller pris förrän vi har kontrollerat.
+-   **Inte vårt:** lokalen, agendan, teambuildingaktiviteterna, cateringen och transporten.
+
+Vi svarar på engelska och spanska.
+
+## Riktiga företagsevenemang på Costa del Sol
+
+Två företagsevenemang som vi stöttade åt byrån Bmotion i maj 2026 visar vilken typ av uppställning ett evenemang utanför staden Malaga kan behöva. Till [Bmotion i Benahavis](/blog/news-malaga-event-gear-delivers-flawless-audiovisual-production-for-bmotion-in-benahavis/) den 22 och 23 maj levererade vi bildskärmar, en projektor på 5000 lumen, pelarhögtalare med subwoofers, gåshalsmikrofoner på en talarstol i metakrylat och trådlösa mikrofoner, med våra tekniker på plats båda dagarna. Till [Bmotions evenemang i Marbella](/blog/news-malaga-event-gear-delivers-premium-technical-support-for-bmotions-high-profile-corporate-project-in-marbella/) den 19 och 20 maj levererade vi tv-monitorer på rullstativ, gåshalsmikrofoner och trådlösa mikrofoner samt modulära plattformar och scenpodier.
+
+![En stenlagd innergård med två trappor och en evenemangsbakgrund, med ljusslingor mellan palmer i skymningen, på platsen för Bmotions evenemang i Benahavis.](https://cdn.malagaeventgear.com/blog/3093/2026.05.22-23-Bmotion-Benahavis-1.webp "Platsen i Benahavisområdet där vi levererade skärmar, projektion och ljud till Bmotion den 22 och 23 maj 2026.")
+
+## Var vi levererar och hur du bokar
+
+Vi har vår bas i Malaga och levererar längs hela Costa del Sol, från Estepona, Marbella och Mijas till Nerja, och inåt landet till orter som Ronda och Antequera. Vi arbetar bara med leverans, utan avhämtning på egen hand, och varje bokning kräver minst 24 timmars framförhållning.
+
+[Kontakta oss](/contact/) med lokalen, datumen, programmet per yta och antalet personer i varje pass. Om offsiten är en del av en belöningsresa för era bästa medarbetare, går vår guide om att planera en [incentiveresa till Malaga](/blog/incentive-trip-event-planning/) igenom den audiovisuella sidan av det formatet.
+
+## Slutsats
+
+AV-teknik för en företagsoffsite i Malaga handlar om att ta med det anläggningen saknar: ljud och mikrofoner till plenumet, en duk som fungerar i rummets ljus, en lugnare uppställning till middagen och kablar som för anläggningens ström ut till varje yta. Utrustningen och kablarna levererar vi ur vårt eget lager, och allt annat söker vi hos våra leverantörer, om det finns en lösning. [Kontakta oss](/contact/) med ert program.
+
+## Vanliga frågor
+
+### Vilken AV-utrustning behöver jag till en företagsoffsite?
+
+Till huvudpasset en ljudanläggning, en trådlös handmikrofon och en gåshalsmikrofon till talaren, samt en projektor med projektionsduk eller en bildskärm till bilderna. Till middagen bakgrundsmusik, en mikrofon för tal och lite ljus. [MICE Pack](/packages/mice/) täcker ett plenum för upp till 120 gäster med en LED-skärm på 60 tum, båda mikrofonerna och en tekniker i upp till 6 timmar, och [Eco Pack](/packages/eco/) passar en middag för upp till 50.
+
+### Kan ni rigga ljud i en villa eller finca utan egen utrustning?
+
+Ja. Vi tar med högtalarna, mikrofonerna, kablarna och stativen, installerar dem på de ytor ni använder och testar dem före första passet. Berätta var uttagen finns och hur en skåpbil kommer fram till rummen, så planerar vi uppställningen efter det.
+
+### Kan vi använda en projektor ute på terrassen?
+
+I praktiken bara efter mörkrets inbrott. En projicerad bild är mycket svår att läsa utomhus i dagsljus, även med en projektor på 5000 lumen, så planera bilderna på dagtid inomhus. Högtalare och mikrofoner fungerar utomhus på platt och stadigt underlag, med en plan B under tak vid regn.
+
+### Erbjuder ni videokonferens eller livestreaming för kollegor på distans?
+
+Inte ur vårt eget lager: kameror, livestreaming och utrustning för videokonferens ingår inte i det, och wifi tillhör anläggningen. Berätta vad ert hybridpass behöver så söker vi en lösning med våra leverantörer, om det finns någon. Vi lovar varken tillgänglighet eller pris förrän vi har kontrollerat.
+
+### Vad händer om lokalen har lite eller ingen ström utomhus?
+
+Berätta var uttagen finns så planerar vi kabeldragningen med våra egna förlängningssladdar. Ett elverk finns inte i vårt eget lager: saknar en yta ström helt, säg det tidigt så söker vi en lösning med våra leverantörer, om det finns någon. Våra batteridrivna uplights behöver inget uttag i närheten, men vi har inte bekräftat någon väderklassning för dem, så användning utomhus beror på förhållandena och på att det finns skydd.

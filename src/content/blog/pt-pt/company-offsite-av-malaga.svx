@@ -1,0 +1,161 @@
+---
+title: "Audiovisuais para um offsite de empresa em Málaga: o que levar"
+description: "Audiovisuais para um offsite de empresa em Málaga, Espanha: som, microfones, projeção e luz para um hotel, villa ou finca sem equipamento, e o que perguntar."
+excerpt: "O que levar quando o offsite ou o retiro da sua empresa se realiza num hotel, numa villa ou numa finca da Costa del Sol sem equipamento audiovisual próprio: som, microfones, um ecrã, luz e energia."
+publishDate: "2026-11-26"
+sourceUpdated: "2026-11-26"
+---
+
+<script>
+	import InlineCTA from '$lib/components/blog/InlineCTA.svelte';
+</script>
+
+Os audiovisuais para um offsite de empresa em Málaga, Espanha, respondem a uma situação concreta: a equipa sai do escritório para um hotel, uma villa ou uma finca na Costa del Sol durante um dia ou alguns dias, com uma sessão plenária, grupos de trabalho mais pequenos, um jantar e algum tempo ao ar livre. Muitos espaços indicados para um retiro são construídos para hóspedes e não para reuniões, e não têm sistema de som, ecrã nem microfones próprios. Este guia explica o que levar para uma sala sem audiovisuais integrados, o que perguntar ao espaço e qual é o nosso papel.
+
+A Malaga Event Gear (MEG) fornece som, microfones, projeção, um ecrã, iluminação e um técnico para eventos empresariais em Málaga e na Costa del Sol. Não somos uma agência de eventos, por isso o espaço, a agenda, as atividades e o catering ficam consigo ou com o seu organizador. O nosso papel insere-se na nossa página de [serviços técnicos para eventos](/blog/event-technology-service/).
+
+## Índice
+
+-   [Resumo](#resumo)
+-   [Pontos principais](#pontos-principais)
+-   [Porque é que os espaços para offsite muitas vezes não têm audiovisuais](#porque-é-que-os-espaços-para-offsite-muitas-vezes-não-têm-audiovisuais)
+-   [O que levar para a sessão principal](#o-que-levar-para-a-sessão-principal)
+    -   [Som e microfones](#som-e-microfones)
+    -   [Projetor, ecrã de projeção ou ecrã LED](#projetor-ecrã-de-projeção-ou-ecrã-led)
+-   [Salas de trabalho em grupo e colegas à distância](#salas-de-trabalho-em-grupo-e-colegas-à-distância)
+-   [O jantar e a noite](#o-jantar-e-a-noite)
+-   [Sessões ao ar livre e energia](#sessões-ao-ar-livre-e-energia)
+-   [Perguntas a fazer a uma villa, uma finca ou um hotel de retiros](#perguntas-a-fazer-a-uma-villa-uma-finca-ou-um-hotel-de-retiros)
+-   [O que fornecemos e o que procuramos junto de fornecedores](#o-que-fornecemos-e-o-que-procuramos-junto-de-fornecedores)
+-   [Eventos corporativos reais na Costa del Sol](#eventos-corporativos-reais-na-costa-del-sol)
+-   [Onde entregamos e como reservar](#onde-entregamos-e-como-reservar)
+-   [Conclusão](#conclusão)
+-   [Perguntas frequentes](#perguntas-frequentes)
+    -   [Que equipamento audiovisual preciso para um offsite de empresa?](#que-equipamento-audiovisual-preciso-para-um-offsite-de-empresa)
+    -   [Conseguem montar som numa villa ou finca sem equipamento próprio?](#conseguem-montar-som-numa-villa-ou-finca-sem-equipamento-próprio)
+    -   [Podemos usar um projetor no exterior, no terraço?](#podemos-usar-um-projetor-no-exterior-no-terraço)
+    -   [Fornecem videoconferência ou transmissão em direto para colegas à distância?](#fornecem-videoconferência-ou-transmissão-em-direto-para-colegas-à-distância)
+    -   [E se o espaço tiver pouca ou nenhuma energia no exterior?](#e-se-o-espaço-tiver-pouca-ou-nenhuma-energia-no-exterior)
+
+## Resumo
+
+---
+
+Um offsite de empresa fora de um hotel de conferências precisa da sua própria montagem audiovisual: um sistema de som e microfones para as intervenções, um projetor com ecrã de projeção ou um ecrã LED para os diapositivos, uma montagem mais discreta para o jantar e cabos e distribuição elétrica suficientes para chegar a todos os locais que utiliza, sendo a própria energia fornecida pelo espaço. Fornecemos o equipamento e a cablagem do nosso inventário próprio, com pacotes que vão do [Basic MICE Pack](/packages/basic-mice/), para até 40 convidados, ao [MICE Pack](/packages/mice/), para até 120. Um técnico que opera o som e os microfones está incluído no MICE Pack e é opcional no Basic MICE Pack. A videoconferência, a transmissão em direto e tudo o mais fora do nosso inventário próprio procuramos junto dos nossos fornecedores, se houver solução.
+
+## Pontos principais
+
+---
+
+-   Som, microfones com e sem fios, projetores, ecrãs de projeção, um ecrã LED de 60 polegadas e iluminação do nosso inventário próprio.
+-   A sala plenária, as salas de trabalho em grupo e o jantar precisam de montagens diferentes. Diga-nos onde e quando decorre cada sessão.
+-   Os focos de uplighting a bateria não precisam de uma tomada por perto. Não temos confirmada para eles uma classificação de resistência às intempéries, por isso a utilização no exterior depende das condições e da existência de abrigo.
+-   Quando o seu pacote inclui um técnico, é ele quem opera o som e os microfones. Os seus oradores passam os próprios diapositivos.
+-   Câmaras, transmissão em direto, videoconferência e geradores não fazem parte do nosso inventário próprio.
+
+-   **Quem entrega o equipamento?** A nossa equipa entrega, instala, testa e recolhe o equipamento. Trabalhamos só com entrega.
+-   **Quem passa os diapositivos?** A sua equipa. Quando o seu pacote inclui um técnico, é ele quem opera o som e os microfones.
+-   **O que fica do seu lado?** O espaço, a agenda, as atividades e o catering. Para equipamento que não faz parte do nosso inventário próprio, diga-nos do que precisa e procuramos uma solução com os nossos fornecedores, se existir.
+
+## Porque é que os espaços para offsite muitas vezes não têm audiovisuais
+
+Um hotel de conferências vende espaço para reuniões, por isso as suas salas costumam ter um ecrã e colunas. Um hotel boutique, uma finca rural ou uma villa arrendada em exclusivo vende quartos, vistas e privacidade: a sala de estar para a sessão de estratégia pode ter uma televisão e mais nada, e o terraço para o jantar nenhum som.
+
+Por isso a primeira pergunta sobre audiovisuais é o que levar, e para que sala. Escreva o programa por espaço: onde decorre a sessão offsite da direção ou a reunião geral, onde as equipas se separam e onde se come. Cada espaço tem a sua própria lista curta.
+
+## O que levar para a sessão principal
+
+A sessão plenária, em que toda a equipa ouve um orador de cada vez, é onde o som e a imagem mais importam.
+
+### Som e microfones
+
+Um grupo pequeno à volta de uma mesa pode ouvir um orador sem ajuda, mas uma manhã inteira de intervenções, uma equipa maior ou uma sala aberta para um terraço precisa de um sistema de som. O teste é simples: toda a gente na sala ouve com clareza, incluindo a última fila?
+
+As nossas colunas são HK Audio PR:O e os nossos microfones são Audix. Um microfone de mão sem fios serve o orador e as perguntas da sala. Um microfone de pescoço de ganso num suporte ou num púlpito em metacrilato adequa-se a uma intervenção formal. Para um orador que anda e usa as mãos, temos também conjuntos sem fios de lapela Audix RAD-360 e um microfone de cabeça Audix HT5, como artigos à parte, fora dos pacotes padrão. O [MICE Pack](/packages/mice/) inclui um microfone de pescoço de ganso e um microfone de mão sem fios, com um técnico no local até 6 horas.
+
+### Projetor, ecrã de projeção ou ecrã LED
+
+Para os diapositivos tem duas opções. Um projetor com ecrã de projeção dá a imagem maior: o [Basic MICE Pack](/packages/basic-mice/) usa um ecrã de 2x2 m com um projetor Vivitek D5 de 3000 lúmenes, e o [Product Presentation Pack](/packages/product-presentation/) um projetor Christie LX505 de 5000 lúmenes para uma sala que se mantém luminosa. Um ecrã LED não exige escurecer a sala: o MICE Pack inclui um ecrã LED de 60 polegadas num suporte.
+
+A luz do dia é o que se deve verificar numa villa ou numa finca. Janelas grandes e portas de vidro para o jardim deslavam uma imagem projetada, por isso pergunte se a sala tem cortinas ou estores, ou escolha o ecrã LED. Um breve teste do equipamento antes da primeira sessão mostra a imagem com a luz real da sala.
+
+## Salas de trabalho em grupo e colegas à distância
+
+As salas de trabalho em grupo são mais pequenas, e a maioria precisa apenas de um ecrã para partilhar um portátil, ou de nada. Diga-nos quantas funcionam ao mesmo tempo e o que cada uma precisa. O nosso número de projetores e ecrãs é limitado, por isso dizemos cedo o que cobrimos com o nosso inventário próprio e o que procuraríamos junto dos nossos fornecedores.
+
+Se houver colegas a ligar-se de outro escritório, o offsite passa a ser um evento híbrido. Câmaras, transmissão em direto e equipamento de videoconferência não fazem parte do nosso inventário próprio, e o Wi-Fi pertence ao espaço. Diga-nos o que tem em mente e procuramos uma solução com os nossos fornecedores, se existir.
+
+<InlineCTA />
+
+## O jantar e a noite
+
+O jantar precisa de música de fundo, de um microfone para um brinde ou um pequeno discurso e de alguma luz quando o sol se põe. Para até 50 convidados, o [Eco Pack](/packages/eco/) inclui 2 colunas ativas com suportes, um microfone dinâmico com fios e 2 barras de luz LED RGBW. Para uma equipa maior, indique-nos o número de convidados e o espaço.
+
+O nosso inventário de iluminação próprio é pequeno: 2 barras Eurolite LED KLS-200, um foco wash Fresnel ADJ Encore FRI50Z e um ADJ Element H6 Pack de 6 focos de uplighting sem fios e a bateria que dão cor a uma parede ou a outra superfície. Não temos confirmada para eles uma classificação de resistência às intempéries, por isso a utilização no exterior depende das condições e da existência de abrigo. O controlo DMX e as cabeças móveis não fazem parte dele: diga-nos do que precisa e procuramos uma solução com os nossos fornecedores, se existir. As villas e as fincas têm muitas vezes vizinhos, por isso pergunte ao espaço a que horas a música tem de parar.
+
+## Sessões ao ar livre e energia
+
+Uma sessão num terraço ou num jardim precisa de planeamento. As colunas em tripés precisam de chão plano e firme, o vento leva o som e a chuva exige um plano B coberto. Uma imagem projetada é muito difícil de ler ao ar livre à luz do dia, por isso mantenha a projeção no interior ou programe-a para depois de escurecer.
+
+A energia decide grande parte da montagem no exterior. Diga-nos onde estão as tomadas e a que distância ficam das colunas e das luzes. Levamos extensões e réguas de tomadas, e temos um quadro elétrico portátil e um estabilizador de tensão. Um gerador não faz parte do nosso inventário próprio: se um espaço não tiver energia, avise-nos cedo e procuramos uma solução com os nossos fornecedores, se existir.
+
+## Perguntas a fazer a uma villa, uma finca ou um hotel de retiros
+
+Um alojamento responde depressa, e as respostas definem a lista audiovisual:
+
+-   **Que salas e áreas exteriores podemos usar, e quando pode o equipamento entrar?**
+-   **Que opções de ecrã é que o espaço já tem, se tiver alguma?** Uma televisão no salão pode servir para um portátil.
+-   **Onde estão as tomadas em cada espaço, incluindo o terraço e o jardim?**
+-   **Como é que uma carrinha chega à sala?** A distância ao estacionamento, os degraus e os caminhos estreitos afetam o tempo de montagem.
+-   **O equipamento pode ficar montado durante a noite numa sala fechada à chave?** Num offsite de dois dias isso evita uma segunda montagem.
+-   **Há algum limite de horário ou de volume para a música?**
+-   **Qual é o plano B se chover?**
+-   **O Wi-Fi é suficientemente forte na sala de reuniões?** Só se planear videochamadas.
+
+Envie as respostas ao seu fornecedor de audiovisuais juntamente com o programa.
+
+## O que fornecemos e o que procuramos junto de fornecedores
+
+-   **Do nosso inventário próprio:** colunas HK Audio, microfones Audix, projetores e ecrãs de projeção, um ecrã LED de 60 polegadas, um púlpito em metacrilato, plataformas de palco modulares, a iluminação descrita acima e um técnico que opera o som e os microfones e resolve uma avaria no projetor, no ecrã ou numa luz.
+-   **Obtido junto de parceiros e fornecedores:** um gerador, um videowall, câmaras ou streaming, se houver solução. A interpretação simultânea e os sistemas de votação são coordenados por nós com um parceiro subcontratado. Não prometemos disponibilidade nem preço antes de verificarmos.
+-   **Não é nosso:** o espaço, a agenda, as atividades de team building, o catering e o transporte.
+
+Respondemos em inglês e espanhol.
+
+## Eventos corporativos reais na Costa del Sol
+
+Dois eventos corporativos que apoiámos para a agência Bmotion em maio de 2026 mostram o tipo de montagem que um evento fora da cidade de Málaga pode exigir. Para a [Bmotion em Benahavis](/blog/news-malaga-event-gear-delivers-flawless-audiovisual-production-for-bmotion-in-benahavis/), a 22 e 23 de maio, fornecemos ecrãs, um projetor de 5000 lúmenes, colunas em array com subwoofers, microfones de pescoço de ganso num púlpito em metacrilato e microfones sem fios, com os nossos técnicos no local durante os dois dias. Para o [evento da Bmotion em Marbella](/blog/news-malaga-event-gear-delivers-premium-technical-support-for-bmotions-high-profile-corporate-project-in-marbella/), a 19 e 20 de maio, fornecemos monitores de TV em suportes com rodas, microfones de pescoço de ganso e sem fios e plataformas e palco modulares.
+
+![Um pátio pavimentado com duas escadarias gémeas e um painel de fundo para o evento, com fios de luzes entre palmeiras ao entardecer, no espaço do evento da Bmotion em Benahavis.](https://cdn.malagaeventgear.com/blog/3093/2026.05.22-23-Bmotion-Benahavis-1.webp "O espaço na zona de Benahavis onde fornecemos ecrãs, projeção e som para a Bmotion a 22 e 23 de maio de 2026.")
+
+## Onde entregamos e como reservar
+
+Estamos sediados em Málaga e entregamos em toda a Costa del Sol, de Estepona, Marbella e Mijas até Nerja, e no interior até localidades como Ronda e Antequera. Trabalhamos só com entrega, sem levantamento por parte do cliente, e cada reserva exige pelo menos 24 horas de antecedência.
+
+[Contacte-nos](/contact/) com o espaço, as datas, o programa por local e o número de pessoas em cada sessão. Se o offsite fizer parte de uma viagem de recompensa para os seus melhores colaboradores, o nosso guia para planear uma [viagem de incentivo a Málaga](/blog/incentive-trip-event-planning/) trata o lado audiovisual desse formato.
+
+## Conclusão
+
+Os audiovisuais para um offsite de empresa em Málaga resumem-se a levar o que falta ao espaço: som e microfones para a plenária, um ecrã que funcione com a luz da sala, uma montagem mais discreta para o jantar e cablagem que leva a energia do espaço a todos os locais. Fornecemos o equipamento e a cablagem do nosso inventário próprio e procuramos tudo o resto junto dos nossos fornecedores, se houver solução. [Contacte-nos](/contact/) com o seu programa.
+
+## Perguntas frequentes
+
+### Que equipamento audiovisual preciso para um offsite de empresa?
+
+Para a sessão principal, um sistema de som, um microfone de mão sem fios e um microfone de pescoço de ganso para o orador, e um projetor com ecrã de projeção ou um ecrã LED para os diapositivos. Para o jantar, música de fundo, um microfone para os discursos e alguma luz. O [MICE Pack](/packages/mice/) cobre uma plenária de até 120 convidados com um ecrã LED de 60 polegadas, os dois microfones e um técnico até 6 horas, e o [Eco Pack](/packages/eco/) é indicado para um jantar de até 50.
+
+### Conseguem montar som numa villa ou finca sem equipamento próprio?
+
+Sim. Levamos as colunas, os microfones, os cabos e os suportes, instalamo-los nos espaços que utiliza e testamos tudo antes da primeira sessão. Diga-nos onde estão as tomadas e como é que uma carrinha chega às salas, e planeamos a montagem em função disso.
+
+### Podemos usar um projetor no exterior, no terraço?
+
+Na prática, só depois de escurecer. Uma imagem projetada é muito difícil de ler ao ar livre à luz do dia, mesmo com um projetor de 5000 lúmenes, por isso planeie os diapositivos diurnos no interior. As colunas e os microfones funcionam no exterior em chão plano e firme, com um plano B coberto em caso de chuva.
+
+### Fornecem videoconferência ou transmissão em direto para colegas à distância?
+
+Não a partir do nosso inventário próprio: câmaras, transmissão em direto e equipamento de videoconferência não fazem parte dele, e o Wi-Fi pertence ao espaço. Diga-nos do que a sua sessão híbrida precisa e procuramos uma solução com os nossos fornecedores, se existir. Não prometemos disponibilidade nem preço antes de verificarmos.
+
+### E se o espaço tiver pouca ou nenhuma energia no exterior?
+
+Diga-nos onde estão as tomadas e planeamos o percurso dos cabos com as nossas próprias extensões. Um gerador não faz parte do nosso inventário próprio: se um espaço não tiver qualquer energia, avise-nos cedo e procuramos uma solução com os nossos fornecedores, se existir. Os nossos focos de uplighting a bateria não precisam de uma tomada por perto, mas não temos confirmada para eles uma classificação de resistência às intempéries, por isso a utilização no exterior depende das condições e da existência de abrigo.

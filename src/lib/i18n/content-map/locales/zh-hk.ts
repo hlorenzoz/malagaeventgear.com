@@ -497,6 +497,16 @@ export default {
 			slug: '酒店自有視聽還是獨立視聽供應商',
 			keyword: '馬拉加 酒店自有視聽還是獨立視聽供應商',
 			status: 'propuesta'
+		},
+		'incentive-trip-event-planning': {
+			slug: '馬拉加獎勵旅遊活動策劃',
+			keyword: '馬拉加獎勵旅遊活動策劃',
+			status: 'propuesta'
+		},
+		'company-offsite-av-malaga': {
+			slug: '馬拉加公司外出會議視聽租借',
+			keyword: '馬拉加公司外出會議視聽租借',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;
