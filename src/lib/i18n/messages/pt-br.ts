@@ -68,7 +68,7 @@ const t = {
 	// Overview (At a Glance, answer-engine optimization)
 	overview: {
 		badge: 'Resumo rápido',
-		sellQ: 'O que vendemos?',
+		sellQ: 'O que oferecemos?',
 		sellA:
 			'Alugamos equipamento audiovisual premium (sistemas de som profissionais, iluminação de palco, projetores e telas) para eventos em Málaga, na Espanha, e na Costa del Sol, com entrega, montagem e suporte técnico no local incluídos.',
 		whoQ: 'Para quem é?',
@@ -94,12 +94,13 @@ const t = {
 		title: 'Categorias disponíveis',
 		soundTitle: 'Sistemas de som',
 		soundText:
-			'Som cristalino de alta fidelidade, ideal para casamentos íntimos ou grandes conferências corporativas. Trabalhamos com marcas líderes para garantir a mais alta fidelidade acústica.',
+			'Som cristalino para casamentos íntimos ou grandes conferências corporativas, com caixas de som e subwoofers HK Audio PR:O e microfones Audix, inclusive sem fio e gooseneck.',
 		lightTitle: 'Iluminação',
 		lightText:
-			'Soluções de iluminação dinâmica para criar a atmosfera perfeita no seu local de evento.',
+			'Iluminação para criar o clima certo no seu evento, com barras Eurolite LED KLS-200 e refletores ADJ: um Fresnel Encore FRI50Z e um kit de uplighting sem fio Element H6.',
 		visualTitle: 'Projetores e telas',
-		visualText: 'Imagens nítidas em alta definição para apresentações com alto impacto visual.',
+		visualText:
+			'Imagens nítidas para apresentações de impacto, com projetores Vivitek D5 (3000 lumens) e Christie LX505 (5000 lumens) e um seletor de fontes Kramer VP-731.',
 		fxTitle: 'Máquina de fumaça',
 		fxText:
 			'Dê mais clima à sua pista de dança ou ao seu palco com nossa máquina de fumaça profissional Martin Magnum 650.',

@@ -68,7 +68,7 @@ const t = {
 	// Overview (At a Glance: answer-engine optimization)
 	overview: {
 		badge: 'In het kort',
-		sellQ: 'Wat verkopen we?',
+		sellQ: 'Wat bieden we aan?',
 		sellA:
 			'We verhuren premium audiovisuele apparatuur, zoals professionele geluidssystemen, podiumverlichting, beamers en schermen, voor evenementen in Malaga, Spanje, en aan de Costa del Sol, inclusief levering, opbouw en technische ondersteuning ter plaatse.',
 		whoQ: 'Voor wie is dit?',
@@ -94,11 +94,13 @@ const t = {
 		title: 'Beschikbare categorieën',
 		soundTitle: 'Geluidssystemen',
 		soundText:
-			'Kristalhelder hifigeluid, ideaal voor intieme bruiloften of grote zakelijke conferenties. We werken met toonaangevende merken voor de hoogste akoestische kwaliteit.',
+			'Kristalhelder geluid voor intieme bruiloften of grote zakelijke conferenties, met HK Audio PR:O speakers en subwoofers en microfoons van Audix, ook draadloos en met zwanenhals.',
 		lightTitle: 'Verlichting',
-		lightText: 'Dynamische verlichtingsoplossingen voor de perfecte sfeer op je locatie.',
+		lightText:
+			'Verlichting die de juiste sfeer neerzet op je locatie, met Eurolite LED KLS-200 lichtbalken en armaturen van ADJ: een Encore FRI50Z fresnel en een draadloze Element H6 uplightingset.',
 		visualTitle: 'Beamers & schermen',
-		visualText: 'Scherpe beelden in high definition voor presentaties met grote visuele impact.',
+		visualText:
+			'Scherpe beelden voor presentaties met impact, met de beamers Vivitek D5 (3000 lumen) en Christie LX505 (5000 lumen) en een Kramer VP-731 om tussen bronnen te schakelen.',
 		fxTitle: 'Rookmachine',
 		fxText:
 			'Geef je dansvloer of podium extra sfeer met onze professionele rookmachine, de Martin Magnum 650.',

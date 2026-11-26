@@ -68,7 +68,7 @@ const t = {
 	// Overview (At a Glance: answer-engine optimization)
 	overview: {
 		badge: 'Kort fortalt',
-		sellQ: 'Hva selger vi?',
+		sellQ: 'Hva tilbyr vi?',
 		sellA:
 			'Vi leier ut profesjonelt lyd- og bildeutstyr, som lydanlegg, scenelys, prosjektorer og lerret, til arrangementer i Malaga, Spania, og på Costa del Sol, inkludert levering, installasjon og teknisk support på stedet.',
 		whoQ: 'Hvem er det for?',
@@ -94,11 +94,13 @@ const t = {
 		title: 'Tilgjengelige kategorier',
 		soundTitle: 'Lydanlegg',
 		soundText:
-			'Krystallklar lyd i høy kvalitet, perfekt for intime bryllup eller store bedriftskonferanser. Vi samarbeider med ledende merker for å sikre høyeste akustiske kvalitet.',
+			'Krystallklar lyd til intime bryllup eller store bedriftskonferanser, med høyttalere og subwoofere fra HK Audio PR:O og mikrofoner fra Audix, også trådløse og med svanehals.',
 		lightTitle: 'Lys',
-		lightText: 'Dynamiske lysløsninger som skaper den perfekte stemningen i lokalet ditt.',
+		lightText:
+			'Lys som skaper riktig stemning i lokalet, med lysbarer Eurolite LED KLS-200 og lamper fra ADJ: en Fresnel Encore FRI50Z og et trådløst uplightingsett Element H6.',
 		visualTitle: 'Prosjektorer og lerret',
-		visualText: 'Skarpe bilder i høy oppløsning til presentasjoner med stort visuelt inntrykk.',
+		visualText:
+			'Skarpe bilder til presentasjoner som gjør inntrykk, med prosjektorene Vivitek D5 (3000 lumen) og Christie LX505 (5000 lumen) og kildeveksleren Kramer VP-731.',
 		fxTitle: 'Røykmaskin',
 		fxText:
 			'Gi dansegulvet eller scenen ekstra stemning med vår profesjonelle røykmaskin Martin Magnum 650.',

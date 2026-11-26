@@ -89,11 +89,13 @@ const t = {
 		title: '可選設備類別',
 		soundTitle: '音響系統',
 		soundText:
-			'清晰逼真的高保真音效，無論是溫馨婚禮或大型企業會議都能完美呈現。我們選用頂尖品牌，確保最佳聲學品質。',
+			'清晰逼真的音效，無論是溫馨婚禮或大型企業會議都能勝任。我們使用HK Audio PR:O喇叭與重低音，搭配Audix麥克風，包含無線麥克風與鵝頸麥克風。',
 		lightTitle: '燈光',
-		lightText: '多變的燈光方案，為您的活動場地營造完美氛圍。',
+		lightText:
+			'為場地營造氛圍的燈光：Eurolite LED KLS-200燈條，以及ADJ燈具，包含Encore FRI50Z菲涅爾燈與Element H6無線氛圍燈組。',
 		visualTitle: '投影機與螢幕',
-		visualText: '清晰高畫質視覺效果，為簡報活動帶來震撼視覺衝擊。',
+		visualText:
+			'清晰的畫面，讓簡報更具感染力：Vivitek D5（3000流明）與Christie LX505（5000流明）投影機，以及Kramer VP-731訊號切換器。',
 		fxTitle: '煙霧機',
 		fxText: '使用我們專業的Martin Magnum 650煙霧機，為您的舞池或舞台增添氛圍。',
 		bookEquipment: '預約方案',

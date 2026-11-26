@@ -1,6 +1,6 @@
 import type { Copy } from './en';
 
-export const updated = '2026-10-09';
+export const updated = '2026-11-25';
 
 const copy = {
 	seo: {
@@ -14,7 +14,7 @@ const copy = {
 	categories: {
 		soundImageAlt: 'Udlejning af professionelt lydsystem',
 		lightImageAlt: 'Udlejning af imponerende eventbelysning',
-		visualImageAlt: 'Udlejning af projektorer og HD-billeder til events'
+		visualImageAlt: 'Udlejning af projektorer og billedudstyr til events'
 	},
 	partner: {
 		badge: 'Vores partner til hotelbookinger for grupper',

@@ -74,7 +74,7 @@ const en = {
 	// Overview (At a Glance: answer-engine optimization)
 	overview: {
 		badge: 'At a Glance',
-		sellQ: 'What do we sell?',
+		sellQ: 'What do we offer?',
 		sellA:
 			'We rent premium audiovisual equipment (professional sound systems, stage lighting, projectors and screens) for events across Malaga, Spain, and the Costa del Sol, including delivery, setup and on site technical support.',
 		whoQ: 'Who is it for?',
@@ -100,11 +100,13 @@ const en = {
 		title: 'Available Categories',
 		soundTitle: 'Sound Systems',
 		soundText:
-			'Crystal clear high fidelity sound, ideal for intimate weddings or large corporate conferences. We work with leading brands to ensure the highest acoustic fidelity.',
+			'Crystal clear sound for intimate weddings or large corporate conferences, with HK Audio PR:O speakers and subwoofers and Audix microphones, wireless and gooseneck models included.',
 		lightTitle: 'Lighting',
-		lightText: 'Dynamic lighting solutions to create the perfect atmosphere in your venue space.',
+		lightText:
+			'Lighting that sets the atmosphere in your venue, with Eurolite LED KLS-200 light bars and ADJ fixtures: an Encore FRI50Z Fresnel and an Element H6 wireless uplighting kit.',
 		visualTitle: 'Projectors & Screens',
-		visualText: 'Sharp, high definition visuals for presentations with high visual impact.',
+		visualText:
+			'Sharp visuals for high impact presentations, with Vivitek D5 (3000 lumens) and Christie LX505 (5000 lumens) projectors, plus a Kramer VP-731 switcher to move between sources.',
 		fxTitle: 'Smoke Machine',
 		fxText:
 			'Add atmosphere to your dance floor or stage with our professional Martin Magnum 650 smoke machine.',

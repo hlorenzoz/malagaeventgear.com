@@ -91,12 +91,13 @@ const t = {
 		title: 'Verfügbare Kategorien',
 		soundTitle: 'Beschallungsanlagen',
 		soundText:
-			'Glasklarer High-Fidelity-Sound, ideal für intime Hochzeiten oder große Firmenkonferenzen. Wir arbeiten mit führenden Marken, um höchste Klangtreue zu garantieren.',
+			'Glasklarer Sound für intime Hochzeiten oder große Firmenkonferenzen, mit Lautsprechern und Subwoofern der Serie HK Audio PR:O und Mikrofonen von Audix, darunter Funkmikrofone und Schwanenhalsmikrofone.',
 		lightTitle: 'Beleuchtung',
 		lightText:
-			'Dynamische Beleuchtungslösungen für die perfekte Atmosphäre an Ihrem Veranstaltungsort.',
+			'Licht für die passende Atmosphäre an Ihrem Veranstaltungsort, mit den Lichtleisten Eurolite LED KLS-200 und Scheinwerfern von ADJ: einem Fresnel Encore FRI50Z und dem kabellosen Set Element H6 zum Anstrahlen von Wänden.',
 		visualTitle: 'Beamer & Leinwände',
-		visualText: 'Scharfe HD-Bilder für Präsentationen mit hoher visueller Wirkung.',
+		visualText:
+			'Scharfe Bilder für Präsentationen mit Wirkung, mit den Beamern Vivitek D5 (3000 Lumen) und Christie LX505 (5000 Lumen) sowie dem Umschalter Kramer VP-731 für mehrere Signalquellen.',
 		fxTitle: 'Nebelmaschine',
 		fxText:
 			'Sorgen Sie mit unserer professionellen Nebelmaschine Martin Magnum 650 für Atmosphäre auf Ihrer Tanzfläche oder Bühne.',

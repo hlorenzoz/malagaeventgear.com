@@ -1,6 +1,6 @@
 import type { Copy } from './en';
 
-export const updated = '2026-10-09';
+export const updated = '2026-11-25';
 
 const copy = {
 	seo: {
@@ -14,7 +14,7 @@ const copy = {
 	categories: {
 		soundImageAlt: 'Noleggio di impianti audio professionali',
 		lightImageAlt: 'Noleggio di illuminazione spettacolare per eventi',
-		visualImageAlt: 'Noleggio di proiettori e contenuti visivi HD per eventi'
+		visualImageAlt: 'Noleggio di proiettori e contenuti visivi per eventi'
 	},
 	partner: {
 		badge: 'Il nostro partner per le prenotazioni alberghiere di gruppo',

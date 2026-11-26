@@ -1,6 +1,6 @@
 import type { Copy } from './en';
 
-export const updated = '2026-10-09';
+export const updated = '2026-11-25';
 
 export default {
 	seo: {
@@ -14,7 +14,7 @@ export default {
 	categories: {
 		soundImageAlt: 'Aluguel de sistema de som profissional',
 		lightImageAlt: 'Aluguel de iluminação espetacular para eventos',
-		visualImageAlt: 'Aluguel de projetores e visuais HD para eventos'
+		visualImageAlt: 'Aluguel de projetores e visuais para eventos'
 	},
 	partner: {
 		badge: 'Nosso parceiro para reservas de hotel em grupo',

@@ -14,7 +14,7 @@ const copy = {
 	categories: {
 		soundImageAlt: 'Professional sound system rental',
 		lightImageAlt: 'Spectacular event lighting rental',
-		visualImageAlt: 'HD event visuals and projectors rental'
+		visualImageAlt: 'Event visuals and projector rental'
 	},
 	// Top Group Express (TGE), partner for group hotel bookings. An independent company: this
 	// copy and its translations state no year, hotel count, minimum rooms or quote time.

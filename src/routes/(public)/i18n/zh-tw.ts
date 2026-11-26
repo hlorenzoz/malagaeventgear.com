@@ -1,6 +1,6 @@
 import type { Copy } from './en';
 
-export const updated = '2026-10-09';
+export const updated = '2026-11-25';
 
 export default {
 	seo: {
@@ -14,7 +14,7 @@ export default {
 	categories: {
 		soundImageAlt: '專業音響系統租賃',
 		lightImageAlt: '絢麗活動燈光租賃',
-		visualImageAlt: '高畫質活動視覺與投影機租賃'
+		visualImageAlt: '活動視覺與投影機租賃'
 	},
 	partner: {
 		badge: '我們的團體飯店訂房合作夥伴',

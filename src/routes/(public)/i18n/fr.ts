@@ -1,6 +1,6 @@
 import type { Copy } from './en';
 
-export const updated = '2026-10-09';
+export const updated = '2026-11-25';
 
 const copy = {
 	seo: {
@@ -15,7 +15,7 @@ const copy = {
 	categories: {
 		soundImageAlt: 'Location de système de son professionnel',
 		lightImageAlt: "Location d'éclairage événementiel spectaculaire",
-		visualImageAlt: 'Location de vidéoprojecteurs et visuels HD pour événements'
+		visualImageAlt: 'Location de vidéoprojecteurs et visuels pour événements'
 	},
 	partner: {
 		badge: 'Notre partenaire pour les réservations hôtelières de groupe',

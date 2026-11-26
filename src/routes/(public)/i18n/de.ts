@@ -1,6 +1,6 @@
 import type { Copy } from './en';
 
-export const updated = '2026-10-09';
+export const updated = '2026-11-25';
 
 export default {
 	seo: {
@@ -15,7 +15,7 @@ export default {
 	categories: {
 		soundImageAlt: 'Professionelle Beschallungsanlage zur Miete',
 		lightImageAlt: 'Spektakuläre Eventbeleuchtung zur Miete',
-		visualImageAlt: 'Beamer und HD-Bilder für Events zur Miete'
+		visualImageAlt: 'Beamer und Bildtechnik für Events zur Miete'
 	},
 	partner: {
 		badge: 'Unser Partner für Hotelbuchungen für Gruppen',

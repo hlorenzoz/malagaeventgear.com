@@ -95,12 +95,13 @@ const t = {
 		title: 'Categorie disponibili',
 		soundTitle: 'Impianti audio',
 		soundText:
-			'Un suono cristallino ad alta fedeltà, ideale per matrimoni intimi o grandi conferenze aziendali. Lavoriamo con marchi leader per garantire la massima fedeltà acustica.',
+			"Un suono cristallino per matrimoni intimi o grandi conferenze aziendali, con casse e subwoofer HK Audio PR:O e microfoni Audix, anche wireless e a collo d'oca.",
 		lightTitle: 'Illuminazione',
 		lightText:
-			"Soluzioni di illuminazione dinamica per creare l'atmosfera perfetta nella tua location.",
+			"Luci che creano l'atmosfera giusta nella tua location, con le barre Eurolite LED KLS-200 e i proiettori ADJ: un Fresnel Encore FRI50Z e un kit di uplighting wireless Element H6.",
 		visualTitle: 'Proiettori e schermi',
-		visualText: 'Immagini nitide e ad alta definizione per presentazioni dal forte impatto visivo.',
+		visualText:
+			"Immagini nitide per presentazioni d'impatto, con i proiettori Vivitek D5 (3000 lumen) e Christie LX505 (5000 lumen) e un selettore di sorgenti Kramer VP-731.",
 		fxTitle: 'Macchina del fumo',
 		fxText:
 			'Aggiungi atmosfera alla tua pista da ballo o al tuo palco con la nostra macchina del fumo professionale Martin Magnum 650.',

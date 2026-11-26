@@ -1,6 +1,6 @@
 import type { Copy } from './en';
 
-export const updated = '2026-10-09';
+export const updated = '2026-11-25';
 
 const copy = {
 	seo: {
@@ -14,7 +14,7 @@ const copy = {
 	categories: {
 		soundImageAlt: '专业音响系统租赁',
 		lightImageAlt: '震撼活动灯光租赁',
-		visualImageAlt: '高清活动视觉设备及投影仪租赁'
+		visualImageAlt: '活动视觉设备及投影仪租赁'
 	},
 	partner: {
 		badge: '我们的团体酒店预订合作伙伴',

@@ -68,7 +68,7 @@ const t = {
 	// Overview (At a Glance: answer-engine optimization)
 	overview: {
 		badge: 'I korthet',
-		sellQ: 'Vad säljer vi?',
+		sellQ: 'Vad erbjuder vi?',
 		sellA:
 			'Vi hyr ut professionell ljud- och bildutrustning, till exempel ljudsystem, scenbelysning, projektorer och dukar, för evenemang i Malaga, Spanien, och på Costa del Sol. Leverans, installation och teknisk support på plats ingår.',
 		whoQ: 'Vem är det för?',
@@ -94,11 +94,13 @@ const t = {
 		title: 'Tillgängliga kategorier',
 		soundTitle: 'Ljudsystem',
 		soundText:
-			'Kristallklart ljud i hög kvalitet, perfekt för intima bröllop eller stora företagskonferenser. Vi arbetar med ledande varumärken för att säkerställa högsta akustiska kvalitet.',
+			'Kristallklart ljud för intima bröllop eller stora företagskonferenser, med högtalare och subbasar från HK Audio PR:O och mikrofoner från Audix, även trådlösa och med svanhals.',
 		lightTitle: 'Belysning',
-		lightText: 'Dynamiska belysningslösningar som skapar den perfekta stämningen i din lokal.',
+		lightText:
+			'Belysning som skapar rätt stämning i lokalen, med ljusramper Eurolite LED KLS-200 och armaturer från ADJ: en Fresnel Encore FRI50Z och ett trådlöst uplightingkit Element H6.',
 		visualTitle: 'Projektorer och dukar',
-		visualText: 'Skarpa bilder i hög definition för presentationer med stort visuellt intryck.',
+		visualText:
+			'Skarpa bilder för presentationer som gör intryck, med projektorerna Vivitek D5 (3000 lumen) och Christie LX505 (5000 lumen) samt källväxlaren Kramer VP-731.',
 		fxTitle: 'Rökmaskin',
 		fxText:
 			'Ge dansgolvet eller scenen mer atmosfär med vår professionella rökmaskin Martin Magnum 650.',

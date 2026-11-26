@@ -68,7 +68,7 @@ const t = {
 	// Overview (At a Glance: answer-engine optimization)
 	overview: {
 		badge: 'Kort fortalt',
-		sellQ: 'Hvad sælger vi?',
+		sellQ: 'Hvad tilbyder vi?',
 		sellA:
 			'Vi udlejer AV-udstyr i topklasse, herunder professionelle lydsystemer, scenebelysning, projektorer og lærreder, til events i Malaga, Spanien, og på Costa del Sol, inklusive levering, opsætning og teknisk support på stedet.',
 		whoQ: 'Hvem er det til?',
@@ -94,11 +94,13 @@ const t = {
 		title: 'Tilgængelige kategorier',
 		soundTitle: 'Lydsystemer',
 		soundText:
-			'Krystalklar lyd i høj kvalitet, ideel til intime bryllupper eller store virksomhedskonferencer. Vi samarbejder med førende mærker for at sikre den bedste akustiske gengivelse.',
+			'Krystalklar lyd til intime bryllupper eller store virksomhedskonferencer, med højttalere og subwoofere fra HK Audio PR:O og mikrofoner fra Audix, også trådløse og med svanehals.',
 		lightTitle: 'Belysning',
-		lightText: 'Dynamiske belysningsløsninger, der skaber den perfekte stemning i dit lokale.',
+		lightText:
+			'Belysning, der skaber den rette stemning i lokalet, med lysbarer Eurolite LED KLS-200 og lamper fra ADJ: en Fresnel Encore FRI50Z og et trådløst uplightingsæt Element H6.',
 		visualTitle: 'Projektorer og lærreder',
-		visualText: 'Skarpe billeder i høj opløsning til præsentationer med stor visuel effekt.',
+		visualText:
+			'Skarpe billeder til præsentationer med gennemslagskraft, med projektorerne Vivitek D5 (3000 lumen) og Christie LX505 (5000 lumen) samt kildeomskifteren Kramer VP-731.',
 		fxTitle: 'Røgmaskine',
 		fxText:
 			'Giv dansegulvet eller scenen ekstra stemning med vores professionelle røgmaskine Martin Magnum 650.',

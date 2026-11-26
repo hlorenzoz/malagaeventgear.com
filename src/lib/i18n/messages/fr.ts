@@ -94,12 +94,13 @@ const t = {
 		title: 'Catégories disponibles',
 		soundTitle: 'Systèmes de son',
 		soundText:
-			"Un son haute fidélité cristallin, idéal pour un mariage intimiste comme pour une grande conférence d'entreprise. Nous travaillons avec les meilleures marques pour garantir la plus haute fidélité acoustique.",
+			"Un son cristallin, pour un mariage intimiste comme pour une grande conférence d'entreprise, avec des enceintes et caissons de basses HK Audio PR:O et des micros Audix, sans fil et col de cygne compris.",
 		lightTitle: 'Éclairage',
 		lightText:
-			"Des solutions d'éclairage dynamiques pour créer l'ambiance parfaite dans votre lieu de réception.",
+			"Un éclairage qui crée l'ambiance de votre lieu, avec les barres Eurolite LED KLS-200 et du matériel ADJ : un Fresnel Encore FRI50Z et un kit d'éclairage d'ambiance sans fil Element H6.",
 		visualTitle: 'Vidéoprojecteurs et écrans',
-		visualText: 'Des visuels nets et haute définition pour des présentations à fort impact visuel.',
+		visualText:
+			'Des visuels nets pour des présentations à fort impact, avec les vidéoprojecteurs Vivitek D5 (3000 lumens) et Christie LX505 (5000 lumens), plus un sélecteur de sources Kramer VP-731.',
 		fxTitle: 'Machine à fumée',
 		fxText:
 			"Ajoutez de l'ambiance à votre piste de danse ou à votre scène avec notre machine à fumée professionnelle Martin Magnum 650.",
