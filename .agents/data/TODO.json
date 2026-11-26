@@ -732,118 +732,6 @@
       ]
     },
     {
-      "id": "#T0166",
-      "estado": "bloqueada",
-      "prioridad": "alta",
-      "tipo": "keywords",
-      "titulo": "Oportunidad de keyword \"speaker rental\" (new_content)",
-      "anotada": "2026-10-29",
-      "hecha": null,
-      "origen": "ubersuggest (seo-opportunities, keyword/new-content/speaker-rental)",
-      "notas": [
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-05",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-12",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-19",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-26",
-        "bloqueada hasta terminar las traducciones de todos los posts"
-      ],
-      "descripcion": [
-        "Ubersuggest SEO Opportunities, KEYWORD_OPPORTUNITY new_content. impacto high, esfuerzo low",
-        "Reporte seo-opportunities de ubersuggest del 2026-10-29."
-      ]
-    },
-    {
-      "id": "#T0132",
-      "estado": "bloqueada",
-      "prioridad": "alta",
-      "tipo": "keywords",
-      "titulo": "Oportunidad de keyword \"audio visual rental company\" (new_content)",
-      "anotada": "2026-10-15",
-      "hecha": null,
-      "origen": "ubersuggest (seo-opportunities, keyword/new-content/audio-visual-rental-company)",
-      "notas": [
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-10-29",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-05",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-12",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-19",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-26",
-        "bloqueada hasta terminar las traducciones de todos los posts"
-      ],
-      "descripcion": [
-        "Ubersuggest SEO Opportunities, KEYWORD_OPPORTUNITY new_content. impacto low, esfuerzo low",
-        "Reporte seo-opportunities de ubersuggest del 2026-10-15."
-      ]
-    },
-    {
-      "id": "#T0081",
-      "estado": "bloqueada",
-      "prioridad": "alta",
-      "tipo": "keywords",
-      "titulo": "Oportunidad de keyword \"sound system rental for events\" (new_content)",
-      "anotada": "2026-10-08",
-      "hecha": null,
-      "origen": "ubersuggest (seo-opportunities, keyword/new-content/sound-system-rental-for-events)",
-      "notas": [
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-10-22",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-10-29",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-05",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-12",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-19",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-26",
-        "bloqueada hasta terminar las traducciones de todos los posts"
-      ],
-      "descripcion": [
-        "Ubersuggest SEO Opportunities, KEYWORD_OPPORTUNITY new_content. impacto low, esfuerzo low",
-        "Reporte seo-opportunities de ubersuggest del 2026-10-08."
-      ]
-    },
-    {
-      "id": "#T0083",
-      "estado": "bloqueada",
-      "prioridad": "alta",
-      "tipo": "keywords",
-      "titulo": "Oportunidad de keyword \"audio visual rental companies\" (existing_content)",
-      "anotada": "2026-10-08",
-      "hecha": null,
-      "origen": "ubersuggest (seo-opportunities, keyword/existing-content/audio-visual-rental-companies)",
-      "notas": [
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-10-15",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-10-22",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-10-29",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-05",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-12",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-19",
-        "cerrada por el reporte de ubersuggest",
-        "reabierta por ubersuggest el 2026-11-26",
-        "bloqueada hasta terminar las traducciones de todos los posts"
-      ],
-      "descripcion": [
-        "Ubersuggest SEO Opportunities, KEYWORD_OPPORTUNITY existing_content. impacto low, esfuerzo low",
-        "Reporte seo-opportunities de ubersuggest del 2026-10-08."
-      ]
-    },
-    {
       "id": "#T0086",
       "estado": "bloqueada",
       "prioridad": "alta",
@@ -1630,6 +1518,118 @@
         "aclarada por el usuario el 2026-10-08: es un sistema de comentarios como el de WordPress. Necesita base de datos integrada y NO se hace por el momento"
       ],
       "descripcion": []
+    },
+    {
+      "id": "#T0166",
+      "estado": "hecha",
+      "prioridad": "alta",
+      "tipo": "keywords",
+      "titulo": "Oportunidad de keyword \"speaker rental\" (new_content)",
+      "anotada": "2026-10-29",
+      "hecha": "2026-11-26",
+      "origen": "ubersuggest (seo-opportunities, keyword/new-content/speaker-rental)",
+      "notas": [
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-05",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-12",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-19",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-26",
+        "cerrada por el reporte de ubersuggest"
+      ],
+      "descripcion": [
+        "Ubersuggest SEO Opportunities, KEYWORD_OPPORTUNITY new_content. impacto high, esfuerzo low",
+        "Reporte seo-opportunities de ubersuggest del 2026-10-29."
+      ]
+    },
+    {
+      "id": "#T0132",
+      "estado": "hecha",
+      "prioridad": "alta",
+      "tipo": "keywords",
+      "titulo": "Oportunidad de keyword \"audio visual rental company\" (new_content)",
+      "anotada": "2026-10-15",
+      "hecha": "2026-11-26",
+      "origen": "ubersuggest (seo-opportunities, keyword/new-content/audio-visual-rental-company)",
+      "notas": [
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-10-29",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-05",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-12",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-19",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-26",
+        "cerrada por el reporte de ubersuggest"
+      ],
+      "descripcion": [
+        "Ubersuggest SEO Opportunities, KEYWORD_OPPORTUNITY new_content. impacto low, esfuerzo low",
+        "Reporte seo-opportunities de ubersuggest del 2026-10-15."
+      ]
+    },
+    {
+      "id": "#T0081",
+      "estado": "hecha",
+      "prioridad": "alta",
+      "tipo": "keywords",
+      "titulo": "Oportunidad de keyword \"sound system rental for events\" (new_content)",
+      "anotada": "2026-10-08",
+      "hecha": "2026-11-26",
+      "origen": "ubersuggest (seo-opportunities, keyword/new-content/sound-system-rental-for-events)",
+      "notas": [
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-10-22",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-10-29",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-05",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-12",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-19",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-26",
+        "cerrada por el reporte de ubersuggest"
+      ],
+      "descripcion": [
+        "Ubersuggest SEO Opportunities, KEYWORD_OPPORTUNITY new_content. impacto low, esfuerzo low",
+        "Reporte seo-opportunities de ubersuggest del 2026-10-08."
+      ]
+    },
+    {
+      "id": "#T0083",
+      "estado": "hecha",
+      "prioridad": "alta",
+      "tipo": "keywords",
+      "titulo": "Oportunidad de keyword \"audio visual rental companies\" (existing_content)",
+      "anotada": "2026-10-08",
+      "hecha": "2026-11-26",
+      "origen": "ubersuggest (seo-opportunities, keyword/existing-content/audio-visual-rental-companies)",
+      "notas": [
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-10-15",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-10-22",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-10-29",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-05",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-12",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-19",
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-11-26",
+        "cerrada por el reporte de ubersuggest"
+      ],
+      "descripcion": [
+        "Ubersuggest SEO Opportunities, KEYWORD_OPPORTUNITY existing_content. impacto low, esfuerzo low",
+        "Reporte seo-opportunities de ubersuggest del 2026-10-08."
+      ]
     },
     {
       "id": "#T0048",
