@@ -1,7 +1,72 @@
 {
 	"version": 1,
-	"updated": "2026-11-25",
+	"updated": "2026-11-26",
 	"reports": [
+		{
+			"date": "2026-11-26",
+			"kind": "seo-opportunities",
+			"status": "ok",
+			"calls": [
+				{
+					"tool": "seo_opportunities",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "article_title_suggestions",
+					"outcome": "ok"
+				},
+				{
+					"tool": "keyword_suggestions",
+					"outcome": "empty"
+				},
+				{
+					"tool": "serp_analysis",
+					"outcome": "ok"
+				},
+				{
+					"tool": "content_ideas",
+					"outcome": "empty"
+				}
+			],
+			"summary": [
+				"seo_opportunities returned 4 keyword opportunities: 3 new_content, 1 existing_content, 0 quick_win.",
+				"SITE_AUDIT counts were all 0."
+			],
+			"findings": [
+				{
+					"key": "keyword/new-content/sound-system-rental-for-events",
+					"title": "Oportunidad de keyword \"sound system rental for events\" (new_content)"
+				},
+				{
+					"key": "keyword/new-content/speaker-rental",
+					"title": "Oportunidad de keyword \"speaker rental\" (new_content)"
+				},
+				{
+					"key": "keyword/new-content/audio-visual-rental-company",
+					"title": "Oportunidad de keyword \"audio visual rental company\" (new_content)"
+				},
+				{
+					"key": "keyword/existing-content/audio-visual-rental-companies",
+					"title": "Oportunidad de keyword \"audio visual rental companies\" (existing_content)"
+				}
+			],
+			"discovered": {
+				"keywords": 4,
+				"aiPrompts": 49
+			}
+		},
 		{
 			"date": "2026-11-25",
 			"kind": "top-pages",

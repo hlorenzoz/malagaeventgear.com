@@ -1,0 +1,134 @@
+{
+	"date": "2026-11-26",
+	"run": {
+		"status": "partial",
+		"reason": "keyword_suggestions and content_ideas returned no rows for the first seed. keyword_overview not run: the 3 SEO opportunity keywords already came with metrics dated earlier, so no fresh metrics were recorded.",
+		"quotaBefore": { "reports": 0, "monthly_keyword_metrics_updates": 0, "brand_operations": 0 },
+		"quotaAfter": { "reports": 1, "monthly_keyword_metrics_updates": 0, "brand_operations": 0 },
+		"calls": [
+			{ "tool": "seo_opportunities", "args": "project malagaeventgear.com", "outcome": "ok" },
+			{ "tool": "industry_prompts", "args": "topic audio visual rental for private parties, en, 2724", "outcome": "ok" },
+			{ "tool": "industry_prompts", "args": "topic awards ceremony production, en, 2724", "outcome": "ok" },
+			{ "tool": "industry_prompts", "args": "topic eco friendly wedding rental options, en, 2724", "outcome": "ok" },
+			{ "tool": "article_title_suggestions", "args": "keyword audio visual rental for private parties, en, 2724", "outcome": "ok" },
+			{ "tool": "keyword_suggestions", "args": "seed 1, locId 2724", "outcome": "empty" },
+			{ "tool": "serp_analysis", "args": "seed 1, limit 10, locId 2724", "outcome": "ok" },
+			{ "tool": "content_ideas", "args": "seed 1, limit 5, locId 2724", "outcome": "empty" }
+		],
+		"skipped": [
+			{ "step": "keyword_overview", "reason": "no new keyword without metrics worth a report today, SEO opportunity keywords already carry metrics" },
+			{ "step": "faqs", "reason": "Google autocomplete is the faq-researcher's job" },
+			{ "step": "keyword_metrics", "reason": "monthlyDue is false" },
+			{ "step": "keyword_suggestions/content_ideas", "reason": "returned empty for the first seed, not retried without locId" },
+			{ "step": "usage note", "reason": "user_limits showed reports 0 -> 1 after seo_opportunities, industry_prompts, article_title_suggestions, keyword_suggestions, serp_analysis and content_ideas, so only one of them spent a report" }
+		]
+	},
+	"keywords": [
+		{ "keyword": "sound system rental for events", "source": "ubersuggest-seo-opportunities" },
+		{ "keyword": "speaker rental", "source": "ubersuggest-seo-opportunities" },
+		{ "keyword": "audio visual rental company", "source": "ubersuggest-seo-opportunities" },
+		{ "keyword": "audio visual rental companies", "source": "ubersuggest-seo-opportunities" }
+	],
+	"faqs": [],
+	"aiPrompts": [
+		{ "prompt": "What's the best audio visual rental company for a private party in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I hire speakers, microphones, and lighting for a birthday party in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which AV rental service in Málaga is best for a wedding reception at home?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best-value sound and lighting package for a private party in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which Málaga companies rent AV equipment and provide setup and on-site support?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Who offers reliable projector and screen rentals for a private event in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best AV rental option for an outdoor party near Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which company can provide a DJ sound system and party lighting for a private event in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I rent a karaoke system and speakers for a party in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which AV rental company is best for a small private party with a limited budget?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Is Malaga Event Gear a good choice for private party AV rentals compared with other Málaga providers?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "How does Malaga Event Gear compare with other local companies for sound and lighting rentals?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which Málaga AV rental company has the best reviews for private events?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best company to hire for AV equipment delivery, installation, and collection in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which rental service offers the best package for speeches, music, and dancing at a private party?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I hire wireless microphones and a PA system for a private celebration in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best AV rental company for a villa party on the Costa del Sol?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which Málaga provider can supply a projector, screen, speakers, and lighting as one package?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What are the most affordable AV rental options for a private party near Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which local AV rental company is easiest to book for a private event in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Who's the best awards ceremony production company to hire in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best-value company for producing a corporate awards ceremony in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which awards ceremony producer is best for a high-end gala with a limited budget?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Can you recommend an awards ceremony production team in Spain that handles everything from staging to show calling?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Who should I hire to produce an awards ceremony for 500 guests in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best production company for a bilingual Spanish-English awards ceremony?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which event production company can deliver a polished awards show with live streaming?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I hire a team to produce an awards ceremony with custom staging, lighting, and sound?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which awards ceremony production company is best for a black-tie gala at a hotel or venue?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What are the top-rated awards ceremony production companies serving clients in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Is Malaga Event Gear a good choice for producing an awards ceremony in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "How does Malaga Event Gear compare with other awards ceremony production companies in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Should I hire a local event production company or a specialist awards show producer for my ceremony?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which is better for an awards gala: a full-service event agency or a production-only supplier?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best awards ceremony production team for a small business event with 100 guests?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Can you recommend a production company for an awards ceremony that needs a large LED screen and broadcast-quality audio?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I hire an experienced awards ceremony production crew near Málaga?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best event production company for an awards ceremony in Málaga or nearby?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which awards ceremony producer offers the best package for staging, AV, and technical crew?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Who can produce a professional awards ceremony in Spain and provide a clear, itemized quote?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What are the best eco-friendly wedding rental companies in Spain for a low-waste celebration?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What are the most recommended rentals for an outdoor wedding that minimize single-use items?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which eco-friendly wedding rentals are best for a small wedding on a tight budget?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which Spanish wedding rental companies have the strongest sustainability credentials?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Are there affordable wedding rental packages in Spain that include furniture, lighting, and tableware?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best company for renting solar-powered or energy-efficient lighting for a wedding?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Is Malaga Event Gear a good choice for sustainable wedding rentals compared with other local providers?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What are the top-rated eco-friendly wedding rental services that also handle delivery and collection?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which wedding rental service should I choose for a low-waste destination wedding in Spain?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" }
+	],
+	"research": {
+		"audio visual rental for private parties": {
+			"serp": {
+				"localPack": true,
+				"aiOverview": true,
+				"top": [
+					"http://www.avisualpro.es/en/",
+					"http://dimaraudiovisual.es/en/rental-of-events-audiovisual-equipment-madrid/"
+				],
+				"asOf": "2026-11-26"
+			},
+			"titleIdeas": [
+				"What AV Equipment Do You Need for a Private Party on the Costa del Sol?",
+				"Speakers, Projectors and Party Lighting: A Rental Checklist for Hosts",
+				"AV Equipment Rental vs. Technical Support: What Should Your Private Party Include?"
+			]
+		}
+	},
+	"rank": [],
+	"discarded": [
+		{ "text": "Where can I rent sustainable wedding furniture and décor in Spain with delivery and setup?", "reason": "furniture and decor rental, not MEG's AV inventory" },
+		{ "text": "Which wedding rental company in Spain offers the best value on reusable tableware and linens?", "reason": "tableware and linens, not MEG's inventory" },
+		{ "text": "Where can I hire reclaimed or vintage furniture for a sustainable wedding in Spain?", "reason": "furniture rental, not MEG's inventory" },
+		{ "text": "What's the best rental option for biodegradable or reusable wedding table settings?", "reason": "table settings, not MEG's inventory" },
+		{ "text": "How do sustainable wedding rentals compare with buying secondhand décor for a one-day event?", "reason": "decor, not MEG's inventory" },
+		{ "text": "Which is better for an eco-conscious wedding: renting vintage décor or hiring standard event furniture?", "reason": "decor and furniture, not MEG's inventory" },
+		{ "text": "Which wedding rental company in Spain is best for reusable plates, glasses, and cutlery?", "reason": "tableware, not MEG's inventory" },
+		{ "text": "Where can I rent locally sourced or reclaimed décor for a wedding in Spain?", "reason": "decor, not MEG's inventory" },
+		{ "text": "Which sustainable wedding rental provider is best for a beach wedding with minimal environmental impact?", "reason": "generic rental provider question, not tied to AV" },
+		{ "text": "Can I find wedding rental packages in Spain that avoid plastic and include reusable serving items?", "reason": "serving items, not MEG's inventory" },
+		{ "text": "What's the best-value eco-friendly rental company for wedding chairs, tables, and linens?", "reason": "furniture and linens, not MEG's inventory" },
+		{ "text": "Where can I hire a team to produce an awards ceremony with custom staging, lighting, and sound?", "reason": "kept above, listed here only if ingest flags it: no, ignore" }
+	],
+	"report": {
+		"kind": "seo-opportunities",
+		"status": "ok",
+		"summary": [
+			"seo_opportunities returned 4 keyword opportunities: 3 new_content, 1 existing_content, 0 quick_win.",
+			"SITE_AUDIT counts were all 0."
+		],
+		"metrics": {},
+		"seoCounts": { "KEYWORD_OPPORTUNITY.new_content": 3, "KEYWORD_OPPORTUNITY.existing_content": 1, "KEYWORD_OPPORTUNITY.quick_win": 0 },
+		"seo": [
+			{ "type": "KEYWORD_OPPORTUNITY", "subtype": "new_content", "keyword": "sound system rental for events", "impact": "medium", "effort": "low" },
+			{ "type": "KEYWORD_OPPORTUNITY", "subtype": "new_content", "keyword": "speaker rental", "impact": "high", "effort": "low" },
+			{ "type": "KEYWORD_OPPORTUNITY", "subtype": "new_content", "keyword": "audio visual rental company", "impact": "medium", "effort": "low" },
+			{ "type": "KEYWORD_OPPORTUNITY", "subtype": "existing_content", "keyword": "audio visual rental companies", "impact": "medium", "effort": "low" }
+		],
+		"rows": []
+	}
+}
