@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-26",
+  "run": {
+    "status": "ok",
+    "calls": [
+      { "tool": "google_suggestions", "args": "company offsite av malaga, incentive trip event planning", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "stage lighting rental, stage monitor rental", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "stage platform rental, audiovisual equipment rental service", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "common av rental mistakes, conference table microphone rental", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "headset lavalier microphone rental, indoor wedding rental essentials", "outcome": "ok" }
+    ]
+  },
+  "seeds": [
+    "company-offsite-av-malaga",
+    "incentive-trip-event-planning",
+    "stage-lighting-rental",
+    "stage-monitor-rental",
+    "stage-platform-rental",
+    "audiovisual-equipment-rental-service",
+    "common-av-rental-mistakes",
+    "conference-table-microphone-rental",
+    "headset-lavalier-microphone-rental",
+    "indoor-wedding-rental-essentials"
+  ],
+  "suggestions": [
+    { "seed": "company-offsite-av-malaga", "phrase": "when does malaga airport open" },
+    { "seed": "stage-monitor-rental", "phrase": "how do stage monitors work" },
+    { "seed": "stage-monitor-rental", "phrase": "what do stage monitors do" },
+    { "seed": "stage-monitor-rental", "phrase": "are stage monitors necessary" },
+    { "seed": "stage-monitor-rental", "phrase": "how stage monitors work" },
+    { "seed": "stage-monitor-rental", "phrase": "how many stage monitors do you need" },
+    { "seed": "stage-monitor-rental", "phrase": "how much does spotahome charge" },
+    { "seed": "stage-monitor-rental", "phrase": "how much does a stage cost to rent" },
+    { "seed": "stage-monitor-rental", "phrase": "how much does a stage cost" },
+    { "seed": "audiovisual-equipment-rental-service", "phrase": "how much does it cost to rent sound equipment" },
+    { "seed": "audiovisual-equipment-rental-service", "phrase": "where to rent sound equipment" },
+    { "seed": "common-av-rental-mistakes", "phrase": "why my renters are unrecoverable" },
+    { "seed": "common-av-rental-mistakes", "phrase": "how to return my car avis" },
+    { "seed": "common-av-rental-mistakes", "phrase": "what is an avalista" },
+    { "seed": "indoor-wedding-rental-essentials", "phrase": "why have a wedding" },
+    { "seed": "indoor-wedding-rental-essentials", "phrase": "how do wedding rentals work" },
+    { "seed": "indoor-wedding-rental-essentials", "phrase": "what do you need to rent for a wedding" },
+    { "seed": "indoor-wedding-rental-essentials", "phrase": "what rentals do you need for a wedding" },
+    { "seed": "indoor-wedding-rental-essentials", "phrase": "is renting wedding items worth it" },
+    { "seed": "indoor-wedding-rental-essentials", "phrase": "are wedding rental companies profitable" },
+    { "seed": "indoor-wedding-rental-essentials", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "indoor-wedding-rental-essentials", "phrase": "how much wedding gift spain" }
+  ]
+}

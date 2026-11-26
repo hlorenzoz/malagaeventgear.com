@@ -87971,7 +87971,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-12",
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "stage-monitor-rental"
           ]
@@ -88061,7 +88061,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-13",
-          "lastSeen": "2026-11-17",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "indoor-wedding-rental-essentials"
           ]
@@ -92824,7 +92824,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-12",
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "stage-monitor-rental"
           ]
@@ -92860,7 +92860,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-13",
-          "lastSeen": "2026-11-21",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "how-to-choose-wedding-rentals",
             "indoor-wedding-rental-essentials",
@@ -94929,7 +94929,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-12",
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "stage-monitor-rental"
           ]
@@ -95327,7 +95327,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-12",
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "stage-monitor-rental"
           ]
@@ -95345,7 +95345,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-12",
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "stage-monitor-rental"
           ]
@@ -95761,7 +95761,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-09-30",
-          "lastSeen": "2026-11-24",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "all-in-one-wedding-rental-packages",
             "eco-friendly-wedding-rental-options",
@@ -96067,7 +96067,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-09-29",
-          "lastSeen": "2026-11-17",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "audiovisual-equipment-rental-service"
           ]
@@ -96146,7 +96146,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-12",
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "stage-monitor-rental"
           ]
@@ -96760,7 +96760,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-09-30",
-          "lastSeen": "2026-11-22",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "all-in-one-wedding-rental-packages",
             "eco-friendly-wedding-rental-options",
@@ -96876,7 +96876,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-12",
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "stage-monitor-rental"
           ]
@@ -97272,7 +97272,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-13",
-          "lastSeen": "2026-11-17",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "common-av-rental-mistakes"
           ]
@@ -98423,7 +98423,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-13",
-          "lastSeen": "2026-11-17",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "indoor-wedding-rental-essentials"
           ]
@@ -99983,7 +99983,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-12",
-          "lastSeen": "2026-11-16",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "stage-monitor-rental"
           ]
@@ -100055,7 +100055,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-13",
-          "lastSeen": "2026-11-21",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "how-to-choose-wedding-rentals",
             "indoor-wedding-rental-essentials",
@@ -101039,7 +101039,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-13",
-          "lastSeen": "2026-11-17",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "common-av-rental-mistakes"
           ]
@@ -102245,7 +102245,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-13",
-          "lastSeen": "2026-11-17",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "indoor-wedding-rental-essentials"
           ]
@@ -103030,6 +103030,24 @@
       }
     },
     {
+      "id": "when-does-malaga-airport-open",
+      "question": "when does malaga airport open",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "sources": {
+        "google-autocomplete": {
+          "firstSeen": "2026-11-26",
+          "lastSeen": "2026-11-26",
+          "seeds": [
+            "company-offsite-av-malaga"
+          ]
+        }
+      }
+    },
+    {
       "id": "when-lighting-a-stage-what-is-most-important",
       "question": "when lighting a stage what is most important",
       "keywordId": "stage-uplighting",
@@ -103200,7 +103218,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-09-29",
-          "lastSeen": "2026-11-17",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "audiovisual-equipment-rental-service"
           ]
@@ -104122,7 +104140,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-09-30",
-          "lastSeen": "2026-11-24",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "all-in-one-wedding-rental-packages",
             "how-to-choose-wedding-rentals",
@@ -104296,7 +104314,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-13",
-          "lastSeen": "2026-11-21",
+          "lastSeen": "2026-11-26",
           "seeds": [
             "common-av-rental-mistakes",
             "managing-last-minute-wedding-rental-changes",
