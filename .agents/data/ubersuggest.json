@@ -1,7 +1,68 @@
 {
 	"version": 1,
-	"updated": "2026-11-26",
+	"updated": "2026-11-27",
 	"reports": [
+		{
+			"date": "2026-11-27",
+			"kind": "ai-visibility",
+			"status": "ok",
+			"calls": [
+				{
+					"tool": "brand_config",
+					"outcome": "ok"
+				},
+				{
+					"tool": "brand_visibility_overview",
+					"outcome": "ok"
+				},
+				{
+					"tool": "brand_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "article_title_suggestions",
+					"outcome": "ok"
+				},
+				{
+					"tool": "keyword_suggestions",
+					"outcome": "empty"
+				},
+				{
+					"tool": "serp_analysis",
+					"outcome": "ok"
+				},
+				{
+					"tool": "content_ideas",
+					"outcome": "empty"
+				},
+				{
+					"tool": "keyword_overview",
+					"outcome": "empty"
+				}
+			],
+			"summary": [
+				"AI visibility 0 percent, total_answers 0, total_prompts 10, total_mentions 0, 2 competitors configured.",
+				"All 10 tracked prompts have 0 answers: not evaluated yet, not proof of absence.",
+				"10 prompts sin evaluar (sin datos)"
+			],
+			"findings": [],
+			"discovered": {
+				"keywords": 0,
+				"aiPrompts": 52
+			}
+		},
 		{
 			"date": "2026-11-26",
 			"kind": "seo-opportunities",
