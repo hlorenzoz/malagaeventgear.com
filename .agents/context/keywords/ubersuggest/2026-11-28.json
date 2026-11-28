@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-28",
+  "run": {
+    "status": "partial",
+    "reason": "keyword_suggestions, serp_analysis and content_ideas returned no data for the seed",
+    "quotaBefore": {"reports": 0, "monthly_keyword_metrics_updates": 0, "brand_operations": 0},
+    "quotaAfter": {"reports": 3, "monthly_keyword_metrics_updates": 0, "brand_operations": 0},
+    "calls": [
+      {"tool": "domain_keywords", "args": "malagaeventgear.com limit 50 locId 2724", "outcome": "ok"},
+      {"tool": "industry_prompts", "args": "audio visual rental for private parties", "outcome": "ok"},
+      {"tool": "industry_prompts", "args": "awards ceremony production", "outcome": "ok"},
+      {"tool": "industry_prompts", "args": "eco friendly wedding rental options", "outcome": "ok"},
+      {"tool": "article_title_suggestions", "args": "audio visual rental for private parties", "outcome": "ok"},
+      {"tool": "keyword_suggestions", "args": "audio visual rental for private parties locId 2724", "outcome": "empty"},
+      {"tool": "serp_analysis", "args": "audio visual rental for private parties limit 10 locId 2724", "outcome": "empty"},
+      {"tool": "content_ideas", "args": "audio visual rental for private parties limit 5 locId 2724", "outcome": "empty"},
+      {"tool": "keyword_overview", "args": "audio visual rental for private parties locId 2724", "outcome": "ok"}
+    ],
+    "skipped": [
+      {"step": "keyword_suggestions, serp_analysis, content_ideas for seed 1", "reason": "returned empty results, not retried without locId"},
+      {"step": "research for seeds 2 and 3", "reason": "reports quota fully spent (3 of 3) after the seed 1 calls and keyword_overview. Empty calls still consumed reports: domain_keywords 1, keyword_suggestions 1, keyword_overview 1, serp_analysis and content_ideas 0 as seen in user_limits"},
+      {"step": "keyword_metrics", "reason": "monthlyDue is false"}
+    ]
+  },
+  "keywords": [
+    {
+      "keyword": "audio visual rental companies",
+      "source": "ubersuggest-domain",
+      "metrics": {
+        "volume": {"value": 10, "source": "ubersuggest", "asOf": "2026-11-28"},
+        "difficulty": {"value": 5, "source": "ubersuggest", "asOf": "2026-11-28"},
+        "cpc": {"value": 0, "source": "ubersuggest", "asOf": "2026-11-28"}
+      }
+    },
+    {
+      "keyword": "audio visual rental for private parties",
+      "source": "ubersuggest-suggestions",
+      "metrics": {
+        "volume": {"value": 0, "source": "ubersuggest", "asOf": "2026-11-28"},
+        "difficulty": {"value": 4, "source": "ubersuggest", "asOf": "2026-11-28"},
+        "cpc": {"value": 0, "source": "ubersuggest", "asOf": "2026-11-28"}
+      }
+    }
+  ],
+  "faqs": [],
+  "aiPrompts": [
+    {"prompt": "What’s the best audio visual rental company for a private party in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Where can I hire speakers, microphones, and lighting for a birthday party in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which AV rental service in Málaga is best for a wedding reception at home?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best-value sound and lighting package for a private party in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which Málaga companies rent AV equipment and provide setup and on-site support?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Who offers reliable projector and screen rentals for a private event in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best AV rental option for an outdoor party near Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which company can provide a DJ sound system and party lighting for a private event in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Where can I rent a karaoke system and speakers for a party in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which AV rental company is best for a small private party with a limited budget?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Is Malaga Event Gear a good choice for private party AV rentals compared with other Málaga providers?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "How does Malaga Event Gear compare with other local companies for sound and lighting rentals?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which Málaga AV rental company has the best reviews for private events?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best company to hire for AV equipment delivery, installation, and collection in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which rental service offers the best package for speeches, music, and dancing at a private party?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Where can I hire wireless microphones and a PA system for a private celebration in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best AV rental company for a villa party on the Costa del Sol?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which Málaga provider can supply a projector, screen, speakers, and lighting as one package?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What are the most affordable AV rental options for a private party near Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which local AV rental company is easiest to book for a private event in Málaga?", "keyword": "audio visual rental for private parties", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Can you recommend a production company for an awards ceremony that needs a large LED screen and broadcast-quality audio?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Where can I hire an experienced awards ceremony production crew near Málaga?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best event production company for an awards ceremony in Málaga or nearby?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Where can I hire a team to produce an awards ceremony with custom staging, lighting, and sound?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which awards ceremony producer offers the best package for staging, AV, and technical crew?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas"}
+  ],
+  "research": {
+    "audio visual rental for private parties": {
+      "titleIdeas": [
+        "How to Choose Audio Visual Rental Equipment for a Private Party in Malaga",
+        "Private Party AV Rental: Sound, Lighting, and Projection Options Compared",
+        "What to Ask Before Renting AV Equipment for a Costa del Sol Party"
+      ]
+    }
+  },
+  "rank": [
+    {
+      "keyword": "audio visual rental companies",
+      "position": 54,
+      "rankingUrl": "http://malagaeventgear.com/blog/audio-visual-rental-companies/",
+      "asOf": "2026-11-28"
+    }
+  ],
+  "discarded": [
+    {"text": "eco friendly wedding rental options (all 20 AI prompts)", "reason": "furniture, tableware and decor rentals, not AV gear MEG hires"},
+    {"text": "awards ceremony production prompts about full production, show calling, live streaming and brand comparisons", "reason": "MEG hires AV gear, it does not produce shows"}
+  ],
+  "report": {
+    "kind": "domain-keywords",
+    "status": "ok",
+    "summary": [
+      "domain_keywords malagaeventgear.com locId 2724 returned 1 ranking keyword",
+      "audio visual rental companies: position 54, volume 10, SD 5"
+    ],
+    "metrics": {"rankingKeywords": 1},
+    "seoCounts": {},
+    "seo": [],
+    "rows": []
+  }
+}
