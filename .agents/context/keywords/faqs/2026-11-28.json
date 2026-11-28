@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-28",
+  "run": {
+    "status": "ok",
+    "calls": [
+      { "tool": "google_suggestions", "args": "eco friendly wedding rental options, essential items for wedding rentals (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "TV screen rental, video switcher rental (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "wedding rentals online, audio visual rental for small businesses (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "audio visual rental for sports events, audio visual rental for trade shows (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "audio visual rental for training sessions, audio visual rental for virtual events (en, es)", "outcome": "ok" }
+    ]
+  },
+  "seeds": [
+    "eco-friendly-wedding-rental-options",
+    "essential-items-for-wedding-rentals",
+    "tv-screen-rental",
+    "video-switcher-rental",
+    "wedding-rentals-online",
+    "audio-visual-rental-for-small-businesses",
+    "audio-visual-rental-for-sports-events",
+    "audio-visual-rental-for-trade-shows",
+    "audio-visual-rental-for-training-sessions",
+    "audio-visual-rental-for-virtual-events"
+  ],
+  "suggestions": [
+    { "seed": "eco-friendly-wedding-rental-options", "phrase": "how much wedding gift spain" },
+    { "seed": "eco-friendly-wedding-rental-options", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "video-switcher-rental", "phrase": "how do video switchers work" },
+    { "seed": "video-switcher-rental", "phrase": "what do video switchers do" },
+    { "seed": "wedding-rentals-online", "phrase": "why have a wedding" },
+    { "seed": "wedding-rentals-online", "phrase": "why have a wedding reddit" },
+    { "seed": "wedding-rentals-online", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "audio-visual-rental-for-trade-shows", "phrase": "is audio visual a trade" },
+    { "seed": "audio-visual-rental-for-training-sessions", "phrase": "how much does it cost to rent a studio for music" }
+  ]
+}
