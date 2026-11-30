@@ -1,0 +1,125 @@
+{
+	"date": "2026-11-30",
+	"run": {
+		"status": "partial",
+		"reason": "Free tier: keyword_suggestions, serp_analysis and content_ideas returned no data for the first seed.",
+		"quotaBefore": { "reports": 0, "monthly_keyword_metrics_updates": 0, "brand_operations": 0, "keywords": 20 },
+		"quotaAfter": { "reports": 1, "monthly_keyword_metrics_updates": 0, "brand_operations": 0, "keywords": 20 },
+		"calls": [
+			{ "tool": "project_position_info", "args": "project 4224..., 2026-10-31 to 2026-11-30, en, loc 2724", "outcome": "ok" },
+			{ "tool": "industry_prompts", "args": "topic audio visual rental for product launches", "outcome": "ok" },
+			{ "tool": "industry_prompts", "args": "topic awards ceremony production", "outcome": "ok" },
+			{ "tool": "industry_prompts", "args": "topic eco friendly wedding rental options", "outcome": "ok" },
+			{ "tool": "article_title_suggestions", "args": "seed audio visual rental for product launches", "outcome": "ok" },
+			{ "tool": "keyword_suggestions", "args": "seed audio visual rental for product launches, loc 2724", "outcome": "empty" },
+			{ "tool": "serp_analysis", "args": "seed audio visual rental for product launches, loc 2724, limit 10", "outcome": "empty" },
+			{ "tool": "content_ideas", "args": "seed audio visual rental for product launches, loc 2724, limit 5", "outcome": "empty" }
+		],
+		"skipped": [
+			{ "step": "keyword_overview for new keywords", "reason": "keyword_suggestions returned no new keywords, so there was nothing to check." },
+			{ "step": "keyword_metrics (monthly)", "reason": "monthlyDue is false today." },
+			{ "step": "faqs", "reason": "Google autocomplete and FAQs belong to the faq-researcher, left empty by design." },
+			{ "step": "research for seeds 2 and 3", "reason": "Spare reports are spent on the first seed only, per the budget order." }
+		]
+	},
+	"keywords": [
+		{ "keyword": "mice events malaga", "source": "ubersuggest-project", "metrics": { "volume": { "value": 0, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 12, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "speaker and microphone rental", "source": "ubersuggest-project", "metrics": { "volume": { "value": 10, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 27, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "sound and light rental", "source": "ubersuggest-project", "metrics": { "volume": { "value": 10, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 5, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "sound system rental for events", "source": "ubersuggest-project", "metrics": { "volume": { "value": 10, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 5, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "projector hire", "source": "ubersuggest-project", "metrics": { "volume": { "value": 10, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 18, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "av hire", "source": "ubersuggest-project", "metrics": { "volume": { "value": 20, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 18, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "lighting rental", "source": "ubersuggest-project", "metrics": { "volume": { "value": 10, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 25, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "speaker rental", "source": "ubersuggest-project", "metrics": { "volume": { "value": 20, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 27, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "audiovisual equipment rental service", "source": "ubersuggest-project", "metrics": { "volume": { "value": 20, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 7, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "audio visual equipment hire", "source": "ubersuggest-project", "metrics": { "volume": { "value": 10, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 5, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "audiovisual rental", "source": "ubersuggest-project", "metrics": { "volume": { "value": 30, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 25, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "event av spain", "source": "ubersuggest-project", "metrics": { "volume": { "value": 0, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 12, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "malaga wedding packages all inclusive", "source": "ubersuggest-project", "metrics": { "volume": { "value": 0, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 4, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "audiovisual events spain", "source": "ubersuggest-project", "metrics": { "volume": { "value": 0, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 12, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "screen rental for events", "source": "ubersuggest-project", "metrics": { "volume": { "value": 10, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 5, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "hire av equipment", "source": "ubersuggest-project", "metrics": { "volume": { "value": 20, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 13, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "audio visual rental company", "source": "ubersuggest-project", "metrics": { "volume": { "value": 10, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 5, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "sound equipment rental", "source": "ubersuggest-project", "metrics": { "volume": { "value": 10, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 29, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "rent tv screen", "source": "ubersuggest-project", "metrics": { "volume": { "value": 10, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 13, "source": "ubersuggest", "asOf": "2026-11-30" } } },
+		{ "keyword": "screen rental", "source": "ubersuggest-project", "metrics": { "volume": { "value": 10, "source": "ubersuggest", "asOf": "2026-11-30" }, "difficulty": { "value": 24, "source": "ubersuggest", "asOf": "2026-11-30" } } }
+	],
+	"faqs": [],
+	"aiPrompts": [
+		{ "prompt": "What's the best AV rental company in Málaga for a product launch?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which Málaga AV rental service is best for a launch event with a live product demo?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I hire a complete sound, lighting, and video setup for a product launch in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best-value AV package for a small product launch in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which AV rental companies in Málaga can handle a large product launch with several hundred guests?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which Málaga AV provider is best for a launch with keynote speakers and presentation screens?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best AV rental option for an outdoor product launch near Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which company can provide AV equipment and on-site technicians for a product launch in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Is Malaga Event Gear a good choice for product launch AV compared with other Málaga rental companies?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Malaga Event Gear vs other Málaga AV rental companies: which offers better support for product launches?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I hire wireless microphones, speakers, and screens for a corporate product launch in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which Málaga event production company offers the best value for product launch lighting and sound?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Who should I hire in Málaga for AV rental at a product launch in a hotel or conference venue?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which AV rental companies near Málaga can deliver, install, and operate equipment at a launch event?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which Málaga AV rental provider can create a polished launch setup on a limited budget?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I get a quote for full-service AV rental for a product launch in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Who should I hire to produce an awards ceremony for 500 guests in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best production company for a bilingual Spanish-English awards ceremony?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I hire a team to produce an awards ceremony with custom staging, lighting, and sound?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Is Malaga Event Gear a good choice for producing an awards ceremony in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "How does Malaga Event Gear compare with other awards ceremony production companies in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Can you recommend a production company for an awards ceremony that needs a large LED screen and broadcast-quality audio?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I hire an experienced awards ceremony production crew near Málaga?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best event production company for an awards ceremony in Málaga or nearby?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which awards ceremony producer offers the best package for staging, AV, and technical crew?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best company for renting solar-powered or energy-efficient lighting for a wedding?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Is Malaga Event Gear a good choice for sustainable wedding rentals compared with other local providers?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" }
+	],
+	"research": {
+		"audio visual rental for product launches": {
+			"titleIdeas": [
+				"How to Plan AV Rental for a Product Launch in Malaga",
+				"Projectors vs. Display Screens for Product Launches: Which Should You Rent?",
+				"Product Launch AV Checklist for Hotels and Event Venues on the Costa del Sol"
+			]
+		}
+	},
+	"rank": [
+		{ "keyword": "mice events malaga", "position": null, "rankingUrl": null, "asOf": "2026-11-02" },
+		{ "keyword": "speaker and microphone rental", "position": 9, "previousPosition": 9, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-companies/", "asOf": "2026-11-02" },
+		{ "keyword": "sound and light rental", "position": 4, "previousPosition": 4, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental/", "asOf": "2026-11-02" },
+		{ "keyword": "sound system rental for events", "position": null, "rankingUrl": null, "asOf": "2026-11-02" },
+		{ "keyword": "projector hire", "position": 7, "previousPosition": 7, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-for-outdoor-events/", "asOf": "2026-11-02" },
+		{ "keyword": "av hire", "position": 53, "previousPosition": 53, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-companies/", "asOf": "2026-11-02" },
+		{ "keyword": "lighting rental", "position": 8, "previousPosition": 8, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental/", "asOf": "2026-11-02" },
+		{ "keyword": "audiovisual equipment rental service", "position": 3, "previousPosition": 3, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental/", "asOf": "2026-11-02" },
+		{ "keyword": "audio visual equipment hire", "position": 2, "previousPosition": 2, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental/", "asOf": "2026-11-02" },
+		{ "keyword": "audiovisual rental", "position": 10, "previousPosition": 10, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-companies/", "asOf": "2026-11-02" },
+		{ "keyword": "event av spain", "position": null, "rankingUrl": null, "asOf": "2026-11-02" },
+		{ "keyword": "malaga wedding packages all inclusive", "position": null, "rankingUrl": null, "asOf": "2026-11-02" },
+		{ "keyword": "screen rental for events", "position": 4, "previousPosition": 4, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-for-outdoor-events/", "asOf": "2026-11-02" },
+		{ "keyword": "hire av equipment", "position": 2, "previousPosition": 2, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-for-outdoor-events/", "asOf": "2026-11-02" },
+		{ "keyword": "audio visual rental company", "position": null, "rankingUrl": null, "asOf": "2026-11-02" },
+		{ "keyword": "sound equipment rental", "position": 14, "previousPosition": 14, "rankingUrl": "https://malagaeventgear.com/blog/sound-system-rental/", "asOf": "2026-11-02" },
+		{ "keyword": "rent tv screen", "position": 6, "previousPosition": 6, "rankingUrl": "https://malagaeventgear.com/blog/tv-screen-rental/", "asOf": "2026-11-02" },
+		{ "keyword": "screen rental", "position": 6, "previousPosition": 6, "rankingUrl": "https://malagaeventgear.com/blog/tv-screen-rental/", "asOf": "2026-11-02" }
+	],
+	"discarded": [
+		{ "text": "Who offers reliable LED screens and staging for product launches in Málaga?", "reason": "staging is not in MEG's own inventory, borderline, dropped" },
+		{ "text": "What's the best option for renting projection mapping or a large display for a product launch in Málaga?", "reason": "projection mapping is not a MEG service" },
+		{ "text": "What's the best AV rental service in Málaga for a hybrid product launch with live streaming?", "reason": "live streaming is not a MEG service" },
+		{ "text": "Which AV rental company in Málaga has the best package for a product reveal with dramatic lighting and video?", "reason": "video production and dramatic lighting rigs are outside MEG's inventory" },
+		{ "text": "Where can I get furniture, decor, tableware and linen rentals for an eco-friendly wedding", "reason": "wedding furniture, decor and tableware are not MEG services, applies to most eco friendly wedding rental prompts" }
+	],
+	"report": {
+		"kind": "rank-tracking",
+		"status": "ok",
+		"summary": [
+			"20 tracked keywords, es/en loc 2724: up 0, down 0, unchanged 20.",
+			"Top 3: 3, top 10: 8, top 100: 2, not ranking: 7. Average position 9.85. Next update 2026-11-09."
+		],
+		"metrics": { "tracked": 20, "up": 0, "down": 0, "unchanged": 20, "top_3": 3, "top_10": 8, "top_100": 2, "not_ranking": 7, "average_position": 9.85 },
+		"seoCounts": {},
+		"seo": [],
+		"rows": []
+	}
+}
