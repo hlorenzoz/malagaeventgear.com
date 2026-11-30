@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "tasks": [
     {
       "id": "#T0085",
@@ -838,21 +838,6 @@
       ]
     },
     {
-      "id": "#T0158",
-      "estado": "pendiente",
-      "prioridad": "media",
-      "tipo": "keywords",
-      "titulo": "Recuperar \"speaker rental\": cayo de 6 a 52",
-      "anotada": "2026-10-26",
-      "hecha": null,
-      "origen": "ubersuggest (rank-tracking, rank/speaker-rental)",
-      "notas": [],
-      "descripcion": [
-        "Base: mejor posicion de los ultimos 90 dias.",
-        "Reporte rank-tracking de ubersuggest del 2026-10-26."
-      ]
-    },
-    {
       "id": "#T0161",
       "estado": "pendiente",
       "prioridad": "media",
@@ -1417,6 +1402,23 @@
         "aclarada por el usuario el 2026-10-08: es un sistema de comentarios como el de WordPress. Necesita base de datos integrada y NO se hace por el momento"
       ],
       "descripcion": []
+    },
+    {
+      "id": "#T0158",
+      "estado": "hecha",
+      "prioridad": "media",
+      "tipo": "keywords",
+      "titulo": "Recuperar \"speaker rental\": cayo de 6 a 52",
+      "anotada": "2026-10-26",
+      "hecha": "2026-11-30",
+      "origen": "ubersuggest (rank-tracking, rank/speaker-rental)",
+      "notas": [
+        "cerrada por el reporte de ubersuggest"
+      ],
+      "descripcion": [
+        "Base: mejor posicion de los ultimos 90 dias.",
+        "Reporte rank-tracking de ubersuggest del 2026-10-26."
+      ]
     },
     {
       "id": "#T0207",
