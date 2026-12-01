@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-01",
+  "run": {
+    "status": "ok",
+    "calls": [
+      { "tool": "google_suggestions", "args": "managing last minute wedding rental changes, mice events in malaga (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "questions about wedding rental policies, styling your wedding rental pieces (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "timeline for booking wedding rentals, audio system calibration (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "audio video rental near me, audio visual hire near me (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "audio visual rental companies, audio visual rental company (en, es)", "outcome": "ok" }
+    ]
+  },
+  "seeds": [
+    "managing-last-minute-wedding-rental-changes",
+    "mice-events-in-malaga",
+    "questions-about-wedding-rental-policies",
+    "styling-your-wedding-rental-pieces",
+    "timeline-for-booking-wedding-rentals",
+    "audio-system-calibration",
+    "audio-video-rental-near-me",
+    "audio-visual-hire-near-me",
+    "audio-visual-rental-companies",
+    "audio-visual-rental-company"
+  ],
+  "suggestions": [
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "how would you handle a last minute change or emergency at a wedding" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "why do weddings last so long" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "why my renters are unrecoverable" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "how long does a wedding last" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "are last minute weddings cheaper" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "how long are rental contracts in spain" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "how to have a last minute wedding" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "how much notice to give tenant uk" },
+    { "seed": "questions-about-wedding-rental-policies", "phrase": "why have a wedding" },
+    { "seed": "questions-about-wedding-rental-policies", "phrase": "what questions to ask when planning a wedding" },
+    { "seed": "styling-your-wedding-rental-pieces", "phrase": "how do wedding rentals work" },
+    { "seed": "styling-your-wedding-rental-pieces", "phrase": "how much wedding gift spain" },
+    { "seed": "styling-your-wedding-rental-pieces", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "timeline-for-booking-wedding-rentals", "phrase": "what time are weddings in spain" },
+    { "seed": "timeline-for-booking-wedding-rentals", "phrase": "how many rooms to book for wedding" },
+    { "seed": "timeline-for-booking-wedding-rentals", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "audio-system-calibration", "phrase": "why is calibration necessary" },
+    { "seed": "audio-system-calibration", "phrase": "why calibration is important" },
+    { "seed": "audio-system-calibration", "phrase": "when to calibrate" },
+    { "seed": "audio-system-calibration", "phrase": "how to use adaptiq audio calibration system" },
+    { "seed": "audio-system-calibration", "phrase": "how to calibrate sound system" },
+    { "seed": "audio-system-calibration", "phrase": "how to calibrate speakers" },
+    { "seed": "audio-video-rental-near-me", "phrase": "what were the video rental stores" },
+    { "seed": "audio-video-rental-near-me", "phrase": "how much does it cost to rent a video camera" },
+    { "seed": "audio-video-rental-near-me", "phrase": "where to rent video equipment" },
+    { "seed": "audio-video-rental-near-me", "phrase": "is there a video rental store near me" },
+    { "seed": "audio-visual-hire-near-me", "phrase": "how much does it cost to hire a sound technician" },
+    { "seed": "audio-visual-hire-near-me", "phrase": "how much does it cost to hire a videographer" },
+    { "seed": "audio-visual-rental-companies", "phrase": "what is an audiovisual platform" },
+    { "seed": "audio-visual-rental-companies", "phrase": "what is the largest audio visual rental company" },
+    { "seed": "audio-visual-rental-company", "phrase": "do rental cars have microphones" },
+    { "seed": "audio-visual-rental-company", "phrase": "what is the largest audio visual rental company" },
+    { "seed": "audio-visual-rental-company", "phrase": "how to start an audio visual company" }
+  ]
+}
