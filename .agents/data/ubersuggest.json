@@ -1,7 +1,69 @@
 {
 	"version": 1,
-	"updated": "2026-11-30",
+	"updated": "2026-12-01",
 	"reports": [
+		{
+			"date": "2026-12-01",
+			"kind": "backlinks",
+			"status": "partial",
+			"reason": "backlink_opportunity returned no opportunities, so only the overview has data.",
+			"calls": [
+				{
+					"tool": "backlinks_overview",
+					"outcome": "ok"
+				},
+				{
+					"tool": "backlink_opportunity",
+					"outcome": "empty"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "article_title_suggestions",
+					"outcome": "ok"
+				},
+				{
+					"tool": "keyword_suggestions",
+					"outcome": "empty"
+				},
+				{
+					"tool": "serp_analysis",
+					"outcome": "empty"
+				},
+				{
+					"tool": "content_ideas",
+					"outcome": "empty"
+				},
+				{
+					"tool": "keyword_overview",
+					"outcome": "ok"
+				},
+				{
+					"tool": "keyword_metrics",
+					"outcome": "ok"
+				}
+			],
+			"summary": [
+				"backlinks_overview: 297 backlinks, 236 referring domains, domain authority 1, 281 follow, 16 nofollow, 0 gov/edu.",
+				"backlink_opportunity for avhirespain.com and sonidomalaga.com returned 0 rows.",
+				"Cost: backlinks_overview and backlink_opportunity together took reports from 0 to 1."
+			],
+			"findings": [],
+			"discovered": {
+				"keywords": 1,
+				"aiPrompts": 42
+			}
+		},
 		{
 			"date": "2026-11-30",
 			"kind": "rank-tracking",

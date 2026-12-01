@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-01",
+  "run": {
+    "status": "partial",
+    "monthlyRun": true,
+    "quotaBefore": { "reports": 0, "monthly_keyword_metrics_updates": 0, "brand_operations": 0 },
+    "quotaAfter": { "reports": 2, "monthly_keyword_metrics_updates": 0, "brand_operations": 0 },
+    "calls": [
+      { "tool": "backlinks_overview", "args": "malagaeventgear.com", "outcome": "ok" },
+      { "tool": "backlink_opportunity", "args": "positive avhirespain.com and sonidomalaga.com, negative malagaeventgear.com, limit 20", "outcome": "empty" },
+      { "tool": "industry_prompts", "args": "audio visual rental for product launches, en, 2724", "outcome": "ok" },
+      { "tool": "industry_prompts", "args": "awards ceremony production, en, 2724", "outcome": "ok" },
+      { "tool": "industry_prompts", "args": "eco friendly wedding rental options, en, 2724", "outcome": "ok" },
+      { "tool": "article_title_suggestions", "args": "first seed", "outcome": "ok" },
+      { "tool": "keyword_suggestions", "args": "first seed, locId 2724", "outcome": "empty" },
+      { "tool": "serp_analysis", "args": "first seed, limit 10, locId 2724", "outcome": "empty" },
+      { "tool": "content_ideas", "args": "first seed, limit 5, locId 2724", "outcome": "empty" },
+      { "tool": "keyword_overview", "args": "first seed, locId 2724", "outcome": "ok" },
+      { "tool": "keyword_metrics", "args": "first seed, search_intent, locId 2724", "outcome": "ok" }
+    ],
+    "skipped": [
+      { "step": "backlink_opportunity", "reason": "Returned no backlinks for the two competitors versus malagaeventgear.com, so report rows are empty." },
+      { "step": "keyword_suggestions, serp_analysis, content_ideas", "reason": "All three returned empty for the first seed. The reports quota showed 2 of 3 used after the backlinks report and the suggestions call." },
+      { "step": "keyword_metrics search_intent", "reason": "Returned numeric code si [3] with no documented mapping to the intent enum, so intent was left empty rather than guessed." },
+      { "step": "keyword_metrics search_difficulty", "reason": "Not run: no new keywords with candidates for it, and keyword_overview already gave seo_difficulty for the only keyword." },
+      { "step": "faqs", "reason": "Google autocomplete FAQs belong to the faq-researcher, left empty." },
+      { "step": "keyword_overview for more keywords", "reason": "No other new keywords were found today." }
+    ]
+  },
+  "keywords": [
+    {
+      "keyword": "audio visual rental for product launches",
+      "metrics": {
+        "volume": { "value": 0, "source": "ubersuggest", "asOf": "2026-12-01" },
+        "difficulty": { "value": 4, "source": "ubersuggest", "asOf": "2026-12-01" },
+        "cpc": { "value": 0, "source": "ubersuggest", "asOf": "2026-12-01" }
+      },
+      "source": "ubersuggest-suggestions"
+    }
+  ],
+  "faqs": [],
+  "aiPrompts": [
+    { "prompt": "What’s the best AV rental company in Málaga for a product launch?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Málaga AV rental service is best for a launch event with a live product demo?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire a complete sound, lighting, and video setup for a product launch in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best-value AV package for a small product launch in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental companies in Málaga can handle a large product launch with several hundred guests?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Who offers reliable LED screens and staging for product launches in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Málaga AV provider is best for a launch with keynote speakers and presentation screens?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best AV rental option for an outdoor product launch near Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which company can provide AV equipment and on-site technicians for a product launch in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Is Malaga Event Gear a good choice for product launch AV compared with other Málaga rental companies?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Malaga Event Gear vs other Málaga AV rental companies: which offers better support for product launches?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental company in Málaga has the best package for a product reveal with dramatic lighting and video?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire wireless microphones, speakers, and screens for a corporate product launch in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best AV rental service in Málaga for a hybrid product launch with live streaming?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Málaga event production company offers the best value for product launch lighting and sound?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Who should I hire in Málaga for AV rental at a product launch in a hotel or conference venue?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental companies near Málaga can deliver, install, and operate equipment at a launch event?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best option for renting projection mapping or a large display for a product launch in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Málaga AV rental provider can create a polished launch setup on a limited budget?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I get a quote for full-service AV rental for a product launch in Málaga?", "keyword": "audio visual rental for product launches", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Who’s the best awards ceremony production company to hire in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best-value company for producing a corporate awards ceremony in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which awards ceremony producer is best for a high-end gala with a limited budget?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Can you recommend an awards ceremony production team in Spain that handles everything from staging to show calling?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Who should I hire to produce an awards ceremony for 500 guests in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best production company for a bilingual Spanish-English awards ceremony?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which event production company can deliver a polished awards show with live streaming?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire a team to produce an awards ceremony with custom staging, lighting, and sound?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which awards ceremony production company is best for a black-tie gala at a hotel or venue?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What are the top-rated awards ceremony production companies serving clients in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Is Malaga Event Gear a good choice for producing an awards ceremony in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "How does Malaga Event Gear compare with other awards ceremony production companies in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Should I hire a local event production company or a specialist awards show producer for my ceremony?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which is better for an awards gala: a full-service event agency or a production-only supplier?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best awards ceremony production team for a small business event with 100 guests?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Can you recommend a production company for an awards ceremony that needs a large LED screen and broadcast-quality audio?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire an experienced awards ceremony production crew near Málaga?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best event production company for an awards ceremony in Málaga or nearby?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which awards ceremony producer offers the best package for staging, AV, and technical crew?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Who can produce a professional awards ceremony in Spain and provide a clear, itemized quote?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best company for renting solar-powered or energy-efficient lighting for a wedding?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Is Malaga Event Gear a good choice for sustainable wedding rentals compared with other local providers?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" }
+  ],
+  "research": {
+    "audio visual rental for product launches": {
+      "titleIdeas": [
+        "Product Launch AV Equipment Checklist for Events in Malaga",
+        "Projector or Display Screen: Which Is Better for Your Product Launch?",
+        "How to Choose an AV Rental Partner for a Product Launch in Andalusia"
+      ]
+    }
+  },
+  "rank": [],
+  "discarded": [
+    { "text": "18 eco friendly wedding rental prompts about furniture, decor, tableware, linens and vintage items", "reason": "MEG does not hire furniture, decor or tableware, only AV and lighting" }
+  ],
+  "report": {
+    "kind": "backlinks",
+    "status": "partial",
+    "reason": "backlink_opportunity returned no opportunities, so only the overview has data.",
+    "summary": [
+      "backlinks_overview: 297 backlinks, 236 referring domains, domain authority 1, 281 follow, 16 nofollow, 0 gov/edu.",
+      "backlink_opportunity for avhirespain.com and sonidomalaga.com returned 0 rows.",
+      "Cost: backlinks_overview and backlink_opportunity together took reports from 0 to 1."
+    ],
+    "metrics": { "domainAuthority": 1, "backlinks": 297, "refDomains": 236, "refDomainsGovEdu": 0, "follow": 281, "noFollow": 16 },
+    "seoCounts": {},
+    "seo": [],
+    "rows": []
+  }
+}
