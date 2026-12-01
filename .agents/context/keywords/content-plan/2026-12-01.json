@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-01",
+  "run": {
+    "status": "ok",
+    "reason": "just content-candidates devolvio 0 candidatos (solo FAQs nuevas sin cluster asignado). No hay nada que decidir hoy.",
+    "candidatesReviewed": 0,
+    "tier": { "level": 100, "value": 149.5, "export": "2026-09-29" }
+  },
+  "todo": [],
+  "items": []
+}
