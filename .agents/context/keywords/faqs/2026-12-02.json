@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "run": {
+    "status": "ok",
+    "calls": [
+      { "tool": "google_suggestions", "args": "audio visual rental for charity fundraisers, audio visual rental for conferences (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "timeline for reserving wedding rentals, timing your wedding rental bookings (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "weather considerations for outdoor rentals, audio visual rental (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "audio visual rental for art exhibitions, audio visual rental for corporate events (en, es)", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "audio visual rental for corporate meetings, audio visual rental for gala dinners (en, es)", "outcome": "ok" }
+    ]
+  },
+  "seeds": [
+    "audio-visual-rental-for-charity-fundraisers",
+    "audio-visual-rental-for-conferences",
+    "timeline-for-reserving-wedding-rentals",
+    "timing-your-wedding-rental-bookings",
+    "weather-considerations-for-outdoor-rentals",
+    "audio-visual-rental",
+    "audio-visual-rental-for-art-exhibitions",
+    "audio-visual-rental-for-corporate-events",
+    "audio-visual-rental-for-corporate-meetings",
+    "audio-visual-rental-for-gala-dinners"
+  ],
+  "suggestions": [
+    { "seed": "audio-visual-rental-for-charity-fundraisers", "phrase": "how to fundraise for a short film" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "what time are weddings in spain" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "why do weddings take so long" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "who finalizes weddings" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "how long reception wedding" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "how long is a wedding from start to finish" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "timeline-for-reserving-wedding-rentals", "phrase": "how much wedding gift spain" },
+    { "seed": "timing-your-wedding-rental-bookings", "phrase": "what time are weddings in spain" },
+    { "seed": "timing-your-wedding-rental-bookings", "phrase": "what time do weddings usually start and end" },
+    { "seed": "timing-your-wedding-rental-bookings", "phrase": "how many hours to book wedding venue" },
+    { "seed": "timing-your-wedding-rental-bookings", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "weather-considerations-for-outdoor-rentals", "phrase": "are air tents good in wind" },
+    { "seed": "weather-considerations-for-outdoor-rentals", "phrase": "which weather conditions can be expected during summer over land in the centre of a cold air pool" },
+    { "seed": "audio-visual-rental-for-gala-dinners", "phrase": "what is gala food theme" },
+    { "seed": "audio-visual-rental-for-gala-dinners", "phrase": "what is a gala dinner in spain" },
+    { "seed": "audio-visual-rental-for-gala-dinners", "phrase": "what cuisine is gala" },
+    { "seed": "audio-visual-rental-for-gala-dinners", "phrase": "what food is served at a gala dinner" }
+  ]
+}
