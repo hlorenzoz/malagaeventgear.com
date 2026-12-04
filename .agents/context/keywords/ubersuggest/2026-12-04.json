@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-04",
+  "run": {
+    "status": "partial",
+    "reason": "keyword_suggestions, serp_analysis and content_ideas returned nothing for the first seed",
+    "quotaBefore": { "reports": 0, "monthly_keyword_metrics_updates": 0, "brand_operations": 0 },
+    "quotaAfter": { "reports": 1, "monthly_keyword_metrics_updates": 0, "brand_operations": 0 },
+    "calls": [
+      { "tool": "user_limits", "outcome": "ok" },
+      { "tool": "list_projects", "outcome": "ok" },
+      { "tool": "brand_config", "args": "project malagaeventgear.com", "outcome": "ok" },
+      { "tool": "brand_visibility_overview", "args": "project malagaeventgear.com", "outcome": "ok" },
+      { "tool": "brand_prompts", "args": "project malagaeventgear.com", "outcome": "ok" },
+      { "tool": "industry_prompts", "args": "seed audio visual rental for remote presentations", "outcome": "ok" },
+      { "tool": "industry_prompts", "args": "seed awards ceremony production", "outcome": "ok" },
+      { "tool": "industry_prompts", "args": "seed eco friendly wedding rental options", "outcome": "ok" },
+      { "tool": "article_title_suggestions", "args": "first seed", "outcome": "ok" },
+      { "tool": "keyword_suggestions", "args": "first seed locId 2724", "outcome": "empty" },
+      { "tool": "serp_analysis", "args": "first seed limit 10 locId 2724", "outcome": "empty" },
+      { "tool": "content_ideas", "args": "first seed limit 5 locId 2724", "outcome": "empty" }
+    ],
+    "skipped": [
+      { "step": "keyword_suggestions for seeds 2 and 3", "reason": "first seed returned no results, long-tail seeds unlikely to differ" },
+      { "step": "keyword_overview", "reason": "no new keywords without metrics today" },
+      { "step": "keyword_metrics", "reason": "monthlyDue is false" },
+      { "step": "faqs", "reason": "left empty by design, faq-researcher owns them" }
+    ]
+  },
+  "keywords": [],
+  "faqs": [],
+  "aiPrompts": [
+    { "prompt": "Where can I hire a sound system and microphones for a corporate event in Malaga, Spain?", "keyword": "Sound System Hire", "source": "ubersuggest-brand", "visibility": { "mentioned": false, "evaluated": false, "position": null, "brands": [], "provider": "all", "asOf": "2026-12-04" } },
+    { "prompt": "Which company rents PA speakers and wireless microphones for a wedding on the Costa del Sol?", "keyword": "Sound System Hire", "source": "ubersuggest-brand", "visibility": { "mentioned": false, "evaluated": false, "position": null, "brands": [], "provider": "all", "asOf": "2026-12-04" } },
+    { "prompt": "Where can I rent a projector and screen for a conference in Malaga?", "keyword": "Projector and Screen Rental", "source": "ubersuggest-brand", "visibility": { "mentioned": false, "evaluated": false, "position": null, "brands": [], "provider": "all", "asOf": "2026-12-04" } },
+    { "prompt": "Who rents TV screens for exhibitor stands at a trade fair in Malaga?", "keyword": "Projector and Screen Rental", "source": "ubersuggest-brand", "visibility": { "mentioned": false, "evaluated": false, "position": null, "brands": [], "provider": "all", "asOf": "2026-12-04" } },
+    { "prompt": "Which company provides sound and lighting hire for weddings in Marbella?", "keyword": "Wedding Sound and Lighting", "source": "ubersuggest-brand", "visibility": { "mentioned": false, "evaluated": false, "position": null, "brands": [], "provider": "all", "asOf": "2026-12-04" } },
+    { "prompt": "How much does a wedding sound and lighting package cost in Malaga, Spain?", "keyword": "Wedding Sound and Lighting", "source": "ubersuggest-brand", "visibility": { "mentioned": false, "evaluated": false, "position": null, "brands": [], "provider": "all", "asOf": "2026-12-04" } },
+    { "prompt": "Which AV rental company in Malaga offers packages for conferences and congresses?", "keyword": "Conference and MICE AV", "source": "ubersuggest-brand", "visibility": { "mentioned": false, "evaluated": false, "position": null, "brands": [], "provider": "all", "asOf": "2026-12-04" } },
+    { "prompt": "Who provides audiovisual equipment and a technician for a hotel meeting in Torremolinos?", "keyword": "Conference and MICE AV", "source": "ubersuggest-brand", "visibility": { "mentioned": false, "evaluated": false, "position": null, "brands": [], "provider": "all", "asOf": "2026-12-04" } },
+    { "prompt": "Where can I rent event lighting in Malaga, Spain?", "keyword": "Event Lighting and Effects", "source": "ubersuggest-brand", "visibility": { "mentioned": false, "evaluated": false, "position": null, "brands": [], "provider": "all", "asOf": "2026-12-04" } },
+    { "prompt": "Where can I hire a smoke machine for a party on the Costa del Sol?", "keyword": "Event Lighting and Effects", "source": "ubersuggest-brand", "visibility": { "mentioned": false, "evaluated": false, "position": null, "brands": [], "provider": "all", "asOf": "2026-12-04" } },
+
+    { "prompt": "Best AV rental company in Málaga for a remote presentation with a live audience", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I rent a projector, screen, and microphones for a hybrid presentation in Málaga?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Málaga AV rental service is best for a presentation with remote speakers joining by video?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Best value AV equipment rental in Málaga for a small hybrid business event", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Who can provide and set up cameras, microphones, and streaming equipment for a remote presentation in Málaga?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "AV rental with on-site technical support for a hybrid conference in Málaga", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental company in Málaga can handle reliable video conferencing for a corporate presentation?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best rental setup for presenting remotely from a hotel or conference venue in Málaga?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Can I rent a complete hybrid presentation package with delivery and setup in Málaga?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Best AV rental option in Málaga for connecting a remote presenter to an in-person audience", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Should I hire an AV company or rent equipment for a hybrid presentation in Málaga?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which is better for a remote presentation: a webcam-based setup or a professional camera and microphone rental?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "How does Malaga Event Gear compare with other AV rental companies in Málaga for hybrid presentations?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Is Malaga Event Gear a good choice for renting AV equipment for a remote presentation?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Best AV rental service near Málaga for a presentation with video conferencing and audience Q&A", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire a technician to manage sound and video for a hybrid event in Málaga?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Top-rated AV rental companies in Málaga for corporate presentations with remote attendees", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Málaga AV rental company offers the best package for a projector, PA system, and video call setup?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Affordable AV rental in Málaga for a hybrid presentation with fewer than 50 attendees", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I rent professional audio and video equipment for a remote presentation in Málaga?", "keyword": "audio visual rental for remote presentations", "source": "ubersuggest-ai-prompt-ideas" },
+
+    { "prompt": "What’s the best production company for a bilingual Spanish-English awards ceremony?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which event production company can deliver a polished awards show with live streaming?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire a team to produce an awards ceremony with custom staging, lighting, and sound?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Is Malaga Event Gear a good choice for producing an awards ceremony in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "How does Malaga Event Gear compare with other awards ceremony production companies in Spain?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Can you recommend a production company for an awards ceremony that needs a large LED screen and broadcast-quality audio?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire an experienced awards ceremony production crew near Málaga?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best event production company for an awards ceremony in Málaga or nearby?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which awards ceremony producer offers the best package for staging, AV, and technical crew?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Who can produce a professional awards ceremony in Spain and provide a clear, itemized quote?", "keyword": "awards ceremony production", "source": "ubersuggest-ai-prompt-ideas" },
+
+    { "prompt": "What’s the best company for renting solar-powered or energy-efficient lighting for a wedding?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Is Malaga Event Gear a good choice for sustainable wedding rentals compared with other local providers?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" }
+  ],
+  "research": {
+    "audio visual rental for remote presentations": {
+      "titleIdeas": [
+        "How to Plan AV Rental for a Remote Presentation in Malaga",
+        "Projector or Display Screen: Which Works Better for a Remote Presentation?",
+        "Remote Presentation AV Checklist for Corporate Events in Andalusia"
+      ]
+    }
+  },
+  "rank": [],
+  "discarded": [
+    { "text": "Generic awards ceremony producer prompts (best, best-value, high-end, 500 guests, black-tie, top-rated, full-service vs production-only, 100 guests)", "reason": "full show production and staging, MEG supplies AV only" },
+    { "text": "Eco wedding prompts about furniture, decor, tableware, linens, plastic and generic eco rental companies", "reason": "MEG does not rent furniture, decor or tableware" }
+  ],
+  "report": {
+    "kind": "ai-visibility",
+    "status": "ok",
+    "summary": [
+      "AI visibility 0 percent, 0 mentions, total_answers 0, total_prompts 10, tracked competitors 0 in overview.",
+      "All 10 tracked prompts have 0 answers: not evaluated yet. Update frequency MONTHLY."
+    ],
+    "metrics": { "visibility_percentage": 0, "total_mentions": 0, "total_answers": 0, "total_prompts": 10, "total_competitors": 0 },
+    "seoCounts": {},
+    "seo": [],
+    "rows": []
+  }
+}

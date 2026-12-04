@@ -1,7 +1,72 @@
 {
 	"version": 1,
-	"updated": "2026-12-03",
+	"updated": "2026-12-04",
 	"reports": [
+		{
+			"date": "2026-12-04",
+			"kind": "ai-visibility",
+			"status": "ok",
+			"calls": [
+				{
+					"tool": "user_limits",
+					"outcome": "ok"
+				},
+				{
+					"tool": "list_projects",
+					"outcome": "ok"
+				},
+				{
+					"tool": "brand_config",
+					"outcome": "ok"
+				},
+				{
+					"tool": "brand_visibility_overview",
+					"outcome": "ok"
+				},
+				{
+					"tool": "brand_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "article_title_suggestions",
+					"outcome": "ok"
+				},
+				{
+					"tool": "keyword_suggestions",
+					"outcome": "empty"
+				},
+				{
+					"tool": "serp_analysis",
+					"outcome": "empty"
+				},
+				{
+					"tool": "content_ideas",
+					"outcome": "empty"
+				}
+			],
+			"summary": [
+				"AI visibility 0 percent, 0 mentions, total_answers 0, total_prompts 10, tracked competitors 0 in overview.",
+				"All 10 tracked prompts have 0 answers: not evaluated yet. Update frequency MONTHLY.",
+				"10 prompts sin evaluar (sin datos)"
+			],
+			"findings": [],
+			"discovered": {
+				"keywords": 0,
+				"aiPrompts": 42
+			}
+		},
 		{
 			"date": "2026-12-03",
 			"kind": "seo-opportunities",
