@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-04",
+  "run": {
+    "status": "ok",
+    "candidatesReviewed": 0,
+    "reason": "just content-candidates devolvio 0 candidatos (solo newFaqs sin asignar, que no son candidatos). Sin items. T0002 no tiene descripcion suficiente para priorizar.",
+    "tier": { "level": 100, "value": 149.5, "export": "2026-09-29" }
+  },
+  "todo": [],
+  "items": []
+}
