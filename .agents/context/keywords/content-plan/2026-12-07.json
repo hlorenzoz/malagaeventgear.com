@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-07",
+  "run": {
+    "status": "ok",
+    "candidatesReviewed": 0,
+    "reason": "No quedan candidatos pendientes en just content-candidates (0 candidates). Las newFaqs sin cluster no se deciden sin candidato asociado.",
+    "tier": { "level": 100, "value": 149.5, "export": "2026-09-29" }
+  },
+  "todo": [],
+  "items": []
+}
