@@ -1,7 +1,60 @@
 {
 	"version": 1,
-	"updated": "2026-12-07",
+	"updated": "2026-12-08",
 	"reports": [
+		{
+			"date": "2026-12-08",
+			"kind": "backlinks",
+			"status": "partial",
+			"reason": "backlinks_overview answered, backlink_opportunity returned no rows for the two competitors",
+			"calls": [
+				{
+					"tool": "backlinks_overview",
+					"outcome": "ok"
+				},
+				{
+					"tool": "backlink_opportunity",
+					"outcome": "empty"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "article_title_suggestions",
+					"outcome": "ok"
+				},
+				{
+					"tool": "keyword_suggestions",
+					"outcome": "empty"
+				},
+				{
+					"tool": "serp_analysis",
+					"outcome": "empty"
+				},
+				{
+					"tool": "content_ideas",
+					"outcome": "empty"
+				}
+			],
+			"summary": [
+				"Backlinks overview: domainAuthority 1, backlinks 810, refDomains 739, refDomainsGovEdu 0, follow 791, noFollow 19.",
+				"backlink_opportunity returned no rows. Together the two backlinks calls took reports from 0 to 1."
+			],
+			"findings": [],
+			"discovered": {
+				"keywords": 0,
+				"aiPrompts": 42
+			}
+		},
 		{
 			"date": "2026-12-07",
 			"kind": "rank-tracking",
