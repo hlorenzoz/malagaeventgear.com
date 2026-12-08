@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-08",
+  "run": {
+    "status": "ok",
+    "reason": "No quedan candidatos pendientes en content-candidates (0 candidatos). Tier Level 100 (export 2026-09-29).",
+    "candidatesReviewed": 0,
+    "tier": { "level": 100, "value": 149.5, "export": "2026-09-29" }
+  },
+  "todo": [],
+  "items": []
+}
