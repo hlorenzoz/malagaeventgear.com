@@ -92746,7 +92746,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-15",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-audio-visual-rental-works"
           ]
@@ -92833,7 +92833,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-15",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-audio-visual-rental-works"
           ]
@@ -92959,7 +92959,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-12",
-          "lastSeen": "2026-11-28",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "video-switcher-rental"
           ]
@@ -92977,7 +92977,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-13",
-          "lastSeen": "2026-12-07",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-to-choose-wedding-rentals",
             "indoor-wedding-rental-essentials",
@@ -94507,7 +94507,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94540,7 +94540,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94576,7 +94576,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94594,7 +94594,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-15",
-          "lastSeen": "2026-11-30",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need",
             "projector-lumens-for-conference-room"
@@ -94613,7 +94613,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94631,7 +94631,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94649,7 +94649,25 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
+          "seeds": [
+            "how-many-lumens-do-i-need"
+          ]
+        }
+      }
+    },
+    {
+      "id": "how-many-lumens-do-i-need-for-an-outside-light",
+      "question": "how many lumens do i need for an outside light",
+      "keywordId": "how-many-lumens-do-i-need",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "sources": {
+        "google-autocomplete": {
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94667,7 +94685,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94685,7 +94703,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94721,7 +94739,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94739,7 +94757,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-11-01",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94757,7 +94775,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94793,7 +94811,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -94811,7 +94829,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-many-lumens-do-i-need"
           ]
@@ -95408,7 +95426,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-15",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-audio-visual-rental-works"
           ]
@@ -95896,7 +95914,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-09-30",
-          "lastSeen": "2026-12-07",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "all-in-one-wedding-rental-packages",
             "eco-friendly-wedding-rental-options",
@@ -96020,7 +96038,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-15",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-audio-visual-rental-works"
           ]
@@ -96129,7 +96147,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-15",
-          "lastSeen": "2026-12-07",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "audio-visual-rental-for-training-sessions",
             "how-audio-visual-rental-works"
@@ -96677,7 +96695,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-15",
-          "lastSeen": "2026-12-04",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-to-choose-wedding-rentals",
             "protecting-your-wedding-rental-items",
@@ -96895,7 +96913,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-09-30",
-          "lastSeen": "2026-12-06",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "all-in-one-wedding-rental-packages",
             "eco-friendly-wedding-rental-options",
@@ -97155,7 +97173,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-15",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-to-choose-wedding-rentals"
           ]
@@ -97173,7 +97191,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-15",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-audio-visual-rental-works"
           ]
@@ -99760,7 +99778,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-09-30",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "av-equipment-checklist-for-conference",
             "av-equipment-needed-for-a-conference"
@@ -100154,7 +100172,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-12",
-          "lastSeen": "2026-11-28",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "video-switcher-rental"
           ]
@@ -100208,7 +100226,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-13",
-          "lastSeen": "2026-12-06",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "how-to-choose-wedding-rentals",
             "indoor-wedding-rental-essentials",
@@ -100459,7 +100477,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-16",
-          "lastSeen": "2026-11-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "av-equipment-needed-for-a-conference"
           ]
@@ -101057,7 +101075,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-14",
-          "lastSeen": "2026-12-06",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "audio-visual-rental-planning-timeline",
             "audio-visual-rental-safety-guidelines",
@@ -101135,7 +101153,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-10-29",
-          "lastSeen": "2026-10-29",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "video-switcher-rental"
           ]
@@ -104329,7 +104347,7 @@
       "sources": {
         "google-autocomplete": {
           "firstSeen": "2026-09-30",
-          "lastSeen": "2026-12-07",
+          "lastSeen": "2026-12-08",
           "seeds": [
             "all-in-one-wedding-rental-packages",
             "how-to-choose-wedding-rentals",
