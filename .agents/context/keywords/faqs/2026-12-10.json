@@ -1,0 +1,88 @@
+{
+	"date": "2026-12-10",
+	"run": {
+		"status": "ok",
+		"calls": [
+			{
+				"tool": "google_suggestions",
+				"args": "projector lumens for conference room, protecting your wedding rental items (en, es)",
+				"outcome": "ok"
+			},
+			{
+				"tool": "google_suggestions",
+				"args": "unique wedding ceremony rentals, wedding rentals near me (en, es)",
+				"outcome": "ok"
+			},
+			{
+				"tool": "google_suggestions",
+				"args": "wireless handheld microphone rental, audio system calibration (en, es)",
+				"outcome": "ok"
+			},
+			{
+				"tool": "google_suggestions",
+				"args": "audio video rental near me, audio visual hire near me (en, es)",
+				"outcome": "ok"
+			},
+			{
+				"tool": "google_suggestions",
+				"args": "audio visual rental companies, audio visual rental company (en, es)",
+				"outcome": "ok"
+			}
+		]
+	},
+	"seeds": [
+		"projector-lumens-for-conference-room",
+		"protecting-your-wedding-rental-items",
+		"unique-wedding-ceremony-rentals",
+		"wedding-rentals-near-me",
+		"wireless-handheld-microphone-rental",
+		"audio-system-calibration",
+		"audio-video-rental-near-me",
+		"audio-visual-hire-near-me",
+		"audio-visual-rental-companies",
+		"audio-visual-rental-company"
+	],
+	"suggestions": [
+		{ "seed": "projector-lumens-for-conference-room", "phrase": "how many lumens for conference room projector" },
+		{ "seed": "projector-lumens-for-conference-room", "phrase": "how many lumens do i need for a projector in a bright room" },
+		{ "seed": "projector-lumens-for-conference-room", "phrase": "how to calculate lumen in a room" },
+		{ "seed": "projector-lumens-for-conference-room", "phrase": "how many ansi lumens for indoor projector" },
+		{ "seed": "projector-lumens-for-conference-room", "phrase": "how many lumens do i need projector" },
+		{ "seed": "projector-lumens-for-conference-room", "phrase": "how many lumens should a projector have" },
+		{ "seed": "protecting-your-wedding-rental-items", "phrase": "why have a wedding" },
+		{ "seed": "protecting-your-wedding-rental-items", "phrase": "why my renters are unrecoverable" },
+		{ "seed": "protecting-your-wedding-rental-items", "phrase": "what are the rules for getting married in spain" },
+		{ "seed": "protecting-your-wedding-rental-items", "phrase": "who pays for a wedding in spain" },
+		{ "seed": "protecting-your-wedding-rental-items", "phrase": "who can marry you in spain" },
+		{ "seed": "protecting-your-wedding-rental-items", "phrase": "how much wedding gift spain" },
+		{ "seed": "protecting-your-wedding-rental-items", "phrase": "how much does it cost a wedding in spain" },
+		{ "seed": "protecting-your-wedding-rental-items", "phrase": "how much to give for a spanish wedding" },
+		{ "seed": "protecting-your-wedding-rental-items", "phrase": "how much should a wedding cost" },
+		{ "seed": "wedding-rentals-near-me", "phrase": "how much does it cost to rent a wedding venue" },
+		{ "seed": "wedding-rentals-near-me", "phrase": "is it cheaper to buy or rent wedding decor" },
+		{ "seed": "wedding-rentals-near-me", "phrase": "how much do rentals cost for a wedding" },
+		{ "seed": "wedding-rentals-near-me", "phrase": "why have a wedding" },
+		{ "seed": "wedding-rentals-near-me", "phrase": "how much does it cost to rent a barn for a wedding" },
+		{ "seed": "wedding-rentals-near-me", "phrase": "how much are party bus rentals near me" },
+		{ "seed": "wedding-rentals-near-me", "phrase": "how much does it cost a wedding in spain" },
+		{ "seed": "wireless-handheld-microphone-rental", "phrase": "can cell phones interfere with wireless microphones" },
+		{ "seed": "wireless-handheld-microphone-rental", "phrase": "can i use my phone as a wireless microphone" },
+		{ "seed": "wireless-handheld-microphone-rental", "phrase": "what is the best wireless microphone" },
+		{ "seed": "audio-system-calibration", "phrase": "how to use adaptiq audio calibration system" },
+		{ "seed": "audio-system-calibration", "phrase": "how to calibrate sound system" },
+		{ "seed": "audio-system-calibration", "phrase": "how to calibrate speakers" },
+		{ "seed": "audio-video-rental-near-me", "phrase": "what were the video rental stores" },
+		{ "seed": "audio-video-rental-near-me", "phrase": "how much does it cost to rent a video camera" },
+		{ "seed": "audio-video-rental-near-me", "phrase": "where to rent video equipment" },
+		{ "seed": "audio-video-rental-near-me", "phrase": "is there a video rental store near me" },
+		{ "seed": "audio-visual-hire-near-me", "phrase": "how much does it cost to hire a sound technician" },
+		{ "seed": "audio-visual-hire-near-me", "phrase": "how much does it cost to hire a videographer" },
+		{ "seed": "audio-visual-hire-near-me", "phrase": "how much is it to hire a videographer" },
+		{ "seed": "audio-visual-rental-companies", "phrase": "what is an audiovisual platform" },
+		{ "seed": "audio-visual-rental-companies", "phrase": "what is the largest audio visual rental company" },
+		{ "seed": "audio-visual-rental-company", "phrase": "do rental cars have microphones" },
+		{ "seed": "audio-visual-rental-company", "phrase": "do enterprise rentals have cameras" },
+		{ "seed": "audio-visual-rental-company", "phrase": "what is the largest audio visual rental company" },
+		{ "seed": "audio-visual-rental-company", "phrase": "how to start an audio visual company" }
+	]
+}
