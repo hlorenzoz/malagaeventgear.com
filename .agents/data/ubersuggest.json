@@ -1,7 +1,105 @@
 {
 	"version": 1,
-	"updated": "2026-12-10",
+	"updated": "2026-12-11",
 	"reports": [
+		{
+			"date": "2026-12-11",
+			"kind": "ai-visibility",
+			"status": "ok",
+			"calls": [
+				{
+					"tool": "user_limits",
+					"outcome": "ok"
+				},
+				{
+					"tool": "list_projects",
+					"outcome": "ok"
+				},
+				{
+					"tool": "brand_config",
+					"outcome": "ok"
+				},
+				{
+					"tool": "brand_visibility_overview",
+					"outcome": "ok"
+				},
+				{
+					"tool": "brand_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "article_title_suggestions",
+					"outcome": "ok"
+				},
+				{
+					"tool": "keyword_suggestions",
+					"outcome": "empty"
+				},
+				{
+					"tool": "serp_analysis",
+					"outcome": "empty"
+				},
+				{
+					"tool": "content_ideas",
+					"outcome": "empty"
+				},
+				{
+					"tool": "keyword_overview",
+					"outcome": "ok"
+				},
+				{
+					"tool": "keyword_overview",
+					"outcome": "ok"
+				},
+				{
+					"tool": "user_limits",
+					"outcome": "ok"
+				},
+				{
+					"tool": "user_limits",
+					"outcome": "ok"
+				},
+				{
+					"tool": "list_projects",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "article_title_suggestions",
+					"outcome": "ok"
+				},
+				{
+					"tool": "user_limits",
+					"outcome": "ok"
+				}
+			],
+			"summary": [
+				"10 tracked prompts, 0 answers: none evaluated yet",
+				"Brand mentions 0, visibility 0, average rank null, share of voice null",
+				"Update frequency MONTHLY, tracked competitors sonidomalaga.com and avhirespain.com",
+				"10 prompts sin evaluar (sin datos)"
+			],
+			"findings": [],
+			"discovered": {
+				"keywords": 2,
+				"aiPrompts": 72
+			}
+		},
 		{
 			"date": "2026-12-10",
 			"kind": "seo-opportunities",
