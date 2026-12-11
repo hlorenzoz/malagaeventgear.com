@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-11",
+  "run": {
+    "status": "ok",
+    "reason": "content-candidates devolvió 0 candidatos (solo FAQs nuevas sin cluster), así que no hay nada que decidir hoy. La única tarea con prioridad por defecto (#T0002) no tiene descripción y no se puede juzgar.",
+    "candidatesReviewed": 0,
+    "tier": { "level": 100, "value": 149.5, "export": "2026-09-29" }
+  },
+  "todo": [],
+  "items": []
+}

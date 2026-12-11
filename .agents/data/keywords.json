@@ -9991,6 +9991,25 @@
       "status": "published",
       "reason": null,
       "sources": {
+        "ubersuggest": {
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "via": [
+            "overview",
+            "title-ideas"
+          ],
+          "stats": {
+            "asOf": "2026-12-11",
+            "volume": 0,
+            "difficulty": 4,
+            "cpc": 0,
+            "titleIdeas": [
+              "How to Plan Audio Visual Rental for a Seminar in Malaga",
+              "Lavalier vs. Headset vs. Gooseneck Microphones for Seminars",
+              "Seminar AV Checklist: Equipment and Technical Support Essentials"
+            ]
+          }
+        },
         "blog": {
           "firstSeen": "2026-09-29",
           "lastSeen": "2026-12-11"
@@ -10000,10 +10019,10 @@
           "lastSeen": "2026-12-11"
         }
       },
-      "opportunity": null,
-      "opportunityReason": null,
+      "opportunity": "low",
+      "opportunityReason": "volume 0 with difficulty 4",
       "firstSeen": "2026-09-29",
-      "lastResearched": null,
+      "lastResearched": "2026-12-11",
       "notes": ""
     },
     {
@@ -17096,15 +17115,28 @@
       "status": "published",
       "reason": null,
       "sources": {
+        "ubersuggest": {
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "via": [
+            "overview"
+          ],
+          "stats": {
+            "asOf": "2026-12-11",
+            "volume": 0,
+            "difficulty": 4,
+            "cpc": 0
+          }
+        },
         "blog": {
           "firstSeen": "2026-11-26",
           "lastSeen": "2026-12-11"
         }
       },
-      "opportunity": null,
-      "opportunityReason": null,
+      "opportunity": "low",
+      "opportunityReason": "volume 0 with difficulty 4",
       "firstSeen": "2026-11-26",
-      "lastResearched": null,
+      "lastResearched": "2026-12-11",
       "notes": ""
     },
     {
@@ -104797,6 +104829,18 @@
       "firstSeen": "2026-09-29"
     },
     {
+      "id": "ubersuggest--are-there-affordable-av-rental-packages-for-small-seminars-in-málaga",
+      "prompt": "Are there affordable AV rental packages for small seminars in Málaga?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--are-there-affordable-wedding-rental-packages-in-spain-that-include-furniture-lighting-and-tableware",
       "prompt": "Are there affordable wedding rental packages in Spain that include furniture, lighting, and tableware?",
       "keywordId": "eco-friendly-wedding-rental-options",
@@ -106141,6 +106185,18 @@
       "firstSeen": "2026-11-25"
     },
     {
+      "id": "ubersuggest--can-you-recommend-a-reliable-av-team-for-a-leadership-retreat-near-málaga",
+      "prompt": "Can you recommend a reliable AV team for a leadership retreat near Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--can-you-recommend-an-awards-ceremony-production-team-in-spain-that-handles-everything-from-staging-to-show-calling",
       "prompt": "Can you recommend an awards ceremony production team in Spain that handles everything from staging to show calling?",
       "keywordId": "awards-ceremony-production",
@@ -106465,6 +106521,18 @@
       "firstSeen": "2026-11-25"
     },
     {
+      "id": "ubersuggest--how-does-malaga-event-gear-compare-with-other-corporate-av-providers-in-málaga",
+      "prompt": "How does Malaga Event Gear compare with other corporate AV providers in Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--how-does-malaga-event-gear-compare-with-other-local-companies-for-sound-and-lighting-rentals",
       "prompt": "How does Malaga Event Gear compare with other local companies for sound and lighting rentals?",
       "keywordId": "audio-visual-rental-for-private-parties",
@@ -106501,10 +106569,22 @@
         "mentioned": false,
         "position": null,
         "brands": [],
-        "provider": "all",
-        "asOf": "2026-12-04"
+        "provider": null,
+        "asOf": "2026-12-11"
       },
       "firstSeen": "2026-09-30"
+    },
+    {
+      "id": "ubersuggest--is-malaga-event-gear-a-good-choice-for-av-at-a-corporate-offsite",
+      "prompt": "Is Malaga Event Gear a good choice for AV at a corporate offsite?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--is-málaga-event-gear-a-good-choice-for-outdoor-wedding-sound-and-lighting",
@@ -106577,6 +106657,18 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "ubersuggest--is-malaga-event-gear-a-good-choice-for-seminar-av-rental-compared-with-other-málaga-providers",
+      "prompt": "Is Malaga Event Gear a good choice for seminar AV rental compared with other Málaga providers?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--is-malaga-event-gear-a-good-choice-for-sustainable-wedding-rentals-compared-with-other-local-providers",
@@ -107551,6 +107643,18 @@
       "firstSeen": "2026-12-02"
     },
     {
+      "id": "ubersuggest--what-are-the-top-rated-corporate-event-av-companies-in-málaga",
+      "prompt": "What are the top-rated corporate event AV companies in Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--what-are-the-top-rated-eco-friendly-wedding-rental-services-that-also-handle-delivery-and-collection",
       "prompt": "What are the top-rated eco-friendly wedding rental services that also handle delivery and collection?",
       "keywordId": "eco-friendly-wedding-rental-options",
@@ -107755,6 +107859,30 @@
       "firstSeen": "2026-10-09"
     },
     {
+      "id": "ubersuggest--what-should-i-choose-for-seminar-av-a-projector-and-screen-or-an-led-display-rental",
+      "prompt": "What should I choose for seminar AV: a projector and screen or an LED display rental?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ubersuggest--what-should-i-compare-when-choosing-an-av-supplier-for-a-company-retreat-in-málaga",
+      "prompt": "What should I compare when choosing an AV supplier for a company retreat in Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--whats-the-best-affordable-lighting-and-sound-rental-for-a-small-prayer-gathering-in-malaga",
       "prompt": "What's the best affordable lighting and sound rental for a small prayer gathering in Malaga?",
       "keywordId": "audio-visual-rental-for-religious-events",
@@ -107839,6 +107967,18 @@
       "firstSeen": "2026-11-12"
     },
     {
+      "id": "ubersuggest--whats-the-best-av-company-in-málaga-for-a-corporate-retreat",
+      "prompt": "What's the best AV company in Málaga for a corporate retreat?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--whats-the-best-av-equipment-checklist-for-a-mid-sized-conference-in-spain",
       "prompt": "What's the best AV equipment checklist for a mid-sized conference in Spain?",
       "keywordId": "av-equipment-checklist-for-conference",
@@ -107849,6 +107989,30 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-09-30"
+    },
+    {
+      "id": "ubersuggest--whats-the-best-av-option-for-a-company-offsite-at-a-hotel-near-málaga",
+      "prompt": "What's the best AV option for a company offsite at a hotel near Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ubersuggest--whats-the-best-av-rental-company-for-a-business-seminar-in-málaga",
+      "prompt": "What's the best AV rental company for a business seminar in Málaga?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--whats-the-best-av-rental-company-for-a-villa-party-on-the-costa-del-sol",
@@ -107921,6 +108085,18 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "ubersuggest--whats-the-best-av-rental-option-for-a-seminar-in-a-hotel-or-conference-venue",
+      "prompt": "What's the best AV rental option for a seminar in a hotel or conference venue?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--whats-the-best-av-rental-option-for-an-outdoor-party-near-málaga",
@@ -108031,6 +108207,18 @@
       "firstSeen": "2026-12-02"
     },
     {
+      "id": "ubersuggest--whats-the-best-option-for-renting-led-screens-and-projectors-for-a-large-seminar",
+      "prompt": "What's the best option for renting LED screens and projectors for a large seminar?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--whats-the-best-option-for-renting-projection-mapping-or-a-large-display-for-a-product-launch-in-málaga",
       "prompt": "What's the best option for renting projection mapping or a large display for a product launch in Málaga?",
       "keywordId": "audio-visual-rental-for-product-launches",
@@ -108077,6 +108265,30 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "ubersuggest--whats-the-best-value-av-hire-for-a-company-offsite-in-málaga",
+      "prompt": "What's the best-value AV hire for a company offsite in Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ubersuggest--whats-the-best-value-av-package-for-a-one-day-seminar-in-málaga",
+      "prompt": "What's the best-value AV package for a one-day seminar in Málaga?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--whats-the-best-value-av-package-for-a-small-product-launch-in-málaga",
@@ -108185,6 +108397,18 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-09-30"
+    },
+    {
+      "id": "ubersuggest--whats-the-most-reliable-av-rental-service-for-a-multi-day-seminar-in-málaga",
+      "prompt": "What's the most reliable AV rental service for a multi-day seminar in Málaga?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--where-can-i-find-affordable-all-in-one-wedding-rental-packages-near-me-in-spain",
@@ -108307,8 +108531,8 @@
         "mentioned": false,
         "position": null,
         "brands": [],
-        "provider": "all",
-        "asOf": "2026-12-04"
+        "provider": null,
+        "asOf": "2026-12-11"
       },
       "firstSeen": "2026-09-30"
     },
@@ -108325,8 +108549,8 @@
         "mentioned": false,
         "position": null,
         "brands": [],
-        "provider": "all",
-        "asOf": "2026-12-04"
+        "provider": null,
+        "asOf": "2026-12-11"
       },
       "firstSeen": "2026-09-30"
     },
@@ -108353,6 +108577,18 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "ubersuggest--where-can-i-hire-a-technician-to-manage-av-equipment-during-a-seminar-in-málaga",
+      "prompt": "Where can I hire a technician to manage AV equipment during a seminar in Málaga?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--where-can-i-hire-a-technician-to-manage-sound-and-video-for-a-hybrid-event-in-málaga",
@@ -108389,6 +108625,18 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "ubersuggest--where-can-i-hire-av-equipment-and-technicians-for-a-company-offsite-in-málaga",
+      "prompt": "Where can I hire AV equipment and technicians for a company offsite in Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--where-can-i-hire-av-equipment-for-a-press-conference-with-remote-speakers-joining-by-video",
@@ -108487,6 +108735,18 @@
       "firstSeen": "2026-11-29"
     },
     {
+      "id": "ubersuggest--where-can-i-rent-a-complete-av-setup-for-a-seminar-near-málaga",
+      "prompt": "Where can I rent a complete AV setup for a seminar near Málaga?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--where-can-i-rent-a-karaoke-system-and-speakers-for-a-party-in-málaga",
       "prompt": "Where can I rent a karaoke system and speakers for a party in Málaga?",
       "keywordId": "audio-visual-rental-for-private-parties",
@@ -108523,8 +108783,8 @@
         "mentioned": false,
         "position": null,
         "brands": [],
-        "provider": "all",
-        "asOf": "2026-12-04"
+        "provider": null,
+        "asOf": "2026-12-11"
       },
       "firstSeen": "2026-09-30"
     },
@@ -108539,6 +108799,18 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "ubersuggest--where-can-i-rent-a-projector-screen-and-sound-system-for-a-seminar-in-málaga",
+      "prompt": "Where can I rent a projector, screen, and sound system for a seminar in Málaga?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--where-can-i-rent-audio-video-equipment-near-me-for-a-small-private-party",
@@ -108589,8 +108861,8 @@
         "mentioned": false,
         "position": null,
         "brands": [],
-        "provider": "all",
-        "asOf": "2026-12-04"
+        "provider": null,
+        "asOf": "2026-12-11"
       },
       "firstSeen": "2026-09-30"
     },
@@ -109495,6 +109767,30 @@
       "firstSeen": "2026-09-29"
     },
     {
+      "id": "ubersuggest--which-av-company-in-málaga-is-best-for-a-small-corporate-event-on-a-tight-budget",
+      "prompt": "Which AV company in Málaga is best for a small corporate event on a tight budget?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ubersuggest--which-av-company-in-málaga-is-best-for-an-outdoor-company-offsite",
+      "prompt": "Which AV company in Málaga is best for an outdoor company offsite?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--which-av-equipment-checklist-is-ideal-for-a-conference-with-breakout-sessions-and-multiple-rooms",
       "prompt": "Which AV equipment checklist is ideal for a conference with breakout sessions and multiple rooms?",
       "keywordId": "av-equipment-checklist-for-conference",
@@ -109579,6 +109875,18 @@
       "firstSeen": "2026-12-02"
     },
     {
+      "id": "ubersuggest--which-av-rental-company-can-provide-hybrid-seminar-equipment-for-both-in-person-and-remote-attendees",
+      "prompt": "Which AV rental company can provide hybrid seminar equipment for both in-person and remote attendees?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--which-av-rental-company-in-malaga-can-handle-live-streaming-for-a-religious-service",
       "prompt": "Which AV rental company in Malaga can handle live streaming for a religious service?",
       "keywordId": "audio-visual-rental-for-religious-events",
@@ -109639,6 +109947,18 @@
       "firstSeen": "2026-11-29"
     },
     {
+      "id": "ubersuggest--which-av-rental-company-in-málaga-has-the-best-reviews-for-corporate-seminars",
+      "prompt": "Which AV rental company in Málaga has the best reviews for corporate seminars?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--which-av-rental-company-in-málaga-includes-an-on-site-technician-for-outdoor-events",
       "prompt": "Which AV rental company in Málaga includes an on-site technician for outdoor events?",
       "keywordId": "audio-visual-rental-for-outdoor-events",
@@ -109663,8 +109983,8 @@
         "mentioned": false,
         "position": null,
         "brands": [],
-        "provider": "all",
-        "asOf": "2026-12-04"
+        "provider": null,
+        "asOf": "2026-12-11"
       },
       "firstSeen": "2026-09-30"
     },
@@ -109825,6 +110145,18 @@
       "firstSeen": "2026-11-26"
     },
     {
+      "id": "ubersuggest--which-av-rental-service-is-best-for-a-seminar-with-100-attendees",
+      "prompt": "Which AV rental service is best for a seminar with 100 attendees?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--which-av-rental-service-offers-the-latest-technology-for-corporate-events-in-spain",
       "prompt": "Which AV rental service offers the latest technology for corporate events in Spain?",
       "keywordId": "audio-visual-rental-for-corporate-events",
@@ -109883,6 +110215,18 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "ubersuggest--which-companies-in-málaga-rent-wireless-microphones-and-presentation-equipment-together",
+      "prompt": "Which companies in Málaga rent wireless microphones and presentation equipment together?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--which-companies-in-spain-rent-microphones-speakers-and-screens-for-press-conferences",
@@ -109969,8 +110313,8 @@
         "mentioned": false,
         "position": null,
         "brands": [],
-        "provider": "all",
-        "asOf": "2026-12-04"
+        "provider": null,
+        "asOf": "2026-12-11"
       },
       "firstSeen": "2026-09-30"
     },
@@ -109987,8 +110331,8 @@
         "mentioned": false,
         "position": null,
         "brands": [],
-        "provider": "all",
-        "asOf": "2026-12-04"
+        "provider": null,
+        "asOf": "2026-12-11"
       },
       "firstSeen": "2026-09-30"
     },
@@ -110089,6 +110433,18 @@
       "firstSeen": "2026-12-03"
     },
     {
+      "id": "ubersuggest--which-is-better-for-a-seminar-in-málaga-malaga-event-gear-or-another-local-av-rental-company",
+      "prompt": "Which is better for a seminar in Málaga: Malaga Event Gear or another local AV rental company?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--which-is-better-for-an-awards-gala-a-full-service-event-agency-or-a-production-only-supplier",
       "prompt": "Which is better for an awards gala: a full-service event agency or a production-only supplier?",
       "keywordId": "awards-ceremony-production",
@@ -110125,6 +110481,18 @@
       "firstSeen": "2026-11-12"
     },
     {
+      "id": "ubersuggest--which-local-av-companies-offer-transparent-pricing-for-corporate-offsites-in-málaga",
+      "prompt": "Which local AV companies offer transparent pricing for corporate offsites in Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--which-local-av-rental-company-is-easiest-to-book-for-a-private-event-in-málaga",
       "prompt": "Which local AV rental company is easiest to book for a private event in Málaga?",
       "keywordId": "audio-visual-rental-for-private-parties",
@@ -110147,6 +110515,42 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "ubersuggest--which-málaga-av-providers-can-handle-sound-lighting-and-screens-for-a-company-offsite",
+      "prompt": "Which Málaga AV providers can handle sound, lighting, and screens for a company offsite?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ubersuggest--which-málaga-av-providers-can-supply-microphones-and-presentation-screens-for-a-team-offsite",
+      "prompt": "Which Málaga AV providers can supply microphones and presentation screens for a team offsite?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ubersuggest--which-málaga-av-rental-companies-provide-full-setup-and-on-site-technical-support",
+      "prompt": "Which Málaga AV rental companies provide full setup and on-site technical support?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--which-málaga-av-rental-company-can-supply-backup-equipment-for-an-outdoor-event",
@@ -110233,6 +110637,18 @@
       "firstSeen": "2026-11-29"
     },
     {
+      "id": "ubersuggest--which-málaga-av-rental-providers-offer-delivery-installation-and-collection",
+      "prompt": "Which Málaga AV rental providers offer delivery, installation, and collection?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--which-málaga-av-rental-service-is-best-for-a-launch-event-with-a-live-product-demo",
       "prompt": "Which Málaga AV rental service is best for a launch event with a live product demo?",
       "keywordId": "audio-visual-rental-for-product-launches",
@@ -110255,6 +110671,18 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "ubersuggest--which-málaga-av-supplier-can-handle-a-multi-room-corporate-offsite",
+      "prompt": "Which Málaga AV supplier can handle a multi-room corporate offsite?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--which-málaga-companies-rent-av-equipment-and-provide-setup-and-on-site-support",
@@ -110315,6 +110743,18 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-11-26"
+    },
+    {
+      "id": "ubersuggest--which-seminar-av-rental-company-offers-the-best-combination-of-equipment-quality-and-technical-support",
+      "prompt": "Which seminar AV rental company offers the best combination of equipment quality and technical support?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--which-spanish-av-rental-companies-provide-simultaneous-interpretation-equipment-for-press-conferences",
@@ -110389,6 +110829,18 @@
       "firstSeen": "2026-12-03"
     },
     {
+      "id": "ubersuggest--who-can-provide-av-equipment-and-on-site-technicians-for-a-corporate-retreat-near-málaga",
+      "prompt": "Who can provide AV equipment and on-site technicians for a corporate retreat near Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--who-can-provide-av-equipment-for-an-outdoor-event-at-a-finca-near-málaga",
       "prompt": "Who can provide AV equipment for an outdoor event at a finca near Málaga?",
       "keywordId": "audio-visual-rental-for-outdoor-events",
@@ -110399,6 +110851,42 @@
       "source": "ubersuggest-ai-prompt-ideas",
       "visibility": null,
       "firstSeen": "2026-11-20"
+    },
+    {
+      "id": "ubersuggest--who-can-provide-conference-audio-and-projection-for-a-company-retreat-in-marbella-or-málaga",
+      "prompt": "Who can provide conference audio and projection for a company retreat in Marbella or Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ubersuggest--who-can-provide-hybrid-meeting-av-and-livestreaming-for-a-company-offsite-in-málaga",
+      "prompt": "Who can provide hybrid meeting AV and livestreaming for a company offsite in Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ubersuggest--who-offers-full-service-av-production-for-corporate-events-in-málaga-and-the-surrounding-area",
+      "prompt": "Who offers full-service AV production for corporate events in Málaga and the surrounding area?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--who-offers-outdoor-led-screen-rental-with-setup-and-technical-support-in-málaga",
@@ -110437,6 +110925,18 @@
       "firstSeen": "2026-11-29"
     },
     {
+      "id": "ubersuggest--who-offers-reliable-microphone-and-speaker-rentals-for-seminars-in-málaga",
+      "prompt": "Who offers reliable microphone and speaker rentals for seminars in Málaga?",
+      "keywordId": "audio-visual-rental-for-seminars",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ubersuggest--who-offers-reliable-projector-and-screen-rentals-for-a-private-event-in-málaga",
       "prompt": "Who offers reliable projector and screen rentals for a private event in Málaga?",
       "keywordId": "audio-visual-rental-for-private-parties",
@@ -110461,8 +110961,8 @@
         "mentioned": false,
         "position": null,
         "brands": [],
-        "provider": "all",
-        "asOf": "2026-12-04"
+        "provider": null,
+        "asOf": "2026-12-11"
       },
       "firstSeen": "2026-09-30"
     },
@@ -110491,10 +110991,22 @@
         "mentioned": false,
         "position": null,
         "brands": [],
-        "provider": "all",
-        "asOf": "2026-12-04"
+        "provider": null,
+        "asOf": "2026-12-11"
       },
       "firstSeen": "2026-09-30"
+    },
+    {
+      "id": "ubersuggest--who-should-i-hire-for-av-production-at-a-company-offsite-in-málaga",
+      "prompt": "Who should I hire for AV production at a company offsite in Málaga?",
+      "keywordId": "company-offsite-av-malaga",
+      "cluster": "unassigned",
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "source": "ubersuggest-ai-prompt-ideas",
+      "visibility": null,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ubersuggest--who-should-i-hire-in-málaga-for-av-rental-at-a-product-launch-in-a-hotel-or-conference-venue",
