@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-11",
+  "run": {
+    "status": "ok",
+    "calls": [
+      {
+        "tool": "google_suggestions",
+        "args": "managing last minute wedding rental changes, mice events in malaga (en, es)",
+        "outcome": "ok"
+      },
+      {
+        "tool": "google_suggestions",
+        "args": "questions about wedding rental policies, styling your wedding rental pieces (en, es)",
+        "outcome": "ok"
+      },
+      {
+        "tool": "google_suggestions",
+        "args": "timeline for booking wedding rentals, audio visual rental (en, es)",
+        "outcome": "ok"
+      },
+      {
+        "tool": "google_suggestions",
+        "args": "audio visual rental for art exhibitions, audio visual rental for charity fundraisers (en, es)",
+        "outcome": "ok"
+      },
+      {
+        "tool": "google_suggestions",
+        "args": "audio visual rental for conferences, audio visual rental for corporate events (en, es)",
+        "outcome": "ok"
+      }
+    ]
+  },
+  "seeds": [
+    "managing-last-minute-wedding-rental-changes",
+    "mice-events-in-malaga",
+    "questions-about-wedding-rental-policies",
+    "styling-your-wedding-rental-pieces",
+    "timeline-for-booking-wedding-rentals",
+    "audio-visual-rental",
+    "audio-visual-rental-for-art-exhibitions",
+    "audio-visual-rental-for-charity-fundraisers",
+    "audio-visual-rental-for-conferences",
+    "audio-visual-rental-for-corporate-events"
+  ],
+  "suggestions": [
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "how would you handle a last minute change or emergency at a wedding" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "why do weddings last so long" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "why my renters are unrecoverable" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "how long does a wedding last" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "are last minute weddings cheaper" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "how long are rental contracts in spain" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "how to have a last minute wedding" },
+    { "seed": "managing-last-minute-wedding-rental-changes", "phrase": "how much notice to give tenant uk" },
+    { "seed": "questions-about-wedding-rental-policies", "phrase": "why have a wedding" },
+    { "seed": "questions-about-wedding-rental-policies", "phrase": "what questions to ask when planning a wedding" },
+    { "seed": "styling-your-wedding-rental-pieces", "phrase": "how do wedding rentals work" },
+    { "seed": "styling-your-wedding-rental-pieces", "phrase": "how much wedding gift spain" },
+    { "seed": "styling-your-wedding-rental-pieces", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "timeline-for-booking-wedding-rentals", "phrase": "what time are weddings in spain" },
+    { "seed": "timeline-for-booking-wedding-rentals", "phrase": "how many rooms to book for wedding" },
+    { "seed": "timeline-for-booking-wedding-rentals", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "audio-visual-rental-for-charity-fundraisers", "phrase": "how to fundraise for a short film" }
+  ]
+}
