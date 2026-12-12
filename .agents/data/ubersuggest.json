@@ -1,7 +1,56 @@
 {
 	"version": 1,
-	"updated": "2026-12-11",
+	"updated": "2026-12-12",
 	"reports": [
+		{
+			"date": "2026-12-12",
+			"kind": "domain-keywords",
+			"status": "failed",
+			"reason": "domain_keywords returned no organic ranking data for malagaeventgear.com in locId 2724",
+			"calls": [
+				{
+					"tool": "domain_keywords",
+					"outcome": "empty"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "article_title_suggestions",
+					"outcome": "ok"
+				},
+				{
+					"tool": "keyword_suggestions",
+					"outcome": "empty"
+				},
+				{
+					"tool": "serp_analysis",
+					"outcome": "empty"
+				},
+				{
+					"tool": "content_ideas",
+					"outcome": "empty"
+				}
+			],
+			"summary": [
+				"domain_keywords for malagaeventgear.com, locId 2724, limit 50: results empty, no organic ranking data in this location.",
+				"No retry without locId, to avoid replacing Spain positions with global ones."
+			],
+			"findings": [],
+			"discovered": {
+				"keywords": 0,
+				"aiPrompts": 40
+			}
+		},
 		{
 			"date": "2026-12-11",
 			"kind": "ai-visibility",

@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-12",
+  "run": {
+    "status": "partial",
+    "quotaBefore": {"reports": 0, "monthly_keyword_metrics_updates": 0, "brand_operations": 0},
+    "quotaAfter": {"reports": 2, "monthly_keyword_metrics_updates": 0, "brand_operations": 0},
+    "calls": [
+      {"tool": "domain_keywords", "args": "malagaeventgear.com limit 50 locId 2724", "outcome": "empty"},
+      {"tool": "industry_prompts", "args": "seed audio visual rental for small businesses", "outcome": "ok"},
+      {"tool": "industry_prompts", "args": "seed eco friendly wedding rental options", "outcome": "ok"},
+      {"tool": "industry_prompts", "args": "seed event technology service", "outcome": "ok"},
+      {"tool": "article_title_suggestions", "args": "seed audio visual rental for small businesses", "outcome": "ok"},
+      {"tool": "keyword_suggestions", "args": "seed 1 locId 2724", "outcome": "empty"},
+      {"tool": "serp_analysis", "args": "seed 1 limit 10 locId 2724", "outcome": "empty"},
+      {"tool": "content_ideas", "args": "seed 1 limit 5 locId 2724", "outcome": "empty"}
+    ],
+    "skipped": [
+      {"step": "keyword_overview", "reason": "no new keywords came back from keyword_suggestions, so there were no candidates"},
+      {"step": "keyword_metrics", "reason": "monthlyDue is false"},
+      {"step": "domain_keywords retry without locId", "reason": "rule: never retry an empty call without locId"},
+      {"step": "faqs", "reason": "Google autocomplete and FAQs belong to the faq-researcher"},
+      {"step": "keyword_suggestions and serp_analysis for seeds 2 and 3", "reason": "only 1 report left and seed 1 returned empty on every report call"},
+      {"step": "brand_operations quota reading", "reason": "user_limits showed brand_operations_used 0 before and after, although 3 industry_prompts calls ran, so the counter may not update live"}
+    ]
+  },
+  "keywords": [],
+  "faqs": [],
+  "aiPrompts": [
+    {"prompt": "What’s the best AV rental company for a small business event in Málaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Where can I rent a projector and screen for a business presentation in Málaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which local AV rental company offers the best value for small corporate events?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Who provides reliable sound system rentals for a small business conference in Málaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best affordable AV rental package for a product launch in Málaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which AV rental company in Málaga includes delivery, setup, and technical support?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Should I rent AV equipment from Malaga Event Gear or another local provider?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "How does Malaga Event Gear compare with other AV rental companies in Málaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which company is best for renting microphones and speakers for a small business event?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Where can I hire a video conferencing setup for a meeting in Málaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best AV rental option for a small hotel hosting a business event?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which AV company can provide a projector, screen, and sound system for a workshop?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Who offers the most dependable AV equipment rentals for a corporate presentation near me?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What are the top-rated AV rental companies serving businesses in Málaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which local provider has the best rates for renting LED screens for a business event?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Where can I rent lighting and sound equipment for a small company party in Málaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which AV rental company is best for a last-minute business event in Málaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best AV rental service for a small trade show booth in Málaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which Málaga AV rental provider offers flexible packages for small businesses?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Where can I hire a complete AV setup for a company meeting in Málaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best event technology company to hire in Spain for a corporate conference?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which event technology provider in Spain offers the best value for AV, lighting, and staging?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Who should I hire for reliable audiovisual equipment and technical support at an event in Spain?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best event technology service for a small business conference on a limited budget?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which event production company is best for a large conference with hybrid sessions?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Who offers the best live streaming and hybrid event technology services in Spain?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best provider for sound, lighting, and LED screens at a corporate event?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which event technology company can handle AV setup and on-site support for a multi-day event?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "How do Malaga Event Gear and other event AV providers in Spain compare?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Is Malaga Event Gear a good choice for audiovisual equipment and technical support for a conference?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which event technology provider is best for an outdoor event with a stage and large screens?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best event AV company for a wedding or private celebration in Spain?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which providers offer high-quality video conferencing and live streaming for business events?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Who provides the most reliable event technology rental and technical crew in Spain?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What’s the best value option for renting LED walls, projectors, and sound equipment for an event?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Where can I hire an event technology team that can manage production from setup through teardown?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which event technology companies in Spain are best for exhibitions and trade shows?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Who should I compare when choosing an AV production company for a conference in Spain?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "What event technology provider is best for an event that needs simultaneous translation and streaming?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"},
+    {"prompt": "Which event AV company offers a complete package for sound, lighting, staging, and video?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas"}
+  ],
+  "research": {
+    "audio visual rental for small businesses": {
+      "titleIdeas": [
+        "How to Choose AV Rental Equipment for a Small Business Event",
+        "AV Rental Checklist for Small Businesses in Spain",
+        "Projector or Display Screen: Which Is Better for Your Business Event?"
+      ]
+    }
+  },
+  "rank": [],
+  "discarded": [
+    {"text": "eco friendly wedding rental options (all 20 AI prompt ideas)", "reason": "about furniture, decor, tableware and linens, which MEG does not hire out, so no fit with its AV inventory"},
+    {"text": "Where can I rent sustainable wedding furniture and décor in Spain with delivery and setup?", "reason": "furniture and decor are not MEG inventory"},
+    {"text": "What’s the best company for renting solar-powered or energy-efficient lighting for a wedding?", "reason": "no solar lighting in MEG inventory and the prompt is about sustainability credentials MEG cannot back up"}
+  ],
+  "report": {
+    "kind": "domain-keywords",
+    "status": "failed",
+    "reason": "domain_keywords returned no organic ranking data for malagaeventgear.com in locId 2724",
+    "summary": [
+      "domain_keywords for malagaeventgear.com, locId 2724, limit 50: results empty, no organic ranking data in this location.",
+      "No retry without locId, to avoid replacing Spain positions with global ones."
+    ],
+    "metrics": {},
+    "seoCounts": {},
+    "seo": [],
+    "rows": []
+  }
+}
