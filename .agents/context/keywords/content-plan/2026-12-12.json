@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-12",
+  "run": {
+    "status": "ok",
+    "candidatesReviewed": 0,
+    "tier": { "level": 100, "value": 149.5, "export": "2026-09-29" },
+    "reason": "just content-candidates devolvio 0 candidatos, no hay nada que decidir hoy."
+  },
+  "todo": [],
+  "items": []
+}
