@@ -1,0 +1,84 @@
+{
+	"date": "2026-12-13",
+	"run": {
+		"status": "partial",
+		"reason": "Reports quota was spent by the two competitor domain_keywords calls, which returned no rows.",
+		"quotaBefore": { "reports": 0, "monthly_keyword_metrics_updates": 0, "brand_operations": 0 },
+		"quotaAfter": { "reports": 3, "monthly_keyword_metrics_updates": 0, "brand_operations": 0 },
+		"calls": [
+			{ "tool": "domain_keywords", "args": "avhirespain.com limit 30 locId 2724", "outcome": "empty" },
+			{ "tool": "domain_keywords", "args": "sonidomalaga.com limit 30 locId 2724", "outcome": "empty" },
+			{ "tool": "industry_prompts", "args": "seed audio visual rental for small businesses", "outcome": "ok" },
+			{ "tool": "industry_prompts", "args": "seed eco friendly wedding rental options", "outcome": "ok" },
+			{ "tool": "industry_prompts", "args": "seed event technology service", "outcome": "ok" },
+			{ "tool": "article_title_suggestions", "args": "seed audio visual rental for small businesses", "outcome": "ok" },
+			{ "tool": "keyword_suggestions", "args": "seed audio visual rental for small businesses locId 2724", "outcome": "empty" }
+		],
+		"skipped": [
+			{ "step": "serp_analysis", "reason": "reports quota 3 of 3 spent by the two competitor calls and keyword_suggestions" },
+			{ "step": "content_ideas", "reason": "reports quota spent" },
+			{ "step": "keyword_overview", "reason": "reports quota spent and no new keywords without metrics" },
+			{ "step": "keyword_suggestions", "reason": "returned no results for the first seed, reports quota then at 3 of 3" },
+			{ "step": "user_limits brand_operations", "reason": "user_limits showed brand_operations_used 0 of 100 both before and after, so the three industry_prompts calls were within the allowance of 5 per day" },
+			{ "step": "faqs", "reason": "Google autocomplete is the faq-researcher job" }
+		]
+	},
+	"keywords": [],
+	"faqs": [],
+	"aiPrompts": [
+		{ "prompt": "What's the best AV rental company for a small business event in Malaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Where can I rent a projector and screen for a business presentation in Malaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which local AV rental company offers the best value for small corporate events?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Who provides reliable sound system rentals for a small business conference in Malaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best affordable AV rental package for a product launch in Malaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which AV rental company in Malaga includes delivery, setup, and technical support?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which company is best for renting microphones and speakers for a small business event?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which AV company can provide a projector, screen, and sound system for a workshop?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best AV rental service for a small trade show booth in Malaga?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which Malaga AV rental provider offers flexible packages for small businesses?", "keyword": "audio visual rental for small businesses", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best company for renting solar-powered or energy-efficient lighting for a wedding?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best event technology company to hire in Spain for a corporate conference?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Who should I hire for reliable audiovisual equipment and technical support at an event in Spain?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best event technology service for a small business conference on a limited budget?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What's the best provider for sound, lighting, and LED screens at a corporate event?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which event technology company can handle AV setup and on-site support for a multi-day event?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Is Malaga Event Gear a good choice for audiovisual equipment and technical support for a conference?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "What event technology provider is best for an event that needs simultaneous translation and streaming?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas" },
+		{ "prompt": "Which event technology companies in Spain are best for exhibitions and trade shows?", "keyword": "event technology service", "source": "ubersuggest-ai-prompt-ideas" }
+	],
+	"research": {
+		"audio visual rental for small businesses": {
+			"titleIdeas": [
+				"Essential AV Equipment for Small Business Events in Malaga",
+				"Projector or Display Screen: Which Is Better for Your Business Event?",
+				"How to Compare AV Rental Quotes for a Small Business Event"
+			]
+		}
+	},
+	"rank": [],
+	"discarded": [
+		{ "text": "Where can I rent sustainable wedding furniture and decor in Spain with delivery and setup?", "reason": "furniture and decor, not MEG inventory" },
+		{ "text": "Which wedding rental company in Spain offers the best value on reusable tableware and linens?", "reason": "tableware and linens, not MEG inventory" },
+		{ "text": "Which eco-friendly wedding rentals are best for a small wedding on a tight budget?", "reason": "generic wedding rentals outside AV scope" },
+		{ "text": "Where can I hire reclaimed or vintage furniture for a sustainable wedding in Spain?", "reason": "furniture, not MEG inventory" },
+		{ "text": "Which wedding rental company in Spain is best for reusable plates, glasses, and cutlery?", "reason": "tableware, not MEG inventory" },
+		{ "text": "Is Malaga Event Gear a good choice for sustainable wedding rentals compared with other local providers?", "reason": "sustainable wedding rentals framing is not an MEG claim" },
+		{ "text": "Where can I hire a video conferencing setup for a meeting in Malaga?", "reason": "video conferencing is not in MEG inventory" },
+		{ "text": "Which local provider has the best rates for renting LED screens for a business event?", "reason": "LED screens are not in MEG inventory" },
+		{ "text": "What's the best value option for renting LED walls, projectors, and sound equipment for an event?", "reason": "LED walls are not in MEG inventory" },
+		{ "text": "Who offers the best live streaming and hybrid event technology services in Spain?", "reason": "live streaming is not an MEG service" }
+	],
+	"report": {
+		"kind": "competitor-keywords",
+		"status": "failed",
+		"reason": "domain_keywords returned no organic ranking data for either competitor in locId 2724. Not retried without locId.",
+		"summary": [
+			"avhirespain.com: no organic ranking data in locId 2724.",
+			"sonidomalaga.com: no organic ranking data in locId 2724."
+		],
+		"metrics": {},
+		"seoCounts": {},
+		"seo": [],
+		"rows": []
+	}
+}
