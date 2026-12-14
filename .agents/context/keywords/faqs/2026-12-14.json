@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-14",
+  "run": {
+    "status": "ok",
+    "calls": [
+      { "tool": "google_suggestions", "args": "awards ceremony production, event technology service", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "gooseneck microphone rental, hotel in house av vs independent av supplier", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "tips for reducing wedding rental costs, audiovisual equipment rental service", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "common av rental mistakes, company offsite av malaga", "outcome": "ok" },
+      { "tool": "google_suggestions", "args": "conference table microphone rental, headset lavalier microphone rental", "outcome": "ok" }
+    ]
+  },
+  "seeds": [
+    "awards-ceremony-production",
+    "event-technology-service",
+    "gooseneck-microphone-rental",
+    "hotel-in-house-av-vs-independent-av-supplier",
+    "tips-for-reducing-wedding-rental-costs",
+    "audiovisual-equipment-rental-service",
+    "common-av-rental-mistakes",
+    "company-offsite-av-malaga",
+    "conference-table-microphone-rental",
+    "headset-lavalier-microphone-rental"
+  ],
+  "suggestions": [
+    { "seed": "event-technology-service", "phrase": "what is event technology services" },
+    { "seed": "event-technology-service", "phrase": "what is event technology" },
+    { "seed": "event-technology-service", "phrase": "what is event technology space" },
+    { "seed": "event-technology-service", "phrase": "what event catering" },
+    { "seed": "gooseneck-microphone-rental", "phrase": "are gooseneck microphones good" },
+    { "seed": "hotel-in-house-av-vs-independent-av-supplier", "phrase": "why are hotels so expensive in madrid" },
+    { "seed": "hotel-in-house-av-vs-independent-av-supplier", "phrase": "do you have a favourite small independent hotel" },
+    { "seed": "hotel-in-house-av-vs-independent-av-supplier", "phrase": "what makes a hotel 4 star spain" },
+    { "seed": "hotel-in-house-av-vs-independent-av-supplier", "phrase": "what is the difference between a hotel and a hostel in spain" },
+    { "seed": "hotel-in-house-av-vs-independent-av-supplier", "phrase": "can hotels in spain use air conditioning" },
+    { "seed": "hotel-in-house-av-vs-independent-av-supplier", "phrase": "who classifies hotels" },
+    { "seed": "hotel-in-house-av-vs-independent-av-supplier", "phrase": "who owns hospes hotels" },
+    { "seed": "hotel-in-house-av-vs-independent-av-supplier", "phrase": "who owns best hotels spain" },
+    { "seed": "hotel-in-house-av-vs-independent-av-supplier", "phrase": "what makes a hotel 5 star in spain" },
+    { "seed": "hotel-in-house-av-vs-independent-av-supplier", "phrase": "what is the difference between a hotel and a hotel apartment" },
+    { "seed": "hotel-in-house-av-vs-independent-av-supplier", "phrase": "how many hotel properties are represented in avh" },
+    { "seed": "tips-for-reducing-wedding-rental-costs", "phrase": "why have a wedding" },
+    { "seed": "tips-for-reducing-wedding-rental-costs", "phrase": "how to reduce costs for a wedding" },
+    { "seed": "tips-for-reducing-wedding-rental-costs", "phrase": "who pays for a wedding in spain" },
+    { "seed": "tips-for-reducing-wedding-rental-costs", "phrase": "how to reduce wedding costs in india" },
+    { "seed": "tips-for-reducing-wedding-rental-costs", "phrase": "how much does it cost a wedding in spain" },
+    { "seed": "tips-for-reducing-wedding-rental-costs", "phrase": "how much to give for a spanish wedding" },
+    { "seed": "audiovisual-equipment-rental-service", "phrase": "how much does it cost to rent sound equipment" },
+    { "seed": "audiovisual-equipment-rental-service", "phrase": "where to rent sound equipment" },
+    { "seed": "common-av-rental-mistakes", "phrase": "why my renters are unrecoverable" },
+    { "seed": "common-av-rental-mistakes", "phrase": "how to return my car avis" },
+    { "seed": "common-av-rental-mistakes", "phrase": "what is an avalista" },
+    { "seed": "company-offsite-av-malaga", "phrase": "when does malaga airport open" }
+  ]
+}
