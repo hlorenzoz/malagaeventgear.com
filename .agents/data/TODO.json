@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "tasks": [
     {
       "id": "#T0085",
@@ -838,6 +838,24 @@
       ]
     },
     {
+      "id": "#T0158",
+      "estado": "pendiente",
+      "prioridad": "media",
+      "tipo": "keywords",
+      "titulo": "Recuperar \"speaker rental\": cayo de 6 a 52",
+      "anotada": "2026-10-26",
+      "hecha": null,
+      "origen": "ubersuggest (rank-tracking, rank/speaker-rental)",
+      "notas": [
+        "cerrada por el reporte de ubersuggest",
+        "reabierta por ubersuggest el 2026-12-14"
+      ],
+      "descripcion": [
+        "Base: mejor posicion de los ultimos 90 dias.",
+        "Reporte rank-tracking de ubersuggest del 2026-10-26."
+      ]
+    },
+    {
       "id": "#T0161",
       "estado": "pendiente",
       "prioridad": "media",
@@ -1529,23 +1547,6 @@
       "descripcion": [
         "Ubersuggest SEO Opportunities, KEYWORD_OPPORTUNITY existing_content. impacto low, esfuerzo low",
         "Reporte seo-opportunities de ubersuggest del 2026-10-08."
-      ]
-    },
-    {
-      "id": "#T0158",
-      "estado": "hecha",
-      "prioridad": "media",
-      "tipo": "keywords",
-      "titulo": "Recuperar \"speaker rental\": cayo de 6 a 52",
-      "anotada": "2026-10-26",
-      "hecha": "2026-11-30",
-      "origen": "ubersuggest (rank-tracking, rank/speaker-rental)",
-      "notas": [
-        "cerrada por el reporte de ubersuggest"
-      ],
-      "descripcion": [
-        "Base: mejor posicion de los ultimos 90 dias.",
-        "Reporte rank-tracking de ubersuggest del 2026-10-26."
       ]
     },
     {
