@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-14",
+  "run": {
+    "status": "ok",
+    "reason": "just content-candidates devolvio 0 candidatos (totals.candidates 0). Las newFaqs sin cluster no son candidatos de Avalanche y no se deciden hoy. La tarea #T0002 no tiene descripcion suficiente para juzgar su prioridad.",
+    "candidatesReviewed": 0,
+    "tier": { "level": 100, "value": 149.5, "export": "2026-09-29" }
+  },
+  "items": []
+}
