@@ -1,0 +1,301 @@
+2026-12-01 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-01 09:32 | auto | ubersuggest-analyst | commit | hash=26b4aca6 subject="chore(keywords): daily Ubersuggest research 2026-12-01" file=.agents/context/keywords/ubersuggest/2026-12-01.json
+2026-12-01 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-01.json keywords=1 faqs=0 ai_prompts=42 discarded=1 status=partial minutes=2.0
+2026-12-01 09:32 | auto | faq-researcher | commit | hash=9c33039d subject="chore(keywords): daily FAQ research 2026-12-01" file=.agents/context/keywords/faqs/2026-12-01.json
+2026-12-01 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-01.json suggestions=33 status=ok minutes=0.8
+2026-12-01 09:33 | auto | content-strategist | commit | hash=41b37954 subject="chore(keywords): daily content plan 2026-12-01" file=.agents/context/keywords/content-plan/2026-12-01.json
+2026-12-01 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-01.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-12-01 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-01 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.1
+2026-12-02 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-02 09:32 | auto | ubersuggest-analyst | commit | hash=de954aba subject="chore(keywords): daily Ubersuggest research 2026-12-02" file=.agents/context/keywords/ubersuggest/2026-12-02.json
+2026-12-02 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-02.json keywords=2 faqs=0 ai_prompts=43 discarded=7 status=partial minutes=2.0
+2026-12-02 09:32 | auto | faq-researcher | commit | hash=09318cbf subject="chore(keywords): daily FAQ research 2026-12-02" file=.agents/context/keywords/faqs/2026-12-02.json
+2026-12-02 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-02.json suggestions=18 status=ok minutes=0.7
+2026-12-02 09:33 | auto | content-strategist | commit | hash=3f2c8d04 subject="chore(keywords): daily content plan 2026-12-02" file=.agents/context/keywords/content-plan/2026-12-02.json
+2026-12-02 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-02.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.2
+2026-12-02 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-02 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.0
+2026-12-03 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-03 09:31 | auto | ubersuggest-analyst | commit | hash=a94cb6f0 subject="chore(keywords): daily Ubersuggest research 2026-12-03" file=.agents/context/keywords/ubersuggest/2026-12-03.json
+2026-12-03 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-03.json keywords=4 faqs=0 ai_prompts=33 discarded=2 status=partial minutes=1.6
+2026-12-03 09:32 | auto | faq-researcher | commit | hash=70c7ca16 subject="chore(keywords): daily FAQ research 2026-12-03" file=.agents/context/keywords/faqs/2026-12-03.json
+2026-12-03 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-03.json suggestions=8 status=ok minutes=0.6
+2026-12-03 09:32 | auto | content-strategist | commit | hash=bf7cc5c0 subject="chore(keywords): daily content plan 2026-12-03" file=.agents/context/keywords/content-plan/2026-12-03.json
+2026-12-03 09:32 | auto | todo-commit | commit | hash=8f1624e7 subject="chore(todo): add tasks from the content plan 2026-12-03" file=.agents/data/TODO.json
+2026-12-03 09:32 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-03.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-12-03 09:32 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=yes minutes=0.0
+2026-12-03 09:32 | auto | todo-commit | commit | hash=ec57bef2 subject="chore(todo): sync TODO.json" file=.agents/data/TODO.json
+2026-12-03 09:32 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=2.5
+2026-12-04 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-04 09:32 | auto | ubersuggest-analyst | commit | hash=b27e7da0 subject="chore(keywords): daily Ubersuggest research 2026-12-04" file=.agents/context/keywords/ubersuggest/2026-12-04.json
+2026-12-04 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-04.json keywords=0 faqs=0 ai_prompts=42 discarded=2 status=partial minutes=2.1
+2026-12-04 09:32 | auto | faq-researcher | commit | hash=2e2219e8 subject="chore(keywords): daily FAQ research 2026-12-04" file=.agents/context/keywords/faqs/2026-12-04.json
+2026-12-04 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-04.json suggestions=38 status=ok minutes=0.6
+2026-12-04 09:33 | auto | content-strategist | commit | hash=7e8cdf77 subject="chore(keywords): daily content plan 2026-12-04" file=.agents/context/keywords/content-plan/2026-12-04.json
+2026-12-04 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-04.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-12-04 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-04 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.1
+2026-12-05 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-05 09:31 | auto | ubersuggest-analyst | commit | hash=903aac3e subject="chore(keywords): daily Ubersuggest research 2026-12-05" file=.agents/context/keywords/ubersuggest/2026-12-05.json
+2026-12-05 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-05.json keywords=1 faqs=0 ai_prompts=32 discarded=28 status=partial minutes=1.4
+2026-12-05 09:32 | auto | faq-researcher | commit | hash=dec6a1db subject="chore(keywords): daily FAQ research 2026-12-05" file=.agents/context/keywords/faqs/2026-12-05.json
+2026-12-05 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-05.json suggestions=45 status=ok minutes=0.6
+2026-12-05 09:32 | auto | content-strategist | commit | hash=e943cb3e subject="chore(keywords): daily content plan 2026-12-05" file=.agents/context/keywords/content-plan/2026-12-05.json
+2026-12-05 09:32 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-05.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-12-05 09:32 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-05 09:32 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=2.3
+2026-12-06 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-06 09:35 | auto | ubersuggest-analyst | commit | hash=6119e1d0 subject="chore(keywords): daily Ubersuggest research 2026-12-06" file=.agents/context/keywords/ubersuggest/2026-12-06.json
+2026-12-06 09:35 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-06.json keywords=0 faqs=0 ai_prompts=42 discarded=18 status=partial minutes=4.7
+2026-12-06 09:35 | auto | faq-researcher | commit | hash=cda02f9d subject="chore(keywords): daily FAQ research 2026-12-06" file=.agents/context/keywords/faqs/2026-12-06.json
+2026-12-06 09:36 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-06.json suggestions=28 status=ok minutes=0.6
+2026-12-06 09:36 | auto | content-strategist | commit | hash=7586e1af subject="chore(keywords): daily content plan 2026-12-06" file=.agents/context/keywords/content-plan/2026-12-06.json
+2026-12-06 09:36 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-06.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-12-06 09:36 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-06 09:36 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=5.6
+2026-12-07 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-07 09:31 | auto | ubersuggest-analyst | commit | hash=dc23ab03 subject="chore(keywords): daily Ubersuggest research 2026-12-07" file=.agents/context/keywords/ubersuggest/2026-12-07.json
+2026-12-07 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-07.json keywords=20 faqs=0 ai_prompts=45 discarded=15 status=partial minutes=1.8
+2026-12-07 09:32 | auto | faq-researcher | commit | hash=a5090647 subject="chore(keywords): daily FAQ research 2026-12-07" file=.agents/context/keywords/faqs/2026-12-07.json
+2026-12-07 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-07.json suggestions=50 status=ok minutes=1.0
+2026-12-07 09:33 | auto | content-strategist | commit | hash=331b55a7 subject="chore(keywords): daily content plan 2026-12-07" file=.agents/context/keywords/content-plan/2026-12-07.json
+2026-12-07 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-07.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-12-07 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-07 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.0
+2026-12-08 09:42 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-08 09:46 | auto | ubersuggest-analyst | commit | hash=b4448865 subject="chore(keywords): daily Ubersuggest research 2026-12-08" file=.agents/context/keywords/ubersuggest/2026-12-08.json
+2026-12-08 09:46 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-08.json keywords=0 faqs=0 ai_prompts=42 discarded=18 status=partial minutes=3.6
+2026-12-08 09:46 | auto | faq-researcher | commit | hash=809b2be8 subject="chore(keywords): daily FAQ research 2026-12-08" file=.agents/context/keywords/faqs/2026-12-08.json
+2026-12-08 09:46 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-08.json suggestions=39 status=ok minutes=0.8
+2026-12-08 09:47 | auto | content-strategist | commit | hash=b553039c subject="chore(keywords): daily content plan 2026-12-08" file=.agents/context/keywords/content-plan/2026-12-08.json
+2026-12-08 09:47 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-08.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-12-08 09:47 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-08 09:47 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=4.7
+2026-12-09 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-09 09:31 | auto | ubersuggest-analyst | commit | hash=79ce6f90 subject="chore(keywords): daily Ubersuggest research 2026-12-09" file=.agents/context/keywords/ubersuggest/2026-12-09.json
+2026-12-09 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-09.json keywords=0 faqs=0 ai_prompts=22 discarded=5 status=partial minutes=1.8
+2026-12-09 09:32 | auto | faq-researcher | commit | hash=46e8f677 subject="chore(keywords): daily FAQ research 2026-12-09" file=.agents/context/keywords/faqs/2026-12-09.json
+2026-12-09 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-09.json suggestions=40 status=ok minutes=0.8
+2026-12-09 09:32 | auto | content-strategist | commit | hash=42bb8e0f subject="chore(keywords): daily content plan 2026-12-09" file=.agents/context/keywords/content-plan/2026-12-09.json
+2026-12-09 09:32 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-09.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-12-09 09:32 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-09 09:32 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=2.9
+2026-12-10 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-10 09:32 | auto | ubersuggest-analyst | commit | hash=87aa3c16 subject="chore(keywords): daily Ubersuggest research 2026-12-10" file=.agents/context/keywords/ubersuggest/2026-12-10.json
+2026-12-10 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-10.json keywords=6 faqs=0 ai_prompts=33 discarded=27 status=ok minutes=2.2
+2026-12-10 09:33 | auto | faq-researcher | commit | hash=02a6c2d4 subject="chore(keywords): daily FAQ research 2026-12-10" file=.agents/context/keywords/faqs/2026-12-10.json
+2026-12-10 09:33 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-10.json suggestions=41 status=ok minutes=0.8
+2026-12-10 09:33 | auto | content-strategist | commit | hash=49d81919 subject="chore(keywords): daily content plan 2026-12-10" file=.agents/context/keywords/content-plan/2026-12-10.json
+2026-12-10 09:33 | auto | todo-commit | commit | hash=64fca4ce subject="chore(todo): add tasks from the content plan 2026-12-10" file=.agents/data/TODO.json
+2026-12-10 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-10.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.4
+2026-12-10 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=yes minutes=0.0
+2026-12-10 09:33 | auto | todo-commit | commit | hash=203224f1 subject="chore(todo): sync TODO.json" file=.agents/data/TODO.json
+2026-12-10 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.4
+2026-12-11 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-11 09:32 | auto | ubersuggest-analyst | step-failed | reason="file not committed" minutes=2.8
+2026-12-11 09:33 | auto | faq-researcher | commit | hash=699d90e8 subject="chore(keywords): daily FAQ research 2026-12-11" file=.agents/context/keywords/faqs/2026-12-11.json
+2026-12-11 09:33 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-11.json suggestions=17 status=ok minutes=0.9
+2026-12-11 09:34 | auto | content-strategist | commit | hash=48b124a6 subject="chore(keywords): daily content plan 2026-12-11" file=.agents/context/keywords/content-plan/2026-12-11.json
+2026-12-11 09:34 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-11.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.4
+2026-12-11 09:34 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-11 09:34 | auto | daily-guard | run-end | result=partial done=faqs,plan failed=research minutes=4.0
+2026-12-11 10:34 | auto | daily-guard | run-start | steps=research+organize attempt=2/3 reason="research pending"
+2026-12-11 10:35 | auto | ubersuggest-analyst | commit | hash=e3a7e4b4 subject="chore(keywords): daily Ubersuggest research 2026-12-11" file=.agents/context/keywords/ubersuggest/2026-12-11.json
+2026-12-11 10:35 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-11.json keywords=2 faqs=0 ai_prompts=72 discarded=18 status=partial minutes=1.6
+2026-12-11 10:35 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-11 10:35 | auto | daily-guard | run-end | result=ok done=research failed=none minutes=1.6
+2026-12-12 09:33 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-12 10:06 | auto | ubersuggest-analyst | step-failed | reason="file not committed" minutes=33.7
+2026-12-12 10:17 | auto | faq-researcher | commit | hash=63307952 subject="chore(keywords): daily FAQ research 2026-12-12" file=.agents/context/keywords/faqs/2026-12-12.json
+2026-12-12 10:17 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-12.json suggestions=19 status=ok minutes=10.5
+2026-12-12 10:17 | auto | content-strategist | commit | hash=ef64c53e subject="chore(keywords): daily content plan 2026-12-12" file=.agents/context/keywords/content-plan/2026-12-12.json
+2026-12-12 10:17 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-12.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-12-12 10:17 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-12 10:17 | auto | daily-guard | run-end | result=partial done=faqs,plan failed=research minutes=44.5
+2026-12-12 11:17 | auto | daily-guard | run-start | steps=research+organize attempt=2/3 reason="research pending"
+2026-12-12 11:19 | auto | ubersuggest-analyst | commit | hash=943c88b7 subject="chore(keywords): daily Ubersuggest research 2026-12-12" file=.agents/context/keywords/ubersuggest/2026-12-12.json
+2026-12-12 11:19 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-12.json keywords=0 faqs=0 ai_prompts=40 discarded=3 status=partial minutes=1.7
+2026-12-12 11:19 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-12 11:19 | auto | daily-guard | run-end | result=ok done=research failed=none minutes=1.7
+2026-12-13 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-13 09:30 | auto | ubersuggest-analyst | commit | hash=89931e89 subject="chore(keywords): daily Ubersuggest research 2026-12-13" file=.agents/context/keywords/ubersuggest/2026-12-13.json
+2026-12-13 09:30 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-13.json keywords=0 faqs=0 ai_prompts=19 discarded=10 status=partial minutes=0.9
+2026-12-13 09:31 | auto | faq-researcher | commit | hash=b25bb596 subject="chore(keywords): daily FAQ research 2026-12-13" file=.agents/context/keywords/faqs/2026-12-13.json
+2026-12-13 09:31 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-13.json suggestions=21 status=ok minutes=0.7
+2026-12-13 09:31 | auto | content-strategist | commit | hash=394b2848 subject="chore(keywords): daily content plan 2026-12-13" file=.agents/context/keywords/content-plan/2026-12-13.json
+2026-12-13 09:31 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-13.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-12-13 09:31 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-13 09:31 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=1.8
+2026-12-14 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-14 09:31 | auto | ubersuggest-analyst | commit | hash=4b14af2c subject="chore(keywords): daily Ubersuggest research 2026-12-14" file=.agents/context/keywords/ubersuggest/2026-12-14.json
+2026-12-14 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-12-14.json keywords=21 faqs=0 ai_prompts=42 discarded=8 status=partial minutes=1.9
+2026-12-14 09:32 | auto | faq-researcher | commit | hash=58524c74 subject="chore(keywords): daily FAQ research 2026-12-14" file=.agents/context/keywords/faqs/2026-12-14.json
+2026-12-14 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-12-14.json suggestions=28 status=ok minutes=0.9
+2026-12-14 09:33 | auto | content-strategist | commit | hash=a04651d3 subject="chore(keywords): daily content plan 2026-12-14" file=.agents/context/keywords/content-plan/2026-12-14.json
+2026-12-14 09:33 | auto | todo-commit | commit | hash=6f81ce47 subject="chore(todo): add tasks from the content plan 2026-12-14" file=.agents/data/TODO.json
+2026-12-14 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-12-14.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.5
+2026-12-14 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-14 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.3
+2026-12-15 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-15 09:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.3
+2026-12-15 09:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.1
+2026-12-15 09:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-15 09:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-15 09:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.4
+2026-12-15 10:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=2/3 reason="research pending"
+2026-12-15 10:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-15 10:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-15 10:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-15 10:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-15 10:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.2
+2026-12-15 12:28 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=3/3 reason="research pending"
+2026-12-15 12:28 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-15 12:28 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-15 12:28 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-15 12:28 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-15 12:28 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.2
+2026-12-16 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-16 09:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-16 09:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.1
+2026-12-16 09:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-16 09:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-16 09:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.2
+2026-12-16 10:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=2/3 reason="research pending"
+2026-12-16 10:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-16 10:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-16 10:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-16 10:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-16 10:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-16 11:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=3/3 reason="research pending"
+2026-12-16 11:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-16 11:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-16 11:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-16 11:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-16 11:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-17 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-17 09:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-17 09:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-17 09:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-17 09:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-17 09:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-17 10:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=2/3 reason="research pending"
+2026-12-17 10:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-17 10:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-17 10:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-17 10:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-17 10:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-17 11:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=3/3 reason="research pending"
+2026-12-17 11:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-17 11:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-17 11:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-17 11:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-17 11:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-18 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-18 09:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-18 09:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-18 09:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-18 09:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-18 09:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-18 10:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=2/3 reason="research pending"
+2026-12-18 10:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-18 10:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-18 10:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-18 10:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-18 10:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-18 11:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=3/3 reason="research pending"
+2026-12-18 11:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-18 11:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-18 11:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-18 11:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-18 11:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-19 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-19 09:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-19 09:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-19 09:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-19 09:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-19 09:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-19 10:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=2/3 reason="research pending"
+2026-12-19 10:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-19 10:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-19 10:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-19 10:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-19 10:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-19 11:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=3/3 reason="research pending"
+2026-12-19 11:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-19 11:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-19 11:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-19 11:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-19 11:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-20 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-20 09:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-20 09:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-20 09:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-20 09:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-20 09:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-20 10:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=2/3 reason="research pending"
+2026-12-20 10:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-20 10:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-20 10:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-20 10:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-20 10:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-20 11:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=3/3 reason="research pending"
+2026-12-20 11:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-20 11:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-20 11:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-20 11:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-20 11:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-21 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-21 09:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-21 09:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-21 09:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-21 09:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-21 09:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.2
+2026-12-21 10:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=2/3 reason="research pending"
+2026-12-21 10:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.0
+2026-12-21 10:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-21 10:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-21 10:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-21 10:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-21 11:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=3/3 reason="research pending"
+2026-12-21 11:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.0
+2026-12-21 11:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-21 11:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-21 11:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-21 11:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-22 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-22 09:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.0
+2026-12-22 09:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-22 09:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-22 09:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-22 09:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-22 10:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=2/3 reason="research pending"
+2026-12-22 10:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.0
+2026-12-22 10:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-22 10:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-22 10:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-22 10:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-22 11:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=3/3 reason="research pending"
+2026-12-22 11:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.0
+2026-12-22 11:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-22 11:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-22 11:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-22 11:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-23 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-12-23 09:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-23 09:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-23 09:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-23 09:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-23 09:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-23 10:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=2/3 reason="research pending"
+2026-12-23 10:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.0
+2026-12-23 10:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-23 10:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-23 10:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-23 10:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1
+2026-12-23 11:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=3/3 reason="research pending"
+2026-12-23 11:30 | auto | ubersuggest-analyst | step-failed | reason="exit code 1" minutes=0.1
+2026-12-23 11:30 | auto | faq-researcher | step-failed | reason="exit code 1" minutes=0.0
+2026-12-23 11:30 | auto | content-strategist | step-failed | reason="exit code 1" minutes=0.0
+2026-12-23 11:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-12-23 11:30 | auto | daily-guard | run-end | result=failed done=none failed=research,faqs,plan minutes=0.1

@@ -50,3 +50,309 @@
 2026-11-02 11:33 | auto | todo-commit | commit | hash=27bdfd63 subject="chore(todo): sync TODO.json" file=.agents/data/TODO.json
 2026-11-02 11:50 | demanda | post-translator | commit | slug=how-to-organize-a-congress-in-malaga hash=66ec8a73 subject="feat(blog): mice-events-in-malaga and how-to-organize-a-congress-in-malaga, link the pillar to the silo" files=56
 2026-11-02 11:50 | auto | todo-commit | commit | hash=6056ddaf subject="chore(todo): close #T0179 and #T0180 lote 1 posts 4 and 5" file=.agents/data/TODO.json
+2026-11-04 14:47 | demanda | post-translator | commit | slug=audiovisual-equipment-rental-service hash=4e390eda subject="feat(blog): audiovisual-equipment-rental-service add FAQ on what counts as audio visual equipment" files=17
+2026-11-04 14:47 | demanda | todo-implementer | commit | hash=b17df74e subject="chore(keywords): sync after #T0182 audiovisual-equipment-rental-service" task=#T0182 slug=audiovisual-equipment-rental-service
+2026-11-04 14:47 | demanda | todo-commit | commit | hash=bbb4d50d subject="chore(todo): close #T0182 audiovisual-equipment-rental-service" file=.agents/data/TODO.json
+2026-11-04 14:48 | demanda | todo-implementer | task-done | task=#T0181 hecha=2026-11-04 titulo="Nueva sección H3 en /blog/audio-visual-rental-for-music-performances/: 'DJ Decks and Disco Equipment: What We Provide and What We Source'"
+2026-11-04 14:48 | demanda | todo-implementer | task-done | task=#T0182 hecha=2026-11-04 titulo="Pregunta FAQ en /blog/audiovisual-equipment-rental-service/: 'What Is Considered Audio Visual Equipment?'"
+2026-11-04 14:48 | demanda | todo-implementer | run-end | is_error=false exit=0 cost_usd=1.99 minutes=0.3 turns=6 subtype=success commits=ffb10410,238047af,ebf11caf,351c59c2,4e390eda,b17df74e,bbb4d50d
+2026-11-05 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-05 09:31 | auto | ubersuggest-analyst | commit | hash=22f89998 subject="chore(keywords): daily Ubersuggest research 2026-11-05" file=.agents/context/keywords/ubersuggest/2026-11-05.json
+2026-11-05 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-05.json keywords=5 faqs=0 ai_prompts=59 discarded=0 status=partial minutes=1.5
+2026-11-05 09:32 | auto | faq-researcher | commit | hash=60df536d subject="chore(keywords): daily FAQ research 2026-11-05" file=.agents/context/keywords/faqs/2026-11-05.json
+2026-11-05 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-05.json suggestions=1 status=ok minutes=0.8
+2026-11-05 09:33 | auto | content-strategist | commit | hash=4ff7d6e4 subject="chore(keywords): daily content plan 2026-11-05" file=.agents/context/keywords/content-plan/2026-11-05.json
+2026-11-05 09:33 | auto | todo-commit | commit | hash=2607435c subject="chore(todo): add tasks from the content plan 2026-11-05" file=.agents/data/TODO.json
+2026-11-05 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-05.json items=13 add-section=0 new-post=0 add-faq=0 skip=13 minutes=0.9
+2026-11-05 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=yes minutes=0.0
+2026-11-05 09:33 | auto | todo-commit | commit | hash=cd8557e2 subject="chore(todo): sync TODO.json" file=.agents/data/TODO.json
+2026-11-05 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.2
+2026-11-05 10:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=yes minutes=0.0
+2026-11-05 10:33 | auto | todo-commit | commit | hash=31f9a5af subject="chore(todo): sync TODO.json" file=.agents/data/TODO.json
+2026-11-05 11:08 | demanda | post-translator | commit | slug=awards-ceremony-production hash=1b795e6a subject="feat(blog): awards-ceremony-production and keynote-speaker-av-requirements, chain them to the pillar" files=69
+2026-11-05 11:08 | auto | todo-commit | commit | hash=f242e065 subject="chore(todo): close #T0186 and #T0187 awards ceremony and keynote posts" file=.agents/data/TODO.json
+2026-11-06 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-06 09:32 | auto | ubersuggest-analyst | commit | hash=27922a9e subject="chore(keywords): daily Ubersuggest research 2026-11-06" file=.agents/context/keywords/ubersuggest/2026-11-06.json
+2026-11-06 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-06.json keywords=0 faqs=0 ai_prompts=31 discarded=0 status=partial minutes=2.0
+2026-11-06 09:32 | auto | faq-researcher | commit | hash=684b0f0e subject="chore(keywords): daily FAQ research 2026-11-06" file=.agents/context/keywords/faqs/2026-11-06.json
+2026-11-06 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-06.json suggestions=47 status=ok minutes=0.8
+2026-11-06 09:33 | auto | content-strategist | commit | hash=8e14345e subject="chore(keywords): daily content plan 2026-11-06" file=.agents/context/keywords/content-plan/2026-11-06.json
+2026-11-06 09:33 | auto | todo-commit | commit | hash=b79b33fb subject="chore(todo): add tasks from the content plan 2026-11-06" file=.agents/data/TODO.json
+2026-11-06 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-06.json items=9 add-section=1 new-post=0 add-faq=0 skip=8 minutes=1.0
+2026-11-06 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-06 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.8
+2026-11-06 10:38 | demanda | todo-implementer | run-start | args="--task #T0188" budget_usd=30 tasks=#T0188
+2026-11-06 10:51 | demanda | post-translator | commit | slug=audio-visual-rental-for-weddings hash=f0b0f55a subject="feat(blog): audio-visual-rental-for-weddings add section on matching a sound system to guest count" files=16
+2026-11-06 10:51 | demanda | todo-implementer | commit | hash=d40ad12d subject="chore(keywords): sync after #T0188 audio-visual-rental-for-weddings" task=#T0188 slug=audio-visual-rental-for-weddings
+2026-11-06 10:51 | demanda | todo-commit | commit | hash=8edc482b subject="chore(todo): close #T0188 audio-visual-rental-for-weddings" file=.agents/data/TODO.json
+2026-11-06 10:51 | demanda | todo-implementer | task-done | task=#T0188 hecha=2026-11-06 titulo="Nueva sección H3 en /blog/audio-visual-rental-for-weddings/: 'Sound System Rental for a Wedding: Matching the Size to Your Guest List'"
+2026-11-06 10:51 | demanda | todo-implementer | run-end | is_error=false exit=0 cost_usd=0.93 minutes=13.3 turns=19 subtype=success commits=f0b0f55a,d40ad12d,8edc482b
+2026-11-06 11:37 | demanda | post-translator | commit | slug=hotel-in-house-av-vs-independent-av-supplier hash=aa0f23b7 subject="feat(blog): hotel-in-house-av-vs-independent-av-supplier, insert it in the corporate chain" files=55
+2026-11-06 11:38 | auto | todo-commit | commit | hash=18608ff4 subject="chore(todo): close #T0190 hotel AV vs independent supplier post" file=.agents/data/TODO.json
+2026-11-07 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-07 09:32 | auto | ubersuggest-analyst | commit | hash=c92baff7 subject="chore(keywords): daily Ubersuggest research 2026-11-07" file=.agents/context/keywords/ubersuggest/2026-11-07.json
+2026-11-07 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-07.json keywords=2 faqs=0 ai_prompts=57 discarded=2 status=partial minutes=2.0
+2026-11-07 09:33 | auto | faq-researcher | commit | hash=c2ccbd57 subject="chore(keywords): daily FAQ research 2026-11-07" file=.agents/context/keywords/faqs/2026-11-07.json
+2026-11-07 09:33 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-07.json suggestions=70 status=ok minutes=1.5
+2026-11-07 09:34 | auto | content-strategist | commit | hash=849bb403 subject="chore(keywords): daily content plan 2026-11-07" file=.agents/context/keywords/content-plan/2026-11-07.json
+2026-11-07 09:34 | auto | todo-commit | commit | hash=0738ca51 subject="chore(todo): add tasks from the content plan 2026-11-07" file=.agents/data/TODO.json
+2026-11-07 09:34 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-07.json items=5 add-section=0 new-post=0 add-faq=0 skip=5 minutes=1.0
+2026-11-07 09:34 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-07 09:34 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=4.6
+2026-11-08 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-08 09:31 | auto | ubersuggest-analyst | commit | hash=d43a0bdb subject="chore(keywords): daily Ubersuggest research 2026-11-08" file=.agents/context/keywords/ubersuggest/2026-11-08.json
+2026-11-08 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-08.json keywords=0 faqs=0 ai_prompts=20 discarded=1 status=partial minutes=1.6
+2026-11-08 09:32 | auto | faq-researcher | commit | hash=5acbe87e subject="chore(keywords): daily FAQ research 2026-11-08" file=.agents/context/keywords/faqs/2026-11-08.json
+2026-11-08 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-08.json suggestions=35 status=ok minutes=0.8
+2026-11-08 09:33 | auto | content-strategist | commit | hash=463681ec subject="chore(keywords): daily content plan 2026-11-08" file=.agents/context/keywords/content-plan/2026-11-08.json
+2026-11-08 09:33 | auto | todo-commit | commit | hash=3a645ec4 subject="chore(todo): add tasks from the content plan 2026-11-08" file=.agents/data/TODO.json
+2026-11-08 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-08.json items=9 add-section=0 new-post=0 add-faq=0 skip=9 minutes=0.8
+2026-11-08 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-08 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.3
+2026-11-09 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-09 09:31 | auto | ubersuggest-analyst | commit | hash=fd0abe1f subject="chore(keywords): daily Ubersuggest research 2026-11-09" file=.agents/context/keywords/ubersuggest/2026-11-09.json
+2026-11-09 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-09.json keywords=20 faqs=0 ai_prompts=48 discarded=11 status=partial minutes=1.9
+2026-11-09 09:33 | auto | faq-researcher | commit | hash=50ac8c33 subject="chore(keywords): daily FAQ research 2026-11-09" file=.agents/context/keywords/faqs/2026-11-09.json
+2026-11-09 09:33 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-09.json suggestions=31 status=ok minutes=1.1
+2026-11-09 09:34 | auto | content-strategist | commit | hash=c54c9290 subject="chore(keywords): daily content plan 2026-11-09" file=.agents/context/keywords/content-plan/2026-11-09.json
+2026-11-09 09:34 | auto | todo-commit | commit | hash=ae6dfe2f subject="chore(todo): add tasks from the content plan 2026-11-09" file=.agents/data/TODO.json
+2026-11-09 09:34 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-09.json items=10 add-section=1 new-post=0 add-faq=0 skip=9 minutes=1.4
+2026-11-09 09:34 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-09 09:34 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=4.4
+2026-11-09 09:35 | demanda | todo-implementer | run-start | args="--task #T0193" budget_usd=30 tasks=#T0193
+2026-11-09 09:47 | demanda | post-translator | commit | slug=audio-visual-rental-planning-timeline hash=8bee506e subject="feat(blog): audio-visual-rental-planning-timeline add AV checklist for events section" files=16
+2026-11-09 09:47 | demanda | todo-implementer | commit | hash=06f16443 subject="chore(keywords): sync after #T0193 audio-visual-rental-planning-timeline" task=#T0193 slug=audio-visual-rental-planning-timeline
+2026-11-09 09:47 | demanda | todo-commit | commit | hash=3bbf79cf subject="chore(todo): close #T0193 audio-visual-rental-planning-timeline" file=.agents/data/TODO.json
+2026-11-09 09:47 | demanda | todo-implementer | task-done | task=#T0193 hecha=2026-11-09 titulo="Nueva sección H2 en /blog/audio-visual-rental-planning-timeline/: 'AV Checklist for Events: What to Settle Before You Book'"
+2026-11-09 09:47 | demanda | todo-implementer | run-end | is_error=false exit=0 cost_usd=1.22 minutes=11.6 turns=23 subtype=success commits=8bee506e,06f16443,3bbf79cf
+2026-11-09 10:18 | demanda | post-translator | commit | slug=audio-visual-rental-for-weddings hash=27f7cab7 subject="fix(blog): soften the wedding sound sentence and gloss confidence monitor in the keynote translations" files=26
+2026-11-09 15:05 | demanda | post-translator | commit | slug=event-technology-service hash=ba3b5030 subject="feat(blog): event-technology-service add a section and FAQ on event logistics, meeting and convention services" files=17
+2026-11-09 15:05 | auto | todo-commit | commit | hash=6ef47429 subject="chore(todo): close #T0195 logistics section in the event technology pillar" file=.agents/data/TODO.json
+2026-11-10 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-10 09:31 | auto | ubersuggest-analyst | commit | hash=f6296012 subject="chore(keywords): daily Ubersuggest research 2026-11-10" file=.agents/context/keywords/ubersuggest/2026-11-10.json
+2026-11-10 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-10.json keywords=1 faqs=0 ai_prompts=32 discarded=7 status=partial minutes=1.8
+2026-11-10 09:32 | auto | faq-researcher | commit | hash=ae19d624 subject="chore(keywords): daily FAQ research 2026-11-10" file=.agents/context/keywords/faqs/2026-11-10.json
+2026-11-10 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-10.json suggestions=13 status=ok minutes=0.7
+2026-11-10 09:33 | auto | content-strategist | commit | hash=e73932e4 subject="chore(keywords): daily content plan 2026-11-10" file=.agents/context/keywords/content-plan/2026-11-10.json
+2026-11-10 09:33 | auto | todo-commit | commit | hash=bc2cbc2e subject="chore(todo): add tasks from the content plan 2026-11-10" file=.agents/data/TODO.json
+2026-11-10 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-10.json items=9 add-section=0 new-post=0 add-faq=0 skip=9 minutes=0.9
+2026-11-10 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-10 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.3
+2026-11-11 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-11 09:31 | auto | ubersuggest-analyst | commit | hash=eb6947d4 subject="chore(keywords): daily Ubersuggest research 2026-11-11" file=.agents/context/keywords/ubersuggest/2026-11-11.json
+2026-11-11 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-11.json keywords=2 faqs=0 ai_prompts=58 discarded=1 status=partial minutes=1.9
+2026-11-11 09:33 | auto | faq-researcher | commit | hash=cf40efda subject="chore(keywords): daily FAQ research 2026-11-11" file=.agents/context/keywords/faqs/2026-11-11.json
+2026-11-11 09:33 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-11.json suggestions=50 status=ok minutes=1.1
+2026-11-11 09:34 | auto | content-strategist | commit | hash=06a64400 subject="chore(keywords): daily content plan 2026-11-11" file=.agents/context/keywords/content-plan/2026-11-11.json
+2026-11-11 09:34 | auto | todo-commit | commit | hash=956360a6 subject="chore(todo): add tasks from the content plan 2026-11-11" file=.agents/data/TODO.json
+2026-11-11 09:34 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-11.json items=11 add-section=1 new-post=0 add-faq=1 skip=9 minutes=1.0
+2026-11-11 09:34 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-11 09:34 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=4.0
+2026-11-12 05:49 | demanda | post-translator | commit | slug=event-technology-service hash=4da7d2f2 subject="feat(blog): multi day conference support H3 and medical congress FAQ in 13 languages" files=31
+2026-11-12 05:50 | demanda | todo-implementer | commit | hash=a8399c81 subject="chore(keywords): sync after #T0197 event-technology-service" task=#T0197 slug=event-technology-service
+2026-11-12 05:50 | auto | todo-commit | commit | hash=38120e72 subject="chore(todo): close #T0197 event-technology-service" file=.agents/data/TODO.json
+2026-11-12 19:59 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-12 20:01 | auto | ubersuggest-analyst | commit | hash=c0099642 subject="chore(keywords): daily Ubersuggest research 2026-11-12" file=.agents/context/keywords/ubersuggest/2026-11-12.json
+2026-11-12 20:01 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-12.json keywords=4 faqs=0 ai_prompts=53 discarded=7 status=partial minutes=1.7
+2026-11-12 20:02 | auto | faq-researcher | commit | hash=749533ad subject="chore(keywords): daily FAQ research 2026-11-12" file=.agents/context/keywords/faqs/2026-11-12.json
+2026-11-12 20:02 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-12.json suggestions=46 status=ok minutes=1.4
+2026-11-12 20:03 | auto | content-strategist | commit | hash=6ce53c78 subject="chore(keywords): daily content plan 2026-11-12" file=.agents/context/keywords/content-plan/2026-11-12.json
+2026-11-12 20:03 | auto | todo-commit | commit | hash=a55c5a35 subject="chore(todo): add tasks from the content plan 2026-11-12" file=.agents/data/TODO.json
+2026-11-12 20:03 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-12.json items=10 add-section=2 new-post=0 add-faq=1 skip=7 minutes=1.2
+2026-11-12 20:03 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=yes minutes=0.0
+2026-11-12 20:03 | auto | todo-commit | commit | hash=318ccd03 subject="chore(todo): sync TODO.json" file=.agents/data/TODO.json
+2026-11-12 20:03 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=4.4
+2026-11-13 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-13 09:31 | auto | ubersuggest-analyst | commit | hash=aca61889 subject="chore(keywords): daily Ubersuggest research 2026-11-13" file=.agents/context/keywords/ubersuggest/2026-11-13.json
+2026-11-13 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-13.json keywords=0 faqs=0 ai_prompts=30 discarded=6 status=ok minutes=1.6
+2026-11-13 09:32 | auto | faq-researcher | commit | hash=17143e5e subject="chore(keywords): daily FAQ research 2026-11-13" file=.agents/context/keywords/faqs/2026-11-13.json
+2026-11-13 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-13.json suggestions=30 status=ok minutes=0.6
+2026-11-13 09:33 | auto | content-strategist | commit | hash=9f4c35f1 subject="chore(keywords): daily content plan 2026-11-13" file=.agents/context/keywords/content-plan/2026-11-13.json
+2026-11-13 09:33 | auto | todo-commit | commit | hash=de113df1 subject="chore(todo): add tasks from the content plan 2026-11-13" file=.agents/data/TODO.json
+2026-11-13 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-13.json items=8 add-section=0 new-post=0 add-faq=0 skip=8 minutes=0.8
+2026-11-13 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-13 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.1
+2026-11-13 10:19 | demanda | todo-implementer | run-start | args="--max 3" budget_usd=90 tasks=#T0200,#T0201,#T0202
+2026-11-13 10:31 | demanda | post-translator | commit | slug=mice-events-in-malaga hash=6362c2f5 subject="feat(blog): mice-events-in-malaga add section on run of show for corporate events" files=16
+2026-11-13 10:31 | demanda | todo-implementer | commit | hash=2e760faf subject="chore(keywords): sync after #T0200 mice-events-in-malaga" task=#T0200 slug=mice-events-in-malaga
+2026-11-13 10:31 | demanda | todo-commit | commit | hash=324f9f1c subject="chore(todo): close #T0200 mice-events-in-malaga" file=.agents/data/TODO.json
+2026-11-13 10:41 | demanda | post-translator | step-failed | slug=how-to-organize-a-congress-in-malaga step=finish reason="build failed (exit 1), nothing was committed"
+2026-11-13 10:52 | demanda | post-translator | commit | slug=how-to-organize-a-congress-in-malaga hash=e9d49b98 subject="feat(blog): how-to-organize-a-congress-in-malaga add section on technical rehearsal before a corporate event" files=16
+2026-11-13 10:52 | demanda | todo-implementer | commit | hash=0e4521ff subject="chore(keywords): sync after #T0201 how-to-organize-a-congress-in-malaga" task=#T0201 slug=how-to-organize-a-congress-in-malaga
+2026-11-13 10:52 | demanda | todo-commit | commit | hash=b9044e50 subject="chore(todo): close #T0201 how-to-organize-a-congress-in-malaga" file=.agents/data/TODO.json
+2026-11-13 11:05 | demanda | post-translator | commit | slug=mice-events-in-malaga hash=c7e0b3bf subject="feat(blog): mice-events-in-malaga add FAQ on AV for a sales kickoff event" files=17
+2026-11-13 11:05 | demanda | todo-implementer | commit | hash=4cb78195 subject="chore(keywords): sync after #T0202 mice-events-in-malaga" task=#T0202 slug=mice-events-in-malaga
+2026-11-13 11:05 | demanda | todo-commit | commit | hash=c7af0411 subject="chore(todo): close #T0202 mice-events-in-malaga" file=.agents/data/TODO.json
+2026-11-13 11:05 | demanda | todo-implementer | task-done | task=#T0200 hecha=2026-11-13 titulo="Nueva sección H2 en /blog/mice-events-in-malaga/: 'Run of Show for Corporate Events'"
+2026-11-13 11:05 | demanda | todo-implementer | task-done | task=#T0201 hecha=2026-11-13 titulo="Nueva sección H3 en /blog/how-to-organize-a-congress-in-malaga/: 'Technical Rehearsal Before a Corporate Event'"
+2026-11-13 11:05 | demanda | todo-implementer | task-done | task=#T0202 hecha=2026-11-13 titulo="Pregunta FAQ en /blog/mice-events-in-malaga/: 'What AV Does a Sales Kickoff Event Need?'"
+2026-11-13 11:05 | demanda | todo-implementer | run-end | is_error=false exit=0 cost_usd=3.27 minutes=46.1 turns=55 subtype=success commits=6362c2f5,2e760faf,324f9f1c,e9d49b98,0e4521ff,b9044e50,c7e0b3bf,4cb78195,c7af0411
+2026-11-14 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-14 09:31 | auto | ubersuggest-analyst | commit | hash=ada62c56 subject="chore(keywords): daily Ubersuggest research 2026-11-14" file=.agents/context/keywords/ubersuggest/2026-11-14.json
+2026-11-14 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-14.json keywords=1 faqs=0 ai_prompts=54 discarded=7 status=partial minutes=1.7
+2026-11-14 09:32 | auto | faq-researcher | commit | hash=672ffb3a subject="chore(keywords): daily FAQ research 2026-11-14" file=.agents/context/keywords/faqs/2026-11-14.json
+2026-11-14 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-14.json suggestions=11 status=ok minutes=0.9
+2026-11-14 09:33 | auto | content-strategist | commit | hash=b6a10b4c subject="chore(keywords): daily content plan 2026-11-14" file=.agents/context/keywords/content-plan/2026-11-14.json
+2026-11-14 09:33 | auto | todo-commit | commit | hash=5f3b4e3a subject="chore(todo): add tasks from the content plan 2026-11-14" file=.agents/data/TODO.json
+2026-11-14 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-14.json items=3 add-section=1 new-post=0 add-faq=0 skip=2 minutes=0.6
+2026-11-14 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-14 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.2
+2026-11-15 10:55 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-15 10:57 | auto | ubersuggest-analyst | commit | hash=d6b8d4c5 subject="chore(keywords): daily Ubersuggest research 2026-11-15" file=.agents/context/keywords/ubersuggest/2026-11-15.json
+2026-11-15 10:57 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-15.json keywords=0 faqs=0 ai_prompts=21 discarded=0 status=partial minutes=1.4
+2026-11-15 10:58 | auto | faq-researcher | commit | hash=5d6eee63 subject="chore(keywords): daily FAQ research 2026-11-15" file=.agents/context/keywords/faqs/2026-11-15.json
+2026-11-15 10:58 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-15.json suggestions=22 status=ok minutes=0.7
+2026-11-15 10:58 | auto | content-strategist | commit | hash=a0128d83 subject="chore(keywords): daily content plan 2026-11-15" file=.agents/context/keywords/content-plan/2026-11-15.json
+2026-11-15 10:58 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-15.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-11-15 10:58 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-15 10:58 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=2.4
+2026-11-16 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-16 09:31 | auto | ubersuggest-analyst | commit | hash=c4862163 subject="chore(keywords): daily Ubersuggest research 2026-11-16" file=.agents/context/keywords/ubersuggest/2026-11-16.json
+2026-11-16 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-16.json keywords=20 faqs=0 ai_prompts=25 discarded=7 status=partial minutes=1.9
+2026-11-16 09:33 | auto | faq-researcher | commit | hash=5e939222 subject="chore(keywords): daily FAQ research 2026-11-16" file=.agents/context/keywords/faqs/2026-11-16.json
+2026-11-16 09:33 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-16.json suggestions=60 status=ok minutes=1.3
+2026-11-16 09:33 | auto | content-strategist | commit | hash=3629994e subject="chore(keywords): daily content plan 2026-11-16" file=.agents/context/keywords/content-plan/2026-11-16.json
+2026-11-16 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-16.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-11-16 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-16 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.5
+2026-11-17 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-17 09:31 | auto | ubersuggest-analyst | commit | hash=a6a4a13f subject="chore(keywords): daily Ubersuggest research 2026-11-17" file=.agents/context/keywords/ubersuggest/2026-11-17.json
+2026-11-17 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-17.json keywords=0 faqs=0 ai_prompts=54 discarded=6 status=partial minutes=1.6
+2026-11-17 09:32 | auto | faq-researcher | commit | hash=a59f9db2 subject="chore(keywords): daily FAQ research 2026-11-17" file=.agents/context/keywords/faqs/2026-11-17.json
+2026-11-17 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-17.json suggestions=60 status=ok minutes=0.9
+2026-11-17 09:32 | auto | content-strategist | commit | hash=3871528d subject="chore(keywords): daily content plan 2026-11-17" file=.agents/context/keywords/content-plan/2026-11-17.json
+2026-11-17 09:32 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-17.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-11-17 09:32 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-17 09:32 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=2.9
+2026-11-17 09:34 | demanda | todo-implementer | run-start | args="--task #T0205" budget_usd=30 tasks=#T0205
+2026-11-17 09:34 | auto | todo-commit | commit | hash=d629bf10 subject="chore(todo): note the first backlinks profile on the directories task" file=.agents/data/TODO.json
+2026-11-17 09:45 | demanda | post-translator | commit | slug=sound-system-rental hash=7130c56d subject="feat(blog): sound-system-rental add section on audio equipment rental" files=16
+2026-11-17 09:45 | demanda | todo-implementer | commit | hash=1d7a0b56 subject="chore(keywords): sync after #T0205 sound-system-rental" task=#T0205 slug=sound-system-rental
+2026-11-17 09:45 | demanda | todo-commit | commit | hash=55298e13 subject="chore(todo): close #T0205 sound-system-rental" file=.agents/data/TODO.json
+2026-11-17 09:45 | demanda | todo-implementer | task-done | task=#T0205 hecha=2026-11-17 titulo="Nueva sección H3 en /blog/sound-system-rental/: 'Audio Equipment Rental: Speakers, Mixers and Microphones'"
+2026-11-17 09:45 | demanda | todo-implementer | run-end | is_error=false exit=0 cost_usd=1.18 minutes=11.2 turns=21 subtype=success commits=d629bf10,7130c56d,1d7a0b56,55298e13
+2026-11-18 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-18 09:32 | auto | ubersuggest-analyst | commit | hash=58f9b93a subject="chore(keywords): daily Ubersuggest research 2026-11-18" file=.agents/context/keywords/ubersuggest/2026-11-18.json
+2026-11-18 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-18.json keywords=1 faqs=0 ai_prompts=54 discarded=6 status=partial minutes=2.1
+2026-11-18 09:32 | auto | faq-researcher | commit | hash=57bf62ee subject="chore(keywords): daily FAQ research 2026-11-18" file=.agents/context/keywords/faqs/2026-11-18.json
+2026-11-18 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-18.json suggestions=19 status=ok minutes=0.7
+2026-11-18 09:33 | auto | content-strategist | commit | hash=5b50f7ae subject="chore(keywords): daily content plan 2026-11-18" file=.agents/context/keywords/content-plan/2026-11-18.json
+2026-11-18 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-18.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-11-18 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-18 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.1
+2026-11-19 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-19 09:31 | auto | ubersuggest-analyst | commit | hash=a0ee5e36 subject="chore(keywords): daily Ubersuggest research 2026-11-19" file=.agents/context/keywords/ubersuggest/2026-11-19.json
+2026-11-19 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-19.json keywords=5 faqs=0 ai_prompts=54 discarded=6 status=partial minutes=1.6
+2026-11-19 09:32 | auto | faq-researcher | commit | hash=6d0d1266 subject="chore(keywords): daily FAQ research 2026-11-19" file=.agents/context/keywords/faqs/2026-11-19.json
+2026-11-19 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-19.json suggestions=21 status=ok minutes=0.7
+2026-11-19 09:32 | auto | content-strategist | commit | hash=5825671b subject="chore(keywords): daily content plan 2026-11-19" file=.agents/context/keywords/content-plan/2026-11-19.json
+2026-11-19 09:32 | auto | todo-commit | commit | hash=18c7faa7 subject="chore(todo): add tasks from the content plan 2026-11-19" file=.agents/data/TODO.json
+2026-11-19 09:32 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-19.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.2
+2026-11-19 09:32 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=yes minutes=0.0
+2026-11-19 09:32 | auto | todo-commit | commit | hash=5b18cf9c subject="chore(todo): sync TODO.json" file=.agents/data/TODO.json
+2026-11-19 09:32 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=2.6
+2026-11-20 10:45 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-20 10:46 | auto | ubersuggest-analyst | commit | hash=e1b95b8d subject="chore(keywords): daily Ubersuggest research 2026-11-20" file=.agents/context/keywords/ubersuggest/2026-11-20.json
+2026-11-20 10:46 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-20.json keywords=0 faqs=0 ai_prompts=65 discarded=5 status=partial minutes=1.8
+2026-11-20 10:48 | auto | faq-researcher | commit | hash=12020c05 subject="chore(keywords): daily FAQ research 2026-11-20" file=.agents/context/keywords/faqs/2026-11-20.json
+2026-11-20 10:48 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-20.json suggestions=50 status=ok minutes=1.2
+2026-11-20 10:48 | auto | content-strategist | commit | hash=2294444d subject="chore(keywords): daily content plan 2026-11-20" file=.agents/context/keywords/content-plan/2026-11-20.json
+2026-11-20 10:48 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-20.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-11-20 10:48 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-20 10:48 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.3
+2026-11-21 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-21 09:31 | auto | ubersuggest-analyst | commit | hash=9554e613 subject="chore(keywords): daily Ubersuggest research 2026-11-21" file=.agents/context/keywords/ubersuggest/2026-11-21.json
+2026-11-21 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-21.json keywords=1 faqs=0 ai_prompts=52 discarded=2 status=partial minutes=1.7
+2026-11-21 09:32 | auto | faq-researcher | commit | hash=5781dde9 subject="chore(keywords): daily FAQ research 2026-11-21" file=.agents/context/keywords/faqs/2026-11-21.json
+2026-11-21 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-21.json suggestions=40 status=ok minutes=0.8
+2026-11-21 09:32 | auto | content-strategist | commit | hash=d6dc4c1f subject="chore(keywords): daily content plan 2026-11-21" file=.agents/context/keywords/content-plan/2026-11-21.json
+2026-11-21 09:32 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-21.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-11-21 09:32 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-21 09:32 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=2.8
+2026-11-22 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-22 09:31 | auto | ubersuggest-analyst | commit | hash=bc6018ea subject="chore(keywords): daily Ubersuggest research 2026-11-22" file=.agents/context/keywords/ubersuggest/2026-11-22.json
+2026-11-22 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-22.json keywords=0 faqs=0 ai_prompts=56 discarded=4 status=partial minutes=1.6
+2026-11-22 09:32 | auto | faq-researcher | commit | hash=c69e1f8a subject="chore(keywords): daily FAQ research 2026-11-22" file=.agents/context/keywords/faqs/2026-11-22.json
+2026-11-22 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-22.json suggestions=33 status=ok minutes=1.0
+2026-11-22 09:33 | auto | content-strategist | commit | hash=3eca5350 subject="chore(keywords): daily content plan 2026-11-22" file=.agents/context/keywords/content-plan/2026-11-22.json
+2026-11-22 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-22.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.4
+2026-11-22 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-22 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.0
+2026-11-23 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-23 09:31 | auto | ubersuggest-analyst | commit | hash=c44ec697 subject="chore(keywords): daily Ubersuggest research 2026-11-23" file=.agents/context/keywords/ubersuggest/2026-11-23.json
+2026-11-23 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-23.json keywords=20 faqs=0 ai_prompts=55 discarded=0 status=partial minutes=1.9
+2026-11-23 09:32 | auto | faq-researcher | commit | hash=5b3ea836 subject="chore(keywords): daily FAQ research 2026-11-23" file=.agents/context/keywords/faqs/2026-11-23.json
+2026-11-23 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-23.json suggestions=10 status=ok minutes=0.6
+2026-11-23 09:32 | auto | content-strategist | commit | hash=16cda0db subject="chore(keywords): daily content plan 2026-11-23" file=.agents/context/keywords/content-plan/2026-11-23.json
+2026-11-23 09:32 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-23.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.4
+2026-11-23 09:32 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-23 09:32 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=2.9
+2026-11-24 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-24 09:31 | auto | ubersuggest-analyst | commit | hash=5b8c270a subject="chore(keywords): daily Ubersuggest research 2026-11-24" file=.agents/context/keywords/ubersuggest/2026-11-24.json
+2026-11-24 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-24.json keywords=3 faqs=0 ai_prompts=56 discarded=4 status=ok minutes=1.9
+2026-11-24 09:32 | auto | faq-researcher | commit | hash=9cd23da1 subject="chore(keywords): daily FAQ research 2026-11-24" file=.agents/context/keywords/faqs/2026-11-24.json
+2026-11-24 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-24.json suggestions=22 status=ok minutes=0.9
+2026-11-24 09:33 | auto | content-strategist | commit | hash=bea1e2d1 subject="chore(keywords): daily content plan 2026-11-24" file=.agents/context/keywords/content-plan/2026-11-24.json
+2026-11-24 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-24.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.4
+2026-11-24 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-24 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.2
+2026-11-25 09:09 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending" forced=yes
+2026-11-25 09:11 | auto | ubersuggest-analyst | commit | hash=be291656 subject="chore(keywords): daily Ubersuggest research 2026-11-25" file=.agents/context/keywords/ubersuggest/2026-11-25.json
+2026-11-25 09:11 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-25.json keywords=2 faqs=0 ai_prompts=43 discarded=17 status=partial minutes=2.0
+2026-11-25 09:12 | auto | faq-researcher | commit | hash=40ff5d1b subject="chore(keywords): daily FAQ research 2026-11-25" file=.agents/context/keywords/faqs/2026-11-25.json
+2026-11-25 09:12 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-25.json suggestions=58 status=ok minutes=1.0
+2026-11-25 09:12 | auto | content-strategist | commit | hash=609f4d10 subject="chore(keywords): daily content plan 2026-11-25" file=.agents/context/keywords/content-plan/2026-11-25.json
+2026-11-25 09:12 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-25.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-11-25 09:12 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-25 09:12 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.3
+2026-11-25 10:30 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=yes minutes=0.1
+2026-11-25 10:30 | auto | todo-commit | commit | hash=08ce8959 subject="chore(todo): sync TODO.json" file=.agents/data/TODO.json
+2026-11-26 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-26 09:32 | auto | ubersuggest-analyst | commit | hash=82a70a46 subject="chore(keywords): daily Ubersuggest research 2026-11-26" file=.agents/context/keywords/ubersuggest/2026-11-26.json
+2026-11-26 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-26.json keywords=4 faqs=0 ai_prompts=49 discarded=12 status=partial minutes=1.9
+2026-11-26 09:32 | auto | faq-researcher | commit | hash=6bad8cd0 subject="chore(keywords): daily FAQ research 2026-11-26" file=.agents/context/keywords/faqs/2026-11-26.json
+2026-11-26 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-26.json suggestions=22 status=ok minutes=0.7
+2026-11-26 09:33 | auto | content-strategist | commit | hash=bb68d03e subject="chore(keywords): daily content plan 2026-11-26" file=.agents/context/keywords/content-plan/2026-11-26.json
+2026-11-26 09:33 | auto | todo-commit | commit | hash=4eaa3af0 subject="chore(todo): add tasks from the content plan 2026-11-26" file=.agents/data/TODO.json
+2026-11-26 09:33 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-26.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.4
+2026-11-26 09:33 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=yes minutes=0.0
+2026-11-26 09:33 | auto | todo-commit | commit | hash=516252b3 subject="chore(todo): sync TODO.json" file=.agents/data/TODO.json
+2026-11-26 09:33 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=3.1
+2026-11-26 10:32 | auto | todo-commit | commit | hash=0223306f subject="chore(todo): close the 2026-11-25 content batch tasks" file=.agents/data/TODO.json
+2026-11-27 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-27 09:32 | auto | ubersuggest-analyst | commit | hash=88174878 subject="chore(keywords): daily Ubersuggest research 2026-11-27" file=.agents/context/keywords/ubersuggest/2026-11-27.json
+2026-11-27 09:32 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-27.json keywords=0 faqs=0 ai_prompts=52 discarded=18 status=partial minutes=2.4
+2026-11-27 09:33 | auto | faq-researcher | commit | hash=bd889ab2 subject="chore(keywords): daily FAQ research 2026-11-27" file=.agents/context/keywords/faqs/2026-11-27.json
+2026-11-27 09:33 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-27.json suggestions=60 status=ok minutes=1.3
+2026-11-27 09:34 | auto | content-strategist | commit | hash=07c96000 subject="chore(keywords): daily content plan 2026-11-27" file=.agents/context/keywords/content-plan/2026-11-27.json
+2026-11-27 09:34 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-27.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-11-27 09:34 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-27 09:34 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=4.1
+2026-11-28 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-28 09:31 | auto | ubersuggest-analyst | commit | hash=fb180b1d subject="chore(keywords): daily Ubersuggest research 2026-11-28" file=.agents/context/keywords/ubersuggest/2026-11-28.json
+2026-11-28 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-28.json keywords=2 faqs=0 ai_prompts=25 discarded=2 status=partial minutes=1.6
+2026-11-28 09:32 | auto | faq-researcher | commit | hash=f44a1ceb subject="chore(keywords): daily FAQ research 2026-11-28" file=.agents/context/keywords/faqs/2026-11-28.json
+2026-11-28 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-28.json suggestions=9 status=ok minutes=0.8
+2026-11-28 09:32 | auto | content-strategist | commit | hash=bca3d013 subject="chore(keywords): daily content plan 2026-11-28" file=.agents/context/keywords/content-plan/2026-11-28.json
+2026-11-28 09:32 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-28.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-11-28 09:32 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-28 09:32 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=2.7
+2026-11-29 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-29 09:31 | auto | ubersuggest-analyst | commit | hash=bd017c10 subject="chore(keywords): daily Ubersuggest research 2026-11-29" file=.agents/context/keywords/ubersuggest/2026-11-29.json
+2026-11-29 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-29.json keywords=0 faqs=0 ai_prompts=42 discarded=1 status=partial minutes=1.4
+2026-11-29 09:32 | auto | faq-researcher | commit | hash=37ae2257 subject="chore(keywords): daily FAQ research 2026-11-29" file=.agents/context/keywords/faqs/2026-11-29.json
+2026-11-29 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-29.json suggestions=46 status=ok minutes=0.8
+2026-11-29 09:32 | auto | content-strategist | commit | hash=c6094d81 subject="chore(keywords): daily content plan 2026-11-29" file=.agents/context/keywords/content-plan/2026-11-29.json
+2026-11-29 09:32 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-29.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.4
+2026-11-29 09:32 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-29 09:32 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=2.5
+2026-11-30 09:30 | auto | daily-guard | run-start | steps=research+faqs+plan+organize attempt=1/3 reason="research pending"
+2026-11-30 09:31 | auto | ubersuggest-analyst | commit | hash=5c191855 subject="chore(keywords): daily Ubersuggest research 2026-11-30" file=.agents/context/keywords/ubersuggest/2026-11-30.json
+2026-11-30 09:31 | auto | ubersuggest-analyst | step-done | file=.agents/context/keywords/ubersuggest/2026-11-30.json keywords=20 faqs=0 ai_prompts=27 discarded=5 status=partial minutes=1.7
+2026-11-30 09:32 | auto | faq-researcher | commit | hash=f1f46bb2 subject="chore(keywords): daily FAQ research 2026-11-30" file=.agents/context/keywords/faqs/2026-11-30.json
+2026-11-30 09:32 | auto | faq-researcher | step-done | file=.agents/context/keywords/faqs/2026-11-30.json suggestions=50 status=ok minutes=0.8
+2026-11-30 09:32 | auto | content-strategist | commit | hash=892c7118 subject="chore(keywords): daily content plan 2026-11-30" file=.agents/context/keywords/content-plan/2026-11-30.json
+2026-11-30 09:32 | auto | todo-commit | commit | hash=2edd4353 subject="chore(todo): add tasks from the content plan 2026-11-30" file=.agents/data/TODO.json
+2026-11-30 09:32 | auto | content-strategist | step-done | file=.agents/context/keywords/content-plan/2026-11-30.json items=0 add-section=0 new-post=0 add-faq=0 skip=0 minutes=0.3
+2026-11-30 09:32 | auto | todo-organize | step-done | file=.agents/data/TODO.json changed=no minutes=0.0
+2026-11-30 09:32 | auto | daily-guard | run-end | result=ok done=research,faqs,plan failed=none minutes=2.8
