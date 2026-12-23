@@ -528,7 +528,7 @@
     },
     {
       "question": "Can outdoor sports events use the same AV equipment as indoor venues?",
-      "answer": "Our PA sound, lighting and staging all travel to outdoor pitches, courts and tracks. The real constraint is power: tell us what mains power is available at your outdoor venue when you book, so we can size the setup correctly. See Outdoor Setups above."
+      "answer": "Our PA sound, lighting and staging all travel to outdoor pitches, courts and tracks. The real constraint is power: tell us what mains power is available at your outdoor venue when you book, so we can size the setup correctly. Screens are different: our 60 inch LED display is meant for indoor use, and a projected image needs cover and darkness, or a time after dark. See Outdoor Setups above."
     },
     {
       "question": "Do you provide microphones for match commentary or medal ceremonies?",
@@ -536,7 +536,7 @@
     },
     {
       "question": "What size screen or projector is best for a sports event?",
-      "answer": "Our 60 inch LED display, on the MICE Pack, suits a larger tournament venue. Our 3000 lumen projector and screen, on the Basic MICE Pack, suits a mid size venue. Tell us your venue size when you book and we will match the right screen."
+      "answer": "Our 60 inch LED display, on the MICE Pack, suits an indoor space at a larger tournament, such as a clubhouse or a function room. Our 3000 lumen projector and screen, on the Basic MICE Pack, suits a mid size venue where the screen is under cover in a darkened space, or used after dark. In full daylight a projected image is hard to read, as explained in Screens at an Outdoor Match. Tell us your venue size and where the screen will stand when you book."
     },
     {
       "question": "Is a smoke machine available for team walkouts or ceremony openings?",
@@ -2230,7 +2230,7 @@
   "tv-screen-rental": [
     {
       "question": "What screen sizes are available?",
-      "answer": "One real size: a 60 inch high definition LED display screen, included on the MICE Pack. We do not publish a smaller a la carte TV screen size, and the 60 inch panel is the size in our own inventory, so it is the number to plan around. If your event needs another size or several screens, tell us, and we will see what we can put together before you commit to a layout. If your event needs a larger image, a projected one is the usual route. The screen included in our Basic MICE Pack is 2x2 m, and our projector rental guide covers what to do if your room needs more than that."
+      "answer": "One TV panel size: a 60 inch high definition LED display screen, included on the MICE Pack. We do not publish a smaller a la carte TV screen size, and the 60 inch panel is the only TV panel size in our own inventory, so it is the number to plan around. If your event needs another size or several screens, tell us, and we will see what we can put together before you commit to a layout. If your event needs a larger image, a projected one is the usual route. The screen included in our Basic MICE Pack is 2x2 m, and our projector rental guide covers what to do if your room needs more than that. The projection screens we quote separately are listed in Sizes Side by Side above."
     },
     {
       "question": "Do you rent a 55 inch screen?",
@@ -2282,7 +2282,7 @@
     },
     {
       "question": "What screen size do I need for my conference room?",
-      "answer": "Our own inventory has one screen size, the 60 inch high definition LED display on the MICE Pack, so the real question is whether a single panel reads across your room. For a conference room where everyone sits with a clear line of sight to one display, it does, and it needs no darkened room for presentations or video calls. If the room is deep enough that the back row would struggle to read a slide, a projected image is the better route, and our projector rental guide covers the 3000 and 5000 lumen tiers. Tell us the room depth and the seating layout and we will say plainly which one fits."
+      "answer": "Our own inventory has one TV panel size, the 60 inch high definition LED display on the MICE Pack, so the real question is whether a single panel reads across your room. For a conference room where everyone sits with a clear line of sight to one display, it does, and it needs no darkened room for presentations or video calls. If the room is deep enough that the back row would struggle to read a slide, a projected image is the better route, and our projector rental guide covers the 3000 and 5000 lumen tiers. Tell us the room depth and the seating layout and we will say plainly which one fits."
     },
     {
       "question": "Can I rent a TV screen for just one day?",

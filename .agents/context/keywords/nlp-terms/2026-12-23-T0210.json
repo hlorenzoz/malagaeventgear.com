@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-23",
+  "taskId": "#T0210",
+  "slug": "audio-visual-rental-for-sports-events",
+  "searchTerm": "audio visual rental for sports events Screens at an Outdoor Match: Daylight and Scoreboards",
+  "status": "partial",
+  "reason": "Positions 1, 2 and 4 are blocked or a different sense (esports), 3 and 8 are marketplaces, 5 redirects to a home page. Read positions 6, 7 and 9. The pages are mostly about movie screens and none covers scoreboards.",
+  "serp": {
+    "query": "outdoor screen rental for sports events",
+    "localized": false,
+    "results": [
+      { "rank": 1, "url": "https://rentforevent.com/miami/entertainment/outdoor-movie-rental/", "title": "Outdoor Movie Screen Rental in Miami" },
+      { "rank": 2, "url": "http://muscovideoboards.com/blog/big-outdoor-screens", "title": "Complete Guide to Big Outdoor Screens" },
+      { "rank": 3, "url": "https://www.skyhighpartyrentals.com/weddings-events/movie-screens", "title": "Sky High Weddings & Events" }
+    ]
+  },
+  "terms": [
+    { "term": "inflatable screen", "kind": "entity", "seenIn": 3 },
+    { "term": "outdoor projector", "kind": "entity", "seenIn": 3 },
+    { "term": "daytime viewing", "kind": "related", "seenIn": 3 },
+    { "term": "LED video wall", "kind": "entity", "seenIn": 2 },
+    { "term": "drive-in movie", "kind": "entity", "seenIn": 3 },
+    { "term": "delivery and setup", "kind": "related", "seenIn": 3 },
+    { "term": "lumens", "kind": "related", "seenIn": 3 },
+    { "term": "screen size", "kind": "related", "seenIn": 3 },
+    { "term": "LED screen", "kind": "entity", "seenIn": 2 },
+    { "term": "rental technicians", "kind": "related", "seenIn": 2 },
+    { "term": "ambient light", "kind": "related", "seenIn": 1 },
+    { "term": "viewing distance", "kind": "related", "seenIn": 1 },
+    { "term": "brightness in nits", "kind": "related", "seenIn": 1 },
+    { "term": "pixel pitch", "kind": "related", "seenIn": 2 },
+    { "term": "game-day watch parties", "kind": "entity", "seenIn": 1 },
+    { "term": "sporting events", "kind": "entity", "seenIn": 1 },
+    { "term": "mobile LED screen", "kind": "entity", "seenIn": 1 },
+    { "term": "IP rating", "kind": "related", "seenIn": 1 },
+    { "term": "power generators", "kind": "entity", "seenIn": 1 },
+    { "term": "Is LED or projection better for outdoor screens?", "kind": "question", "seenIn": 1 },
+    { "term": "Which screen size suits my event?", "kind": "question", "seenIn": 3 },
+    { "term": "Is indoor or outdoor better for daylight?", "kind": "question", "seenIn": 1 }
+  ],
+  "discarded": [
+    { "term": "Miami", "reason": "place outside Spain" },
+    { "term": "rental prices in dollars", "reason": "prices and currency" },
+    { "term": "quinceaneras", "reason": "other market" },
+    { "term": "public showing licensing", "reason": "movie screening topic, not sports screens" },
+    { "term": "popcorn cart", "reason": "unrelated to the section" }
+  ]
+}

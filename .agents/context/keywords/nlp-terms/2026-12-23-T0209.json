@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-23",
+  "taskId": "#T0209",
+  "slug": "tv-screen-rental",
+  "searchTerm": "screen rental for events",
+  "status": "ok",
+  "serp": {
+    "query": "screen rental for events sizes",
+    "localized": false,
+    "results": [
+      { "rank": 1, "url": "https://mdcampbell13.github.io/lms_site/screenRentals.html", "title": "Screen Rental Packages" },
+      { "rank": 2, "url": "https://meetingtomorrow.com/?p=9763", "title": "RENT TRUSS SCREENS" },
+      { "rank": 3, "url": "https://www.4wall.com/rentals/9758515/draper-stagescreen-24-x-13-5-ft-16-9-portable-front-projection-screen", "title": "Rentals - Inventory - Video Systems - Projection Screens" }
+    ]
+  },
+  "terms": [
+    { "term": "projector", "kind": "entity", "seenIn": 2 },
+    { "term": "projection screen", "kind": "entity", "seenIn": 2 },
+    { "term": "front projection screen", "kind": "entity", "seenIn": 2 },
+    { "term": "monitors", "kind": "entity", "seenIn": 2 },
+    { "term": "conferences", "kind": "entity", "seenIn": 2 },
+    { "term": "screen sizes", "kind": "related", "seenIn": 2 },
+    { "term": "screen setup", "kind": "related", "seenIn": 2 },
+    { "term": "live events", "kind": "related", "seenIn": 2 },
+    { "term": "rear projection screen", "kind": "entity", "seenIn": 1 },
+    { "term": "truss screen", "kind": "entity", "seenIn": 1 },
+    { "term": "fastfold screen", "kind": "entity", "seenIn": 1 },
+    { "term": "inflatable screen", "kind": "entity", "seenIn": 1 },
+    { "term": "LED wall", "kind": "entity", "seenIn": 1 },
+    { "term": "tradeshows", "kind": "entity", "seenIn": 1 },
+    { "term": "movie night", "kind": "entity", "seenIn": 1 },
+    { "term": "16 9 aspect ratio", "kind": "related", "seenIn": 1 },
+    { "term": "4 3 aspect ratio", "kind": "related", "seenIn": 1 },
+    { "term": "diagonal viewing area", "kind": "related", "seenIn": 1 },
+    { "term": "screen frame", "kind": "related", "seenIn": 1 },
+    { "term": "large audience events", "kind": "related", "seenIn": 1 },
+    { "term": "onsite technical support", "kind": "related", "seenIn": 1 },
+    { "term": "bright light interference", "kind": "related", "seenIn": 1 },
+    { "term": "What standard 16 9 screen sizes exist?", "kind": "question", "seenIn": 1 },
+    { "term": "What standard 4 3 screen sizes exist?", "kind": "question", "seenIn": 1 }
+  ],
+  "discarded": [
+    { "term": "Meeting Tomorrow", "reason": "competitor name" },
+    { "term": "4Wall", "reason": "competitor name" },
+    { "term": "Swank film license", "reason": "US market licensing provider" },
+    { "term": "PayPal payment link", "reason": "payment detail, not topic vocabulary" },
+    { "term": "UVC sterilization", "reason": "operator policy, not topic vocabulary" },
+    { "term": "nationwide service", "reason": "marketing claim for another market" }
+  ]
+}

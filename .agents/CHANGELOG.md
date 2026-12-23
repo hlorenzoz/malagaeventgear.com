@@ -7,6 +7,12 @@ This project adheres to [Semantic Versioning](https://semver.org/) and follows [
 
 ## [Unreleased]
 
+### Changed (blog): tamaños de pantalla en tv-screen-rental y pantallas a pleno sol en audio-visual-rental-for-sports-events (2026-12-23)
+- Tareas #T0209 y #T0210, del plan de contenido diario 2026-12-23. Las dos en ingles y 12 idiomas.
+- `tv-screen-rental`: H3 "Screen Rental for Events: Sizes Side by Side", con una tabla de 6 filas (panel de 60 pulgadas, pantallas de paquete y pantallas aparte del CSV 2026.09.26). Las FAQs que decian "one real size" aclaran que hablan del panel de TV.
+- `audio-visual-rental-for-sports-events`: H3 "Screens at an Outdoor Match: Daylight and Scoreboards". El post recomendaba el panel y el proyector para marcador y repeticiones sin avisar de que no sirven a pleno sol: corregido tambien en el resumen, los destacados, la tabla y 2 FAQs.
+- Terminos del SERP en `.agents/context/keywords/nlp-terms/2026-12-23-T0209.json` y `...-T0210.json`.
+
 ### Changed (agents): modelos fijados en Opus 5.6 y Sonnet 5.6 (2026-12-23)
 - `content-strategist` pasa de `sonnet` a `claude-opus-5-6`. Los otros 7 agentes de `.claude/agents/` pasan del alias `sonnet` a `claude-sonnet-5-6`. Las 4 recetas del `Justfile` usan el mismo modelo que su agente.
 
