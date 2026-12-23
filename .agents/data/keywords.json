@@ -67321,8 +67321,8 @@
       "cluster": "unassigned",
       "topic": null,
       "intent": null,
-      "url": null,
-      "status": "idea",
+      "url": "/blog/tv-screen-rental/",
+      "status": "covered",
       "reason": null,
       "sources": {
         "google-search-console": {
@@ -67349,6 +67349,10 @@
             "position": 6,
             "rankingUrl": "https://malagaeventgear.com/blog/tv-screen-rental/"
           }
+        },
+        "blog": {
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23"
         },
         "content-plan": {
           "firstSeen": "2026-09-29",
@@ -86840,10 +86844,14 @@
       "cluster": "audio visual rental",
       "topic": null,
       "intent": null,
-      "url": null,
-      "status": "idea",
+      "url": "/blog/audio-visual-rental-for-sports-events/",
+      "status": "covered",
       "reason": null,
       "sources": {
+        "blog": {
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23"
+        },
         "content-plan": {
           "firstSeen": "2026-12-23",
           "lastSeen": "2026-12-23",
@@ -87002,10 +87010,14 @@
       "cluster": "audio visual rental",
       "topic": null,
       "intent": null,
-      "url": null,
-      "status": "idea",
+      "url": "/blog/audio-visual-rental-for-sports-events/",
+      "status": "covered",
       "reason": null,
       "sources": {
+        "blog": {
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23"
+        },
         "content-plan": {
           "firstSeen": "2026-12-23",
           "lastSeen": "2026-12-23",
