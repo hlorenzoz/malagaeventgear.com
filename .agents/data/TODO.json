@@ -51,26 +51,6 @@
       ]
     },
     {
-      "id": "#T0209",
-      "estado": "pendiente",
-      "prioridad": "alta",
-      "tipo": "contenido",
-      "titulo": "Nueva sección H3 en /blog/tv-screen-rental/: \"Screen Rental for Events: Sizes Side by Side\"",
-      "anotada": "2026-12-23",
-      "hecha": null,
-      "origen": "content-strategist (plan 2026-12-23, ítem 1)",
-      "notas": [],
-      "descripcion": [
-        "Tier de tráfico (Avalanche, POP): Level 100 (149.5 impresiones diarias de media, export 2026-09-29).",
-        "Archivo: src/content/blog/tv-screen-rental.svx",
-        "Ubicación: dentro de \"TV Screen or Projector: Which One Does Your Event Need?\"",
-        "Keywords: screen rental, screen rental for events (screen rental: ubersuggest 10/mo SD 24, gsc pos 15.83 53 impr | screen rental for events: google-ads 50/mo, gsc pos 29.2 133 impr, ubersuggest rank 4 el 2026-11-02 servida por /blog/audio-visual-rental-for-outdoor-events/), debajo del tier",
-        "Qué cubrir: Tabla corta con tipo, medida, cuándo conviene y cómo se contrata. En paquete, según packages.ts: panel de 60 pulgadas (MICE Pack), pantalla de 2x2 m con proyector de 3000 lúmenes (Basic MICE Pack) y pantalla sobre soporte con proyector de 5000 lúmenes (Product Presentation Pack, sin dar medida porque el paquete no la dice). Aparte, con presupuesto a pedido y junto con un proyector, según el CSV 2026.09.26: una Da-Lite de 2,30x3,00 m con telas frontal y de retroproyección, dos Traulux de 2,00x1,55 m y una Projecta de 1,50x2,00 m, todas con soporte. No decir qué modelo corresponde a cada paquete, ni dar precio, capacidad de público o distancia de visión para las que van aparte. Alinear en el mismo cambio la FAQ \"What screen sizes are available?\", que dice \"One real size\", para que quede claro que habla solo del panel de TV.",
-        "Por qué: Sube a alta por las impresiones de GSC en las páginas 2 y 3. El plan del 2026-09-29 descartó \"screen rental\" porque las FAQs de proyector y de TV ya respondían la intención. Al releer el post falta algo concreto: la sección \"TV Screen or Projector\" compara solo el panel de 60 pulgadas y la pantalla de 2x2 m, y ninguna página publica las medidas de las pantallas Traulux y Projecta del inventario. Quien busca una pantalla no puede comparar tamaños en un solo lugar. Se revisaron projector-rental (elige por lúmenes) y audio-visual-rental-for-outdoor-events (uso exterior): ninguno compara tamaños, así que no hay canibalización.",
-        "Cada cambio va en los 13 idiomas en el mismo cambio y mueve updatedDate."
-      ]
-    },
-    {
       "id": "#T0128",
       "estado": "pendiente",
       "prioridad": "alta",
@@ -768,26 +748,6 @@
       ]
     },
     {
-      "id": "#T0210",
-      "estado": "pendiente",
-      "prioridad": "media",
-      "tipo": "contenido",
-      "titulo": "Nueva sección H3 en /blog/audio-visual-rental-for-sports-events/: \"Screens at an Outdoor Match: Daylight and Scoreboards\"",
-      "anotada": "2026-12-23",
-      "hecha": null,
-      "origen": "content-strategist (plan 2026-12-23, ítem 2)",
-      "notas": [],
-      "descripcion": [
-        "Tier de tráfico (Avalanche, POP): Level 100 (149.5 impresiones diarias de media, export 2026-09-29).",
-        "Archivo: src/content/blog/audio-visual-rental-for-sports-events.svx",
-        "Ubicación: dentro de \"Outdoor Setups: What Actually Travels to the Pitch or Track\"",
-        "Keywords: Which provider offers the clearest outdoor LED screens for daytime sports viewing?, Where can I hire LED screens and a sound system for a live sports screening in Málaga? (ubersuggest AI prompt ideas del 2026-12-23 (semilla audio visual rental for sports events), sin volumen medido), sin volumen",
-        "Qué cubrir: Explicar que a pleno sol una proyección no se lee bien y que el panel de 60 pulgadas se usa en interiores, como un club house o una sala, y que la proyección sirve bajo techo o de noche. Aclarar que como marcador nuestras pantallas muestran lo que envía el ordenador del organizador. Un marcador electrónico, un sistema de cronometraje o una pantalla LED grande de exterior no están en el inventario propio: contarnos medida, ubicación, horario, sol y corriente disponible, y buscamos una solución con nuestros proveedores, si la hay, sin marca, precio ni plazo. Si se emite un partido en directo, los permisos son del organizador. Alinear en el mismo cambio la FAQ \"What size screen or projector is best for a sports event?\" y enlazar a /blog/audio-visual-rental-for-outdoor-events/. No decir que MEG puso pantallas o marcador en la Billie Jean King Cup 2024, ni dar capacidad de público o experiencia en fan zones.",
-        "Por qué: El post recomienda el panel de 60 pulgadas y el proyector de 3000 lúmenes para marcador y repeticiones, y dice que la mayoría de los eventos deportivos son al aire libre, pero su sección \"Outdoor Setups\" solo habla de la corriente. No avisa de que la luz del día deja ilegible una proyección. Contradice lo que ya publican tv-screen-rental (panel para interiores) y el post de company offsite (proyección muy difícil de leer de día). El valor es evitar que un organizador reserve una pantalla que no se va a ver. Se revisó audio-visual-rental-for-outdoor-events: trata eventos al aire libre en general, no el marcador ni un partido, y se enlaza en vez de repetirlo.",
-        "Cada cambio va en los 13 idiomas en el mismo cambio y mueve updatedDate."
-      ]
-    },
-    {
       "id": "#T0175",
       "estado": "pendiente",
       "prioridad": "media",
@@ -1460,6 +1420,50 @@
         "aclarada por el usuario el 2026-10-08: es un sistema de comentarios como el de WordPress. Necesita base de datos integrada y NO se hace por el momento"
       ],
       "descripcion": []
+    },
+    {
+      "id": "#T0209",
+      "estado": "hecha",
+      "prioridad": "alta",
+      "tipo": "contenido",
+      "titulo": "Nueva sección H3 en /blog/tv-screen-rental/: \"Screen Rental for Events: Sizes Side by Side\"",
+      "anotada": "2026-12-23",
+      "hecha": "2026-12-23",
+      "origen": "content-strategist (plan 2026-12-23, ítem 1)",
+      "notas": [
+        "verificada en 13 idiomas"
+      ],
+      "descripcion": [
+        "Tier de tráfico (Avalanche, POP): Level 100 (149.5 impresiones diarias de media, export 2026-09-29).",
+        "Archivo: src/content/blog/tv-screen-rental.svx",
+        "Ubicación: dentro de \"TV Screen or Projector: Which One Does Your Event Need?\"",
+        "Keywords: screen rental, screen rental for events (screen rental: ubersuggest 10/mo SD 24, gsc pos 15.83 53 impr | screen rental for events: google-ads 50/mo, gsc pos 29.2 133 impr, ubersuggest rank 4 el 2026-11-02 servida por /blog/audio-visual-rental-for-outdoor-events/), debajo del tier",
+        "Qué cubrir: Tabla corta con tipo, medida, cuándo conviene y cómo se contrata. En paquete, según packages.ts: panel de 60 pulgadas (MICE Pack), pantalla de 2x2 m con proyector de 3000 lúmenes (Basic MICE Pack) y pantalla sobre soporte con proyector de 5000 lúmenes (Product Presentation Pack, sin dar medida porque el paquete no la dice). Aparte, con presupuesto a pedido y junto con un proyector, según el CSV 2026.09.26: una Da-Lite de 2,30x3,00 m con telas frontal y de retroproyección, dos Traulux de 2,00x1,55 m y una Projecta de 1,50x2,00 m, todas con soporte. No decir qué modelo corresponde a cada paquete, ni dar precio, capacidad de público o distancia de visión para las que van aparte. Alinear en el mismo cambio la FAQ \"What screen sizes are available?\", que dice \"One real size\", para que quede claro que habla solo del panel de TV.",
+        "Por qué: Sube a alta por las impresiones de GSC en las páginas 2 y 3. El plan del 2026-09-29 descartó \"screen rental\" porque las FAQs de proyector y de TV ya respondían la intención. Al releer el post falta algo concreto: la sección \"TV Screen or Projector\" compara solo el panel de 60 pulgadas y la pantalla de 2x2 m, y ninguna página publica las medidas de las pantallas Traulux y Projecta del inventario. Quien busca una pantalla no puede comparar tamaños en un solo lugar. Se revisaron projector-rental (elige por lúmenes) y audio-visual-rental-for-outdoor-events (uso exterior): ninguno compara tamaños, así que no hay canibalización.",
+        "Cada cambio va en los 13 idiomas en el mismo cambio y mueve updatedDate."
+      ]
+    },
+    {
+      "id": "#T0210",
+      "estado": "hecha",
+      "prioridad": "media",
+      "tipo": "contenido",
+      "titulo": "Nueva sección H3 en /blog/audio-visual-rental-for-sports-events/: \"Screens at an Outdoor Match: Daylight and Scoreboards\"",
+      "anotada": "2026-12-23",
+      "hecha": "2026-12-23",
+      "origen": "content-strategist (plan 2026-12-23, ítem 2)",
+      "notas": [
+        "verificada en 13 idiomas"
+      ],
+      "descripcion": [
+        "Tier de tráfico (Avalanche, POP): Level 100 (149.5 impresiones diarias de media, export 2026-09-29).",
+        "Archivo: src/content/blog/audio-visual-rental-for-sports-events.svx",
+        "Ubicación: dentro de \"Outdoor Setups: What Actually Travels to the Pitch or Track\"",
+        "Keywords: Which provider offers the clearest outdoor LED screens for daytime sports viewing?, Where can I hire LED screens and a sound system for a live sports screening in Málaga? (ubersuggest AI prompt ideas del 2026-12-23 (semilla audio visual rental for sports events), sin volumen medido), sin volumen",
+        "Qué cubrir: Explicar que a pleno sol una proyección no se lee bien y que el panel de 60 pulgadas se usa en interiores, como un club house o una sala, y que la proyección sirve bajo techo o de noche. Aclarar que como marcador nuestras pantallas muestran lo que envía el ordenador del organizador. Un marcador electrónico, un sistema de cronometraje o una pantalla LED grande de exterior no están en el inventario propio: contarnos medida, ubicación, horario, sol y corriente disponible, y buscamos una solución con nuestros proveedores, si la hay, sin marca, precio ni plazo. Si se emite un partido en directo, los permisos son del organizador. Alinear en el mismo cambio la FAQ \"What size screen or projector is best for a sports event?\" y enlazar a /blog/audio-visual-rental-for-outdoor-events/. No decir que MEG puso pantallas o marcador en la Billie Jean King Cup 2024, ni dar capacidad de público o experiencia en fan zones.",
+        "Por qué: El post recomienda el panel de 60 pulgadas y el proyector de 3000 lúmenes para marcador y repeticiones, y dice que la mayoría de los eventos deportivos son al aire libre, pero su sección \"Outdoor Setups\" solo habla de la corriente. No avisa de que la luz del día deja ilegible una proyección. Contradice lo que ya publican tv-screen-rental (panel para interiores) y el post de company offsite (proyección muy difícil de leer de día). El valor es evitar que un organizador reserve una pantalla que no se va a ver. Se revisó audio-visual-rental-for-outdoor-events: trata eventos al aire libre en general, no el marcador ni un partido, y se enlaza en vez de repetirlo.",
+        "Cada cambio va en los 13 idiomas en el mismo cambio y mueve updatedDate."
+      ]
     },
     {
       "id": "#T0211",
