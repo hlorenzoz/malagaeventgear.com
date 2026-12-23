@@ -9250,6 +9250,16 @@
         "pop": {
           "firstSeen": "2026-09-29",
           "lastSeen": "2026-12-23"
+        },
+        "content-plan": {
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23",
+          "stats": {
+            "asOf": "2026-12-23",
+            "action": "skip",
+            "targetUrl": null,
+            "priority": "medium"
+          }
         }
       },
       "opportunity": "medium",
@@ -67342,12 +67352,12 @@
         },
         "content-plan": {
           "firstSeen": "2026-09-29",
-          "lastSeen": "2026-09-29",
+          "lastSeen": "2026-12-23",
           "stats": {
-            "asOf": "2026-09-29",
-            "action": "skip",
-            "targetUrl": null,
-            "priority": "medium"
+            "asOf": "2026-12-23",
+            "action": "add-section",
+            "targetUrl": "/blog/tv-screen-rental/",
+            "priority": "high"
           }
         }
       },
@@ -67427,6 +67437,16 @@
             "difficulty": 5,
             "position": 4,
             "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-for-outdoor-events/"
+          }
+        },
+        "content-plan": {
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23",
+          "stats": {
+            "asOf": "2026-12-23",
+            "action": "add-section",
+            "targetUrl": "/blog/tv-screen-rental/",
+            "priority": "high"
           }
         }
       },
@@ -86814,6 +86834,34 @@
       "notes": ""
     },
     {
+      "id": "where-can-i-hire-led-screens-and-a-sound-system-for-a-live-sports-screening-in-málaga",
+      "keyword": "Where can I hire LED screens and a sound system for a live sports screening in Málaga?",
+      "locale": "en",
+      "cluster": "audio visual rental",
+      "topic": null,
+      "intent": null,
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "sources": {
+        "content-plan": {
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23",
+          "stats": {
+            "asOf": "2026-12-23",
+            "action": "add-section",
+            "targetUrl": "/blog/audio-visual-rental-for-sports-events/",
+            "priority": "medium"
+          }
+        }
+      },
+      "opportunity": null,
+      "opportunityReason": null,
+      "firstSeen": "2026-12-23",
+      "lastResearched": null,
+      "notes": ""
+    },
+    {
       "id": "where-can-i-rent-a-microphone",
       "keyword": "where can i rent a microphone",
       "locale": "en",
@@ -86944,6 +86992,34 @@
       "opportunity": null,
       "opportunityReason": null,
       "firstSeen": "2026-10-02",
+      "lastResearched": null,
+      "notes": ""
+    },
+    {
+      "id": "which-provider-offers-the-clearest-outdoor-led-screens-for-daytime-sports-viewing",
+      "keyword": "Which provider offers the clearest outdoor LED screens for daytime sports viewing?",
+      "locale": "en",
+      "cluster": "audio visual rental",
+      "topic": null,
+      "intent": null,
+      "url": null,
+      "status": "idea",
+      "reason": null,
+      "sources": {
+        "content-plan": {
+          "firstSeen": "2026-12-23",
+          "lastSeen": "2026-12-23",
+          "stats": {
+            "asOf": "2026-12-23",
+            "action": "add-section",
+            "targetUrl": "/blog/audio-visual-rental-for-sports-events/",
+            "priority": "medium"
+          }
+        }
+      },
+      "opportunity": null,
+      "opportunityReason": null,
+      "firstSeen": "2026-12-23",
       "lastResearched": null,
       "notes": ""
     },
