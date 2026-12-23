@@ -1,10 +1,18 @@
 {
   "meta": {
     "averageRating": 5.0,
-    "totalCount": 8,
-    "fetchedAt": "2026-05-30T00:00:00.000Z"
+    "totalCount": 9,
+    "fetchedAt": "2026-12-23T00:00:00.000Z"
   },
   "testimonials": [
+    {
+      "id": "massimilla-candela",
+      "author": "Massimilla Candela",
+      "rating": 5,
+      "relativeTime": "December 2026",
+      "text": "",
+      "source": "google"
+    },
     {
       "id": "anna-wisser",
       "author": "Anna Wisser",
@@ -66,6 +74,13 @@
       "relativeTime": "March 2025",
       "text": "Completamente recomendable, Fácil, ágil, rápido... económico. Tenía un poco de miedo usar esta empresa por que era todo muy digital y transparente, y no había histórico, pero... un completo acierto.",
       "lang": "es",
+      "source": "google"
+    },
+    {
+      "id": "andreas-prey",
+      "author": "Andreas Prey",
+      "rating": 5,
+      "text": "",
       "source": "google"
     }
   ]

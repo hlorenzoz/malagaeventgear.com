@@ -92,9 +92,11 @@
 					</span>
 				</header>
 				<!-- Reviews are quoted as written, in their original language, on every locale. -->
-				<p class="reviews-strip-text" data-testid="testimonial-text" lang={testimonial.lang}>
-					{testimonial.text}
-				</p>
+				{#if testimonial.text}
+					<p class="reviews-strip-text" data-testid="testimonial-text" lang={testimonial.lang}>
+						{testimonial.text}
+					</p>
+				{/if}
 			</article>
 		{/each}
 	</div>

@@ -7,6 +7,13 @@ This project adheres to [Semantic Versioning](https://semver.org/) and follows [
 
 ## [Unreleased]
 
+### Added (reviews): reseñas de Massimilla Candela y Andreas Prey, las 9 con tarjeta (2026-12-23)
+- `src/lib/data/reviews.json`: reseña nueva de 5 estrellas, sin texto en Google, y `totalCount` de 8 a 9 (comprobado en el perfil publico). Sale en todos los sitios que usan `Testimonials.svelte` y `ReviewsStrip.svelte`.
+- `TestimonialCard.svelte` y `ReviewsStrip.svelte` admiten una reseña sin texto: autor y estrellas, sin parrafo vacio.
+- Posts `audio-visual-rental-company` y `audio-visual-rental-companies`: "8 Google reviews" pasa a 9 en los 13 idiomas, con sus fechas y `post-faqs.json`.
+- Andreas Prey: reseña de 5 estrellas con video y sin texto, excluida de las tarjetas desde el 2026-05-30. Sale sin fecha porque no se conoce (`relativeTime` pasa a ser opcional).
+- Tests: el numero de tarjetas y el total se leen de `reviews.json`.
+
 ### Added (blog): incentive-trip-event-planning y company-offsite-av-malaga (2026-11-26)
 - Lote `odd/tasks/content-batch-2026-11-25.md`, tareas #T0207 y #T0208 (ideas 2 y 11 de #T0035). Posts de soporte del silo event-technology-service, en ingles y 12 idiomas.
 - Cadena: awards-ceremony-production <-> incentive-trip-event-planning <-> company-offsite-av-malaga. El pilar mueve su unico enlace al silo a company-offsite-av-malaga.

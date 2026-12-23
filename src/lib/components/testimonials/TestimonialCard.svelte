@@ -56,7 +56,9 @@
 				<p class="font-headline-sm text-[16px] text-on-surface leading-tight">
 					{testimonial.author}
 				</p>
-				<p class="font-body-sm text-xs text-on-surface-variant">{testimonial.relativeTime}</p>
+				{#if testimonial.relativeTime}
+					<p class="font-body-sm text-xs text-on-surface-variant">{testimonial.relativeTime}</p>
+				{/if}
 			</div>
 		</div>
 		<!-- Google glyph -->
@@ -91,15 +93,17 @@
 		{/each}
 	</div>
 
-	<p
-		data-testid="testimonial-text"
-		class="font-body-md text-sm text-on-surface-variant flex-1 {!expanded && isLong
-			? 'line-clamp-4'
-			: ''}"
-		lang={testimonial.lang}
-	>
-		{body}
-	</p>
+	{#if body}
+		<p
+			data-testid="testimonial-text"
+			class="font-body-md text-sm text-on-surface-variant flex-1 {!expanded && isLong
+				? 'line-clamp-4'
+				: ''}"
+			lang={testimonial.lang}
+		>
+			{body}
+		</p>
+	{/if}
 
 	{#if isLong}
 		<!-- data-read-more and both labels let src/lib/no-csr/enhance.js toggle it without hydration. -->

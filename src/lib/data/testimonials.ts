@@ -11,8 +11,8 @@ export const TestimonialSchema = z.object({
 	author: z.string(),
 	avatarUrl: z.string().optional(), // may be missing or hotlink-protected → fallback to initial
 	rating: z.number().min(1).max(5),
-	relativeTime: z.string(), // "12 months ago" — label exactly as Google renders it
-	text: z.string(), // review body in its ORIGINAL language, shown as is in every locale (never translated)
+	relativeTime: z.string().optional(), // "December 2025". Omitted when the date is unknown
+	text: z.string(), // review body in its ORIGINAL language, never translated. '' = rating only, no text on Google
 	lang: z.string().optional(), // detected language of `text` (es | en | zh | …)
 	profileUrl: z.string().optional(),
 	source: z.literal('google').default('google')

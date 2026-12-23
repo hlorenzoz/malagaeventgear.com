@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { revealLazyContent } from './support/lazy';
+import reviews from '../src/lib/data/reviews.json' with { type: 'json' };
 
 // The reviews are part of the HTML the server sends, not content that only exists after
 // JavaScript runs and the visitor scrolls: a crawler that does not scroll must still read them.
@@ -7,7 +8,11 @@ test.describe('Testimonials in the served HTML', () => {
 	test('the home page HTML carries every review, in its original language', async ({ request }) => {
 		const html = await (await request.get('/')).text();
 		const cards = html.match(/data-testid="testimonial-card"/g) ?? [];
-		expect(cards.length).toBeGreaterThanOrEqual(7);
+		// Every review of the Google profile has its card
+		expect(reviews.testimonials.length).toBe(reviews.meta.totalCount);
+		expect(cards.length).toBe(reviews.testimonials.length);
+		expect(html).toContain('Andreas Prey');
+		expect(html).toContain('Massimilla Candela');
 		expect(html).toContain('Anna Wisser');
 		expect(html).toContain('Ting Ting Yu');
 		expect(html).toMatch(/<p[^>]*lang="es"/);
@@ -74,8 +79,7 @@ test.describe('Testimonials Section (Google Reviews) E2E Tests', () => {
 
 		const meta = section.locator('[data-testid="reviews-meta"]');
 		await expect(meta).toBeVisible();
-		// Aggregate count from reviews.generated.json meta.totalCount = 8
-		await expect(meta).toContainText('8');
+		await expect(meta).toContainText(`Based on ${reviews.meta.totalCount} reviews`);
 	});
 
 	test('should render one card per seeded testimonial', async ({ page }) => {
@@ -83,8 +87,12 @@ test.describe('Testimonials Section (Google Reviews) E2E Tests', () => {
 		await section.scrollIntoViewIfNeeded();
 
 		const cards = section.locator('[data-testid="testimonial-card"]');
-		// 7 text reviews are curated (the 8th Google review has media only, no text)
-		await expect(cards).toHaveCount(7);
+		await expect(cards).toHaveCount(reviews.testimonials.length);
+
+		// A rating without text shows its author and stars, and no empty paragraph
+		const ratingOnly = cards.filter({ hasText: 'Massimilla Candela' });
+		await expect(ratingOnly.locator('[data-testid="rating-stars"]')).toBeVisible();
+		await expect(ratingOnly.locator('[data-testid="testimonial-text"]')).toHaveCount(0);
 
 		// Authors from the curated data must be present
 		await expect(section.getByText('Anna Wisser')).toBeVisible();

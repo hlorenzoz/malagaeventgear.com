@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import reviews from '../src/lib/data/reviews.json' with { type: 'json' };
 
 // Under every package CTA of a post there is a narrow strip of Google reviews (user request,
 // 2026-10-08). It replaces the tall reviews block that used to close the post.
@@ -14,9 +15,9 @@ test.describe('Reviews strip under the package CTAs of a post', () => {
 		for (let i = 0; i < count; i++) {
 			const strip = ctas.nth(i).locator('[data-testid="reviews-strip"]');
 			await expect(strip).toHaveCount(1);
-			expect(
-				await strip.locator('[data-testid="testimonial-card"]').count()
-			).toBeGreaterThanOrEqual(7);
+			await expect(strip.locator('[data-testid="testimonial-card"]')).toHaveCount(
+				reviews.testimonials.length
+			);
 		}
 	});
 
