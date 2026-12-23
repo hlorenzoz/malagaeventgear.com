@@ -4,6 +4,7 @@ import {
 	commitCommands,
 	commitMessage,
 	countLocs,
+	slugArg,
 	commitLogDetail,
 	formatSitemapCounts,
 	nameList,
@@ -38,7 +39,9 @@ describe('commit scope (one commit: the English post and its 12 translations)', 
 	});
 	it('refuses a message that is not conventional or carries attribution', () => {
 		expect(() => commitMessage('p', 'add FAQ')).toThrow(/conventional/);
-		expect(() => commitMessage('p', 'feat(blog): p x\n\nCo-Authored-By: Someone')).toThrow(/attribution/);
+		expect(() => commitMessage('p', 'feat(blog): p x\n\nCo-Authored-By: Someone')).toThrow(
+			/attribution/
+		);
 	});
 });
 
@@ -120,5 +123,17 @@ describe('commitLogDetail', () => {
 		expect(commitLogDetail('tv-screen-rental', '76a95f2', 'feat(blog): translate x', 49)).toBe(
 			'slug=tv-screen-rental hash=76a95f2 subject="feat(blog): translate x" files=49'
 		);
+	});
+});
+
+describe('slugArg', () => {
+	it('finds the slug with and without --message, in any order', () => {
+		expect(slugArg(['my-post'])).toBe('my-post');
+		expect(slugArg(['my-post', '--no-commit'])).toBe('my-post');
+		expect(slugArg(['my-post', '--message', 'feat(blog): x'])).toBe('my-post');
+		expect(slugArg(['--message', 'feat(blog): x', 'my-post'])).toBe('my-post');
+	});
+	it('never takes the message for the slug', () => {
+		expect(slugArg(['--message', 'feat(blog): x'])).toBeUndefined();
 	});
 });

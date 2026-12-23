@@ -65,6 +65,11 @@ export function commitMessage(slug: string, custom?: string): string {
 	return message;
 }
 
+/** The slug: the first argument that is neither a flag nor the value of `--message`. */
+export function slugArg(args: string[]): string | undefined {
+	return args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--message');
+}
+
 /** Lines of `git ... --name-only` output. */
 export function nameList(output: string): string[] {
 	return output.split('\n').filter((l) => l.trim().length > 0);
@@ -182,7 +187,7 @@ function main(): void {
 		console.error('[finish] --message needs a value');
 		process.exit(2);
 	}
-	const slug = args.find((a, i) => !a.startsWith('--') && i !== messageAt + 1);
+	const slug = slugArg(args);
 	if (!slug) {
 		console.error(
 			'Usage: bun scripts/translate/finish.ts <slug> [--no-commit] [--message "feat(blog): <slug> ..."]'

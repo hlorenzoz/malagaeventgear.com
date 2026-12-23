@@ -7,6 +7,9 @@ This project adheres to [Semantic Versioning](https://semver.org/) and follows [
 
 ## [Unreleased]
 
+### Fixed (scripts): `just post-translate-finish <slug>` sin `--message` (2026-12-23)
+- Sin `--message`, `scripts/translate/finish.ts` descartaba el slug y salia con el mensaje de uso. Ahora lo encuentra con y sin esa opcion, en cualquier orden (`slugArg`, con tests).
+
 ### Changed (blog): tamaños de pantalla en tv-screen-rental y pantallas a pleno sol en audio-visual-rental-for-sports-events (2026-12-23)
 - Tareas #T0209 y #T0210, del plan de contenido diario 2026-12-23. Las dos en ingles y 12 idiomas.
 - `tv-screen-rental`: H3 "Screen Rental for Events: Sizes Side by Side", con una tabla de 6 filas (panel de 60 pulgadas, pantallas de paquete y pantallas aparte del CSV 2026.09.26). Las FAQs que decian "one real size" aclaran que hablan del panel de TV.
