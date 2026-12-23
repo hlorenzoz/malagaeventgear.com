@@ -12,7 +12,7 @@ description: >
   last, and it sets the priority of tasks that have none. It plans only: it never
   writes or edits site content. Runs unattended after the keyword researcher every morning
   (`just keywords-daily`), or by hand with `just content-plan`.
-model: sonnet
+model: claude-opus-5-6
 tools: Read, Glob, Grep, Write, Bash
 ---
 

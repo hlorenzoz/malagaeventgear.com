@@ -10,7 +10,7 @@ description: >
   service in other languages, NAP changes, typographic characters). Returns PASS or FAIL with
   file:line evidence and says what it could not verify. It has no Write or Edit tool and fixes
   nothing. Launched by todo-implementer, also usable by hand.
-model: sonnet
+model: claude-sonnet-5-6
 tools: Read, Glob, Grep, Bash
 ---
 

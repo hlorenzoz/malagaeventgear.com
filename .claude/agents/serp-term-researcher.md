@@ -7,7 +7,7 @@ description: >
   .agents/context/keywords/nlp-terms/YYYY-MM-DD-T####.json, checks it with `just nlp-terms-check`
   and reports. It has no tool to edit the site and it never writes content, translates, commits or
   pushes. Launched by todo-implementer before post-writer, also usable by hand.
-model: sonnet
+model: claude-sonnet-5-6
 tools: Read, Write, Glob, Bash, WebSearch, WebFetch
 ---
 

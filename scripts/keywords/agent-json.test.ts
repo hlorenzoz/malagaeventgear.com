@@ -336,7 +336,7 @@ describe('the todo-implementer team (todo-implement headless run)', () => {
 	it('bundles the five agents in one --agents JSON and runs the orchestrator as main agent', () => {
 		expect(run).toContain(`agent-json.ts ${TODO_TEAM.join(' ')}`);
 		expect(run).toContain('--agent todo-implementer');
-		expect(run).toContain('--model sonnet');
+		expect(run).toContain('--model claude-sonnet-5-6');
 	});
 
 	it('mirrors the isolation flags of content-plan with an empty MCP config', () => {

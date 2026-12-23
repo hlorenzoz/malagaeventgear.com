@@ -1671,7 +1671,7 @@ programado a las 09:30 con `just keywords-schedule-install`, plantilla en
   (el `.md` sigue siendo la única fuente). Además: `--permission-mode default` (el modo `auto` del
   usuario aprobaría con un clasificador lo que no está en la lista), `--disallowedTools` para
   `git push`, `reset`, `checkout`, `stash`, `restore` y `rm`, `Write` limitado a
-  `.agents/context/keywords/ubersuggest/`, `--model sonnet` y `--max-budget-usd 4` (solo el
+  `.agents/context/keywords/ubersuggest/`, `--model claude-sonnet-5-6` y `--max-budget-usd 4` (solo el
   arranque cuesta unos 0,31 USD, porque este `CLAUDE.md` suma unos 48k tokens de contexto). Si se
   agrega una tool de Ubersuggest al agente, se agrega también a esa lista y al `tools` del agente.
 - **Log**: `~/Library/Logs/meg-keyword-research.log`. La última línea de cada corrida resume

@@ -7,6 +7,9 @@ This project adheres to [Semantic Versioning](https://semver.org/) and follows [
 
 ## [Unreleased]
 
+### Changed (agents): modelos fijados en Opus 5.6 y Sonnet 5.6 (2026-12-23)
+- `content-strategist` pasa de `sonnet` a `claude-opus-5-6`. Los otros 7 agentes de `.claude/agents/` pasan del alias `sonnet` a `claude-sonnet-5-6`. Las 4 recetas del `Justfile` usan el mismo modelo que su agente.
+
 ### Added (reviews): reseñas de Massimilla Candela y Andreas Prey, las 9 con tarjeta (2026-12-23)
 - `src/lib/data/reviews.json`: reseña nueva de 5 estrellas, sin texto en Google, y `totalCount` de 8 a 9 (comprobado en el perfil publico). Sale en todos los sitios que usan `Testimonials.svelte` y `ReviewsStrip.svelte`.
 - `TestimonialCard.svelte` y `ReviewsStrip.svelte` admiten una reseña sin texto: autor y estrellas, sin parrafo vacio.

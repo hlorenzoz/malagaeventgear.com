@@ -11,7 +11,7 @@ description: >
   closes the task. v1 scope: add-section (H2/H3) and add-faq tasks only. It coordinates and
   commits locally, it never writes site content itself and never pushes. Runs on demand only
   (`just todo-implement`), never scheduled.
-model: sonnet
+model: claude-sonnet-5-6
 tools: Read, Glob, Grep, Bash, Agent
 ---
 

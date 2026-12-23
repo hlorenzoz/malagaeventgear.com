@@ -7,7 +7,7 @@ description: >
   scripts merge them into .agents/data/keywords.json, then commits those files locally. It only
   copies phrases: it never classifies, judges relevance, writes content or pushes. Runs unattended
   after the Ubersuggest analyst (`just faq-research`, chained by `just keywords-daily`).
-model: sonnet
+model: claude-sonnet-5-6
 tools: Read, Write, Glob, Bash, mcp__ubersuggest__google_suggestions
 ---
 

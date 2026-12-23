@@ -8,7 +8,7 @@ description: >
   structure, keyword and slug, and sets `sourceUpdated` and `updatedDate`. Runs `just
   post-translate-check` and fixes what it reports. It never commits, never builds, never spawns
   agents. Launched by todo-implementer, also usable by hand.
-model: sonnet
+model: claude-sonnet-5-6
 tools: Read, Write, Edit, Glob, Grep, Bash
 ---
 

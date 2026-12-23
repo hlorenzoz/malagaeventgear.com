@@ -7,7 +7,7 @@ description: >
   keyword without stuffing. Touches only src/content/blog/<slug>.svx, then runs `just post-sync <slug>` and
   writes the .agents/CHANGELOG.md entry, and reports which translations are now stale. It never
   translates, commits or pushes. Launched by todo-implementer, also usable by hand.
-model: sonnet
+model: claude-sonnet-5-6
 tools: Read, Write, Edit, Glob, Grep, Bash
 ---
 

@@ -9,7 +9,7 @@ description: >
   two files locally. It discovers and measures only: it never writes site content, never decides
   what gets published and never pushes. Runs unattended every morning from launchd
   (`just keywords-research`), and can be run by hand the same way.
-model: sonnet
+model: claude-sonnet-5-6
 tools: Read, Write, Glob, Bash, mcp__ubersuggest__user_limits, mcp__ubersuggest__list_projects, mcp__ubersuggest__keyword_suggestions, mcp__ubersuggest__match_keywords, mcp__ubersuggest__keyword_overview, mcp__ubersuggest__serp_analysis, mcp__ubersuggest__content_ideas, mcp__ubersuggest__article_title_suggestions, mcp__ubersuggest__domain_keywords, mcp__ubersuggest__project_position_info, mcp__ubersuggest__seo_opportunities, mcp__ubersuggest__brand_config, mcp__ubersuggest__brand_prompts, mcp__ubersuggest__industry_prompts, mcp__ubersuggest__keyword_metrics, mcp__ubersuggest__location_suggest, mcp__ubersuggest__brand_visibility_overview, mcp__ubersuggest__backlinks_overview, mcp__ubersuggest__backlink_opportunity, mcp__ubersuggest__domain_top_pages, mcp__ubersuggest__domain_overview, mcp__ubersuggest__traffic_value
 ---
 
