@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-24",
+  "run": {
+    "status": "ok",
+    "reason": "content-candidates devolvió 0 candidatas, así que el plan no tiene decisiones. Las FAQs sueltas que lista (newFaqs) no se evaluaron en esta corrida. La única tarea con prioridad por defecto, #T0002, no tiene descripción, así que no se puede juzgar y queda como está.",
+    "candidatesReviewed": 0,
+    "tier": { "level": 100, "value": 149.5, "export": "2026-09-29" }
+  },
+  "items": []
+}
