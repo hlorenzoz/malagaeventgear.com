@@ -1,0 +1,11 @@
+{
+	"date": "2026-12-26",
+	"run": {
+		"status": "ok",
+		"reason": "No hay candidatos pendientes hoy: just content-candidates devolvió 0 candidatos. No se decidió ninguna keyword.",
+		"candidatesReviewed": 0,
+		"tier": { "level": 100, "value": 149.5, "export": "2026-09-29" }
+	},
+	"todo": [],
+	"items": []
+}
