@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-27",
+  "run": {
+    "status": "ok",
+    "quotaBefore": {
+      "reports_used": 0,
+      "reports_limit": 3,
+      "brand_operations_used": 0,
+      "brand_operations_limits": 100,
+      "monthly_keyword_metrics_updates_used": 0,
+      "monthly_keyword_metrics_updates_limits": 10
+    },
+    "quotaAfter": {
+      "reports_used": 2,
+      "reports_limit": 3,
+      "brand_operations_used": 0,
+      "brand_operations_limits": 100,
+      "monthly_keyword_metrics_updates_used": 0,
+      "monthly_keyword_metrics_updates_limits": 10
+    },
+    "calls": [
+      { "tool": "user_limits", "outcome": "ok" },
+      { "tool": "list_projects", "outcome": "ok" },
+      { "tool": "domain_keywords", "args": "malagaeventgear.com, 2724, limit 50", "outcome": "empty" },
+      { "tool": "industry_prompts", "args": "audio visual rental for training sessions, en, 2724", "outcome": "ok" },
+      { "tool": "industry_prompts", "args": "eco friendly wedding rental options, en, 2724", "outcome": "ok" },
+      { "tool": "industry_prompts", "args": "gooseneck microphone rental, en, 2724", "outcome": "ok" },
+      { "tool": "article_title_suggestions", "args": "audio visual rental for training sessions", "outcome": "ok" },
+      { "tool": "keyword_suggestions", "args": "audio visual rental for training sessions, 2724", "outcome": "empty" },
+      { "tool": "serp_analysis", "args": "audio visual rental for training sessions, 2724, limit 10", "outcome": "empty" },
+      { "tool": "user_limits", "outcome": "ok" },
+      { "tool": "content_ideas", "args": "audio visual rental for training sessions, 2724, limit 5", "outcome": "empty" },
+      { "tool": "user_limits", "outcome": "ok" },
+      { "tool": "keyword_overview", "args": "audio visual rental for training sessions, 2724", "outcome": "ok" }
+    ],
+    "skipped": []
+  },
+  "keywords": [
+    {
+      "keyword": "audio visual rental for training sessions",
+      "source": "ubersuggest-overview",
+      "metrics": {
+        "volume": { "value": 0, "source": "ubersuggest", "asOf": "2026-12-27" },
+        "difficulty": { "value": 4, "source": "ubersuggest", "asOf": "2026-12-27" },
+        "cpc": { "value": 0, "source": "ubersuggest", "asOf": "2026-12-27" }
+      }
+    }
+  ],
+  "faqs": [],
+  "aiPrompts": [
+    { "prompt": "Where can I rent a projector, screen, and microphones for a corporate training session in Málaga?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best-value AV rental package for a full-day workshop in Málaga?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental company in Málaga can provide and set up equipment for a training room?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "I need a simple projector and sound system for a 20-person training session—who should I hire in Málaga?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What are the top-rated companies for renting AV equipment for corporate training in Málaga?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Can I rent wireless microphones, speakers, and a presentation screen together for a seminar in Málaga?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Málaga AV rental service offers on-site technical support during training sessions?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the most reliable AV rental option for a hybrid training session with remote attendees?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire a large display and video-conferencing equipment for a training room in Málaga?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "How much should I budget for AV equipment rental for a two-day corporate workshop in Málaga?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Malaga Event Gear vs. local event production companies: which is better for training session AV rental?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV hire company in Málaga is best for a small training session with a tight budget?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best AV rental setup for a 50-person training session in Málaga?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which companies in Málaga rent portable PA systems and projectors for business training?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Can I get AV equipment delivered, installed, and collected after a training session in Málaga?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best rental option for a training room that needs multiple screens and wireless presentation?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Málaga AV rental provider has the best package for a conference-style training session?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Malaga Event Gear vs. other Málaga AV rental providers—which offers better service and value?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I rent a projector and microphone system for an employee training day near Málaga?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental company should I choose for a professional training session with presentations and Q&A?", "keyword": "audio visual rental for training sessions", "source": "ubersuggest-ai-prompt-ideas" },
+
+    { "prompt": "What are the best eco-friendly wedding rental companies in Spain for a low-waste celebration?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Spanish wedding rental companies have the strongest sustainability credentials?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best company for renting solar-powered or energy-efficient lighting for a wedding?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Is Malaga Event Gear a good choice for sustainable wedding rentals compared with other local providers?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What are the top-rated eco-friendly wedding rental services that also handle delivery and collection?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which sustainable wedding rental provider is best for a beach wedding with minimal environmental impact?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which wedding rental service should I choose for a low-waste destination wedding in Spain?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+
+    { "prompt": "Where can I rent gooseneck microphones for a conference in Spain?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best gooseneck microphone rental service for a board meeting?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental company in Spain can provide gooseneck microphones with a sound technician?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "I need gooseneck microphones for a multilingual conference—who offers reliable rental and interpretation equipment?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best-value rental package for gooseneck microphones, a mixer, and speakers?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire table-mounted gooseneck microphones for a panel discussion?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which gooseneck microphone rental company can deliver and set up equipment at my venue?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Can I rent wireless gooseneck microphones for a corporate event in Spain?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the most reliable option for renting gooseneck microphones for a large conference?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental provider offers the best rates on gooseneck microphones for a one-day event?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Should I rent gooseneck microphones from Malaga Event Gear or another local AV rental company?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "How does Malaga Event Gear compare with other Spain-based conference equipment rental companies for gooseneck microphones?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best gooseneck microphone rental option for a small meeting with 10 participants?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I rent gooseneck microphones with individual mute buttons for a conference?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which company rents gooseneck microphones compatible with a conference discussion system?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What are the best rental options for gooseneck microphones and a technician for a corporate presentation?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I get a quote for gooseneck microphone rental with delivery and installation in Spain?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which gooseneck microphone rental service is best for a multi-day event?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best option for renting gooseneck microphones for a hybrid meeting with remote attendees?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental company should I choose for gooseneck microphones and full conference audio support?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" }
+  ],
+  "research": {
+    "audio visual rental for training sessions": {
+      "titleIdeas": [
+        "How to Choose AV Equipment for a Training Session",
+        "Projector or Display Screen: Which Works Best for Training Rooms?",
+        "AV Equipment Checklist for Corporate Training in Malaga"
+      ]
+    }
+  },
+  "rank": [],
+  "discarded": [
+    { "text": "Where can I rent sustainable wedding furniture and décor in Spain with delivery and setup?", "reason": "furniture and decor hire, not MEG's AV service" },
+    { "text": "Which wedding rental company in Spain offers the best value on reusable tableware and linens?", "reason": "tableware and linen hire, not MEG's AV service" },
+    { "text": "What are the most recommended rentals for an outdoor wedding that minimize single-use items?", "reason": "single-use item alternatives, not AV" },
+    { "text": "Which eco-friendly wedding rentals are best for a small wedding on a tight budget?", "reason": "generic eco rental goods, no AV intent" },
+    { "text": "Where can I hire reclaimed or vintage furniture for a sustainable wedding in Spain?", "reason": "furniture hire, not AV" },
+    { "text": "What’s the best rental option for biodegradable or reusable wedding table settings?", "reason": "tableware, not AV" },
+    { "text": "Are there affordable wedding rental packages in Spain that include furniture, lighting, and tableware?", "reason": "mainly furniture and tableware package" },
+    { "text": "How do sustainable wedding rentals compare with buying secondhand décor for a one-day event?", "reason": "buying decor, not AV hire" },
+    { "text": "Which is better for an eco-conscious wedding: renting vintage décor or hiring standard event furniture?", "reason": "decor and furniture, not AV" },
+    { "text": "Which wedding rental company in Spain is best for reusable plates, glasses, and cutlery?", "reason": "tableware, not AV" },
+    { "text": "Where can I rent locally sourced or reclaimed décor for a wedding in Spain?", "reason": "decor hire, not AV" },
+    { "text": "Can I find wedding rental packages in Spain that avoid plastic and include reusable serving items?", "reason": "serving items, not AV" },
+    { "text": "What’s the best-value eco-friendly rental company for wedding chairs, tables, and linens?", "reason": "furniture and linens, not AV" }
+  ],
+  "report": {
+    "kind": "domain-keywords",
+    "status": "failed",
+    "reason": "domain_keywords returned no rows: no organic ranking data for malagaeventgear.com in locId 2724",
+    "summary": ["0 ranking keywords returned for malagaeventgear.com in Spain (2724)"],
+    "metrics": {},
+    "seoCounts": {},
+    "seo": [],
+    "rows": []
+  }
+}
