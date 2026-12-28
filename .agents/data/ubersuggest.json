@@ -1,7 +1,80 @@
 {
 	"version": 1,
-	"updated": "2026-12-27",
+	"updated": "2026-12-28",
 	"reports": [
+		{
+			"date": "2026-12-28",
+			"kind": "competitor-keywords",
+			"status": "failed",
+			"reason": "domain_keywords returned no rows for both competitors: no organic ranking data in locId 2724",
+			"calls": [
+				{
+					"tool": "user_limits",
+					"outcome": "ok"
+				},
+				{
+					"tool": "list_projects",
+					"outcome": "ok"
+				},
+				{
+					"tool": "domain_keywords",
+					"outcome": "empty"
+				},
+				{
+					"tool": "domain_keywords",
+					"outcome": "empty"
+				},
+				{
+					"tool": "user_limits",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "article_title_suggestions",
+					"outcome": "ok"
+				},
+				{
+					"tool": "keyword_suggestions",
+					"outcome": "empty"
+				},
+				{
+					"tool": "serp_analysis",
+					"outcome": "empty"
+				},
+				{
+					"tool": "content_ideas",
+					"outcome": "empty"
+				},
+				{
+					"tool": "keyword_overview",
+					"outcome": "quota"
+				},
+				{
+					"tool": "user_limits",
+					"outcome": "ok"
+				}
+			],
+			"summary": [
+				"0 ranking keywords returned for avhirespain.com in Spain (2724)",
+				"0 ranking keywords returned for sonidomalaga.com in Spain (2724)"
+			],
+			"findings": [],
+			"discovered": {
+				"keywords": 0,
+				"aiPrompts": 47
+			}
+		},
 		{
 			"date": "2026-12-27",
 			"kind": "domain-keywords",
