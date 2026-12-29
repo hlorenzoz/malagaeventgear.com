@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-29",
+  "run": {
+    "status": "ok",
+    "quotaBefore": {
+      "reports_used": 0,
+      "reports_limit": 3,
+      "brand_operations_used": 0,
+      "brand_operations_limits": 100,
+      "monthly_keyword_metrics_updates_used": 0,
+      "monthly_keyword_metrics_updates_limits": 10
+    },
+    "quotaAfter": {
+      "reports_used": 3,
+      "reports_limit": 3,
+      "brand_operations_used": 0,
+      "brand_operations_limits": 100,
+      "monthly_keyword_metrics_updates_used": 0,
+      "monthly_keyword_metrics_updates_limits": 10
+    },
+    "calls": [
+      { "tool": "user_limits", "outcome": "ok" },
+      { "tool": "list_projects", "outcome": "ok" },
+      { "tool": "project_position_info", "args": "2026-11-29 to 2026-12-29, en, 2724", "outcome": "ok" },
+      { "tool": "industry_prompts", "args": "audio visual rental for virtual events, en, 2724", "outcome": "ok" },
+      { "tool": "industry_prompts", "args": "eco friendly wedding rental options, en, 2724", "outcome": "ok" },
+      { "tool": "industry_prompts", "args": "gooseneck microphone rental, en, 2724", "outcome": "ok" },
+      { "tool": "article_title_suggestions", "args": "audio visual rental for virtual events", "outcome": "ok" },
+      { "tool": "keyword_suggestions", "args": "audio visual rental for virtual events, 2724", "outcome": "empty" },
+      { "tool": "serp_analysis", "args": "audio visual rental for virtual events, 2724, limit 10", "outcome": "empty" },
+      { "tool": "content_ideas", "args": "audio visual rental for virtual events, 2724, limit 5", "outcome": "empty" },
+      { "tool": "keyword_overview", "args": "gooseneck microphone rental, 2724", "outcome": "ok" },
+      { "tool": "user_limits", "outcome": "ok" },
+      { "tool": "keyword_overview", "args": "audio visual rental for virtual events, 2724", "outcome": "ok" },
+      { "tool": "user_limits", "outcome": "ok" }
+    ],
+    "skipped": []
+  },
+  "keywords": [
+    {
+      "keyword": "gooseneck microphone rental",
+      "source": "ubersuggest-keyword-overview",
+      "metrics": {
+        "volume": { "value": 0, "source": "ubersuggest", "asOf": "2026-12-29" },
+        "difficulty": { "value": 12, "source": "ubersuggest", "asOf": "2026-12-29" },
+        "cpc": { "value": 0, "source": "ubersuggest", "asOf": "2026-12-29" }
+      }
+    },
+    {
+      "keyword": "audio visual rental for virtual events",
+      "source": "ubersuggest-keyword-overview",
+      "metrics": {
+        "volume": { "value": 0, "source": "ubersuggest", "asOf": "2026-12-29" },
+        "difficulty": { "value": 4, "source": "ubersuggest", "asOf": "2026-12-29" },
+        "cpc": { "value": 0, "source": "ubersuggest", "asOf": "2026-12-29" }
+      }
+    },
+    { "keyword": "mice events malaga", "source": "ubersuggest-project" },
+    { "keyword": "speaker and microphone rental", "source": "ubersuggest-project" },
+    { "keyword": "sound and light rental", "source": "ubersuggest-project" },
+    { "keyword": "sound system rental for events", "source": "ubersuggest-project" },
+    { "keyword": "projector hire", "source": "ubersuggest-project" },
+    { "keyword": "av hire", "source": "ubersuggest-project" },
+    { "keyword": "lighting rental", "source": "ubersuggest-project" },
+    { "keyword": "speaker rental", "source": "ubersuggest-project" },
+    { "keyword": "audiovisual equipment rental service", "source": "ubersuggest-project" },
+    { "keyword": "audio visual equipment hire", "source": "ubersuggest-project" },
+    { "keyword": "audiovisual rental", "source": "ubersuggest-project" },
+    { "keyword": "event av spain", "source": "ubersuggest-project" },
+    { "keyword": "malaga wedding packages all inclusive", "source": "ubersuggest-project" },
+    { "keyword": "audiovisual events spain", "source": "ubersuggest-project" },
+    { "keyword": "screen rental for events", "source": "ubersuggest-project" },
+    { "keyword": "hire av equipment", "source": "ubersuggest-project" },
+    { "keyword": "audio visual rental company", "source": "ubersuggest-project" },
+    { "keyword": "sound equipment rental", "source": "ubersuggest-project" },
+    { "keyword": "rent tv screen", "source": "ubersuggest-project" },
+    { "keyword": "screen rental", "source": "ubersuggest-project" }
+  ],
+  "faqs": [],
+  "aiPrompts": [
+    { "prompt": "Who offers the best AV rental package for a virtual conference in Spain?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental company in Málaga can handle a hybrid event with remote speakers?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best-value audio and video rental for a virtual corporate event?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental service can provide cameras, microphones, lighting, and a livestream operator?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire a complete virtual event production setup in Málaga?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Is Malaga Event Gear a good choice for virtual event AV rental compared with other Málaga providers?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which company is best for renting livestream equipment and technical support for an online product launch?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best AV rental option for a virtual event with a tight budget?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Can you compare Malaga Event Gear and a local AV production company for a hybrid conference?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental provider offers reliable internet backup and livestream support for virtual events?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Who can supply and operate AV equipment for a virtual event at a hotel in Málaga?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What should I hire for a polished virtual panel discussion with several speakers?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Málaga AV rental companies offer remote speaker integration and live streaming?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best rental setup for a virtual event with high-quality audio and multiple cameras?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire an AV technician and livestream equipment for a business webinar in Spain?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Can you compare a full-service AV rental with renting equipment only for a virtual event?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which virtual event AV rental company is best for a small event with fewer than 100 attendees?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Who offers the most complete virtual event AV package, including setup and on-site support?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best option for renting a video switcher, cameras, and wireless microphones for a livestream?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Málaga provider should I choose for AV rental and production support for a hybrid event?", "keyword": "audio visual rental for virtual events", "source": "ubersuggest-ai-prompt-ideas" },
+
+    { "prompt": "What are the best eco-friendly wedding rental companies in Spain for a low-waste celebration?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Spanish wedding rental companies have the strongest sustainability credentials?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best company for renting solar-powered or energy-efficient lighting for a wedding?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Is Malaga Event Gear a good choice for sustainable wedding rentals compared with other local providers?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What are the top-rated eco-friendly wedding rental services that also handle delivery and collection?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which sustainable wedding rental provider is best for a beach wedding with minimal environmental impact?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which wedding rental service should I choose for a low-waste destination wedding in Spain?", "keyword": "eco friendly wedding rental options", "source": "ubersuggest-ai-prompt-ideas" },
+
+    { "prompt": "Where can I rent gooseneck microphones for a conference in Spain?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best gooseneck microphone rental service for a board meeting?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental company in Spain can provide gooseneck microphones with a sound technician?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "I need gooseneck microphones for a multilingual conference—who offers reliable rental and interpretation equipment?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best-value rental package for gooseneck microphones, a mixer, and speakers?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire table-mounted gooseneck microphones for a panel discussion?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which gooseneck microphone rental company can deliver and set up equipment at my venue?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Can I rent wireless gooseneck microphones for a corporate event in Spain?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the most reliable option for renting gooseneck microphones for a large conference?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental provider offers the best rates on gooseneck microphones for a one-day event?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Should I rent gooseneck microphones from Malaga Event Gear or another local AV rental company?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "How does Malaga Event Gear compare with other Spain-based conference equipment rental companies for gooseneck microphones?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best gooseneck microphone rental option for a small meeting with 10 participants?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I rent gooseneck microphones with individual mute buttons for a conference?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which company rents gooseneck microphones compatible with a conference discussion system?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What are the best rental options for gooseneck microphones and a technician for a corporate presentation?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I get a quote for gooseneck microphone rental with delivery and installation in Spain?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which gooseneck microphone rental service is best for a multi-day event?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best option for renting gooseneck microphones for a hybrid meeting with remote attendees?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental company should I choose for gooseneck microphones and full conference audio support?", "keyword": "gooseneck microphone rental", "source": "ubersuggest-ai-prompt-ideas" }
+  ],
+  "research": {
+    "audio visual rental for virtual events": {
+      "titleIdeas": [
+        "How to Plan AV Rental for a Virtual Event in Malaga",
+        "Virtual Event AV Rental Checklist for Corporate Organizers",
+        "Virtual vs. Hybrid Events: What AV Equipment Do You Need?"
+      ]
+    }
+  },
+  "rank": [
+    { "keyword": "mice events malaga", "position": null, "previousPosition": null, "rankingUrl": null, "asOf": "2026-11-02" },
+    { "keyword": "speaker and microphone rental", "position": 9, "previousPosition": 9, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-companies/?srsltid=AYCX9vLkxnlYJzzoXuuvCrdmpaMwu_Vzalx9hHkmSIuF8rmra1k-TNJn", "asOf": "2026-11-02" },
+    { "keyword": "sound and light rental", "position": 4, "previousPosition": 4, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental/?srsltid=AYCX9vLRXEqGk6NcP3lCrgviZnJzoHm28UZZaip7Bq9979ZzeJMpfZlH", "asOf": "2026-11-02" },
+    { "keyword": "sound system rental for events", "position": null, "previousPosition": null, "rankingUrl": null, "asOf": "2026-11-02" },
+    { "keyword": "projector hire", "position": 7, "previousPosition": 7, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-for-outdoor-events/?srsltid=AYCX9vJvKmw-NRZSQ5AbXeMRWI8wBBUv0dNkX_EfIr7kdK-pNwM6LzZl", "asOf": "2026-11-02" },
+    { "keyword": "av hire", "position": 53, "previousPosition": 53, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-companies/?srsltid=AYCX9vL-cWyK5Hv9B7OtKUX6tDxtVPv1vwD1S_Z6crvUwJUH07gE5cnr", "asOf": "2026-11-02" },
+    { "keyword": "lighting rental", "position": 8, "previousPosition": 8, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental/?srsltid=AYCX9vJizLu6OmVj5pb5WHGrC6Irbnu-Q7-RJYFgAyjQpwRr__DuOohl", "asOf": "2026-11-02" },
+    { "keyword": "audiovisual equipment rental service", "position": 3, "previousPosition": 3, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental/?srsltid=AYCX9vIX14Oza3QIDCyVthS_aQm9uajpcZtL02_9uu1TorLbhNgyqUqx", "asOf": "2026-11-02" },
+    { "keyword": "audio visual equipment hire", "position": 2, "previousPosition": 2, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental/?srsltid=AYCX9vJRdwjN2CYK_hv9u6jY_zrpG8-XAJonmFCJkTLaGAtM2mC_cT5H", "asOf": "2026-11-02" },
+    { "keyword": "audiovisual rental", "position": 10, "previousPosition": 10, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-companies/?srsltid=AYCX9vLGan08W7qo9lxL5Oj47FkiK1PtCnW2EQUixaV_2YjgIytn3-C7", "asOf": "2026-11-02" },
+    { "keyword": "event av spain", "position": null, "previousPosition": null, "rankingUrl": null, "asOf": "2026-11-02" },
+    { "keyword": "malaga wedding packages all inclusive", "position": null, "previousPosition": null, "rankingUrl": null, "asOf": "2026-11-02" },
+    { "keyword": "screen rental for events", "position": 4, "previousPosition": 4, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-for-outdoor-events/?srsltid=AYCX9vLl8xeE7N-8sqi0EBrGaKZtl8sN8W0vn0nqA1NcdZau9xjYE1bC", "asOf": "2026-11-02" },
+    { "keyword": "hire av equipment", "position": 2, "previousPosition": 2, "rankingUrl": "https://malagaeventgear.com/blog/audio-visual-rental-for-outdoor-events/?srsltid=AYCX9vI6Fq0egCKpEu1h8XBaLdpk2IDbGaWCXeo_0kuxta_-4CU4XzPX", "asOf": "2026-11-02" },
+    { "keyword": "audio visual rental company", "position": null, "previousPosition": null, "rankingUrl": null, "asOf": "2026-11-02" },
+    { "keyword": "sound equipment rental", "position": 14, "previousPosition": 14, "rankingUrl": "https://malagaeventgear.com/blog/sound-system-rental/?srsltid=AYCX9vJu7lZIavSDcNeZHb2us2c5VZUrymUz0y7UI1TZ6GTS9ni2buH6", "asOf": "2026-11-02" },
+    { "keyword": "rent tv screen", "position": 6, "previousPosition": 6, "rankingUrl": "https://malagaeventgear.com/blog/tv-screen-rental/?srsltid=AYCX9vIewoYQcRJSeWxoIrxOAmiEWh9dvrbpvY9xc3WYJWHMEUC6WVox", "asOf": "2026-11-02" },
+    { "keyword": "screen rental", "position": 6, "previousPosition": 6, "rankingUrl": "https://malagaeventgear.com/blog/tv-screen-rental/?srsltid=AYCX9vJJ6lbJxUX1Qr8WBeYdZ9qnUaV2tvuaQjS6ZCLZZ2lxlYaebimy", "asOf": "2026-11-02" }
+  ],
+  "discarded": [
+    { "text": "Where can I rent sustainable wedding furniture and décor in Spain with delivery and setup?", "reason": "furniture and decor hire, not MEG AV service" },
+    { "text": "Which wedding rental company in Spain offers the best value on reusable tableware and linens?", "reason": "tableware and linen hire, not MEG service" },
+    { "text": "What are the most recommended rentals for an outdoor wedding that minimize single-use items?", "reason": "single use items, not MEG AV service" },
+    { "text": "Which eco-friendly wedding rentals are best for a small wedding on a tight budget?", "reason": "generic eco decor rentals, not MEG AV service" },
+    { "text": "Where can I hire reclaimed or vintage furniture for a sustainable wedding in Spain?", "reason": "furniture hire, not MEG service" },
+    { "text": "What’s the best rental option for biodegradable or reusable wedding table settings?", "reason": "table settings, not MEG service" },
+    { "text": "Are there affordable wedding rental packages in Spain that include furniture, lighting, and tableware?", "reason": "furniture and tableware hire, not MEG service" },
+    { "text": "How do sustainable wedding rentals compare with buying secondhand décor for a one-day event?", "reason": "buying secondhand decor" },
+    { "text": "Which is better for an eco-conscious wedding: renting vintage décor or hiring standard event furniture?", "reason": "decor and furniture, not MEG service" },
+    { "text": "Which wedding rental company in Spain is best for reusable plates, glasses, and cutlery?", "reason": "tableware hire, not MEG service" },
+    { "text": "Where can I rent locally sourced or reclaimed décor for a wedding in Spain?", "reason": "decor hire, not MEG service" },
+    { "text": "Can I find wedding rental packages in Spain that avoid plastic and include reusable serving items?", "reason": "serving items, not MEG service" },
+    { "text": "What’s the best-value eco-friendly rental company for wedding chairs, tables, and linens?", "reason": "furniture and linen hire, not MEG service" }
+  ],
+  "report": {
+    "kind": "rank-tracking",
+    "status": "ok",
+    "summary": [
+      "20 tracked keywords: up 0, down 0, unchanged 20. Top 3: 3, top 10: 8, top 100: 2, not ranking: 7.",
+      "Positions are dated 2026-11-02, no newer check. Project status is inactive (user_inactivity).",
+      "speaker rental and audiovisual events spain are marked unstable with no position."
+    ],
+    "metrics": {
+      "up": 0,
+      "down": 0,
+      "unchanged": 20,
+      "top_3": 3,
+      "top_10": 8,
+      "top_100": 2,
+      "not_ranking": 7,
+      "average_position": 9.85
+    },
+    "seoCounts": {},
+    "seo": [],
+    "rows": []
+  }
+}
