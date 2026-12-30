@@ -1,7 +1,72 @@
 {
 	"version": 1,
-	"updated": "2026-12-29",
+	"updated": "2026-12-30",
 	"reports": [
+		{
+			"date": "2026-12-30",
+			"kind": "backlinks",
+			"status": "partial",
+			"reason": "backlink_opportunity returned done false with no rows on both calls",
+			"calls": [
+				{
+					"tool": "user_limits",
+					"outcome": "ok"
+				},
+				{
+					"tool": "list_projects",
+					"outcome": "ok"
+				},
+				{
+					"tool": "backlinks_overview",
+					"outcome": "ok"
+				},
+				{
+					"tool": "backlink_opportunity",
+					"outcome": "empty"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "industry_prompts",
+					"outcome": "ok"
+				},
+				{
+					"tool": "article_title_suggestions",
+					"outcome": "ok"
+				},
+				{
+					"tool": "backlink_opportunity",
+					"outcome": "empty"
+				},
+				{
+					"tool": "keyword_suggestions",
+					"outcome": "empty"
+				},
+				{
+					"tool": "serp_analysis",
+					"outcome": "empty"
+				},
+				{
+					"tool": "content_ideas",
+					"outcome": "empty"
+				}
+			],
+			"summary": [
+				"DA 1, backlinks 1476, referring domains 1378, follow 1455, nofollow 21, gov/edu 0.",
+				"Reports cost: backlinks_overview 0, first backlink_opportunity 1, second call 0. No opportunity rows."
+			],
+			"findings": [],
+			"discovered": {
+				"keywords": 0,
+				"aiPrompts": 37
+			}
+		},
 		{
 			"date": "2026-12-29",
 			"kind": "rank-tracking",
