@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-31",
+  "run": {
+    "status": "partial",
+    "reason": "top pages came back empty, traffic_value was refused with HTTP 403, and suggestions, SERP and content ideas came back empty",
+    "quotaBefore": {
+      "reportsUsed": 0,
+      "reportsLimit": 3,
+      "brandOperationsUsed": 0,
+      "brandOperationsLimit": 100,
+      "monthlyKeywordMetricsUpdatesUsed": 0,
+      "monthlyKeywordMetricsUpdatesLimit": 10
+    },
+    "quotaAfter": {
+      "reportsUsed": 3,
+      "reportsLimit": 3,
+      "brandOperationsUsed": 0,
+      "brandOperationsLimit": 100,
+      "monthlyKeywordMetricsUpdatesUsed": 0,
+      "monthlyKeywordMetricsUpdatesLimit": 10
+    },
+    "calls": [
+      { "tool": "user_limits", "outcome": "ok" },
+      { "tool": "list_projects", "outcome": "ok" },
+      { "tool": "domain_top_pages", "args": "malagaeventgear.com, locId 2724, limit 10", "outcome": "empty" },
+      { "tool": "domain_overview", "args": "malagaeventgear.com, locId 2724", "outcome": "ok" },
+      { "tool": "traffic_value", "args": "malagaeventgear.com", "outcome": "failed" },
+      { "tool": "industry_prompts", "args": "3 seeds in one call", "outcome": "ok" },
+      { "tool": "article_title_suggestions", "args": "audio visual rental for weddings", "outcome": "ok" },
+      { "tool": "keyword_suggestions", "args": "audio visual rental for weddings, locId 2724", "outcome": "empty" },
+      { "tool": "serp_analysis", "args": "audio visual rental for weddings, locId 2724, limit 10", "outcome": "empty" },
+      { "tool": "content_ideas", "args": "audio visual rental for weddings, locId 2724, limit 5", "outcome": "empty" },
+      { "tool": "keyword_overview", "args": "audio visual rental for weddings, locId 2724", "outcome": "ok" }
+    ],
+    "skipped": [
+      { "step": "traffic_value", "reason": "HTTP 403 Insufficient scope for this endpoint" },
+      { "step": "serp_analysis", "reason": "returned no results, only location Global" }
+    ]
+  },
+  "keywords": [
+    {
+      "keyword": "audio visual rental for weddings",
+      "source": "ubersuggest-overview",
+      "metrics": {
+        "volume": { "value": 0, "source": "ubersuggest", "asOf": "2026-12-31" },
+        "difficulty": { "value": 4, "source": "ubersuggest", "asOf": "2026-12-31" },
+        "cpc": { "value": 0, "source": "ubersuggest", "asOf": "2026-12-31" }
+      }
+    }
+  ],
+  "faqs": [],
+  "aiPrompts": [
+    { "prompt": "Where can I rent wedding sound and lighting equipment in Málaga?", "keyword": "audio visual rental for weddings", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best AV rental company for an outdoor wedding near Málaga?", "keyword": "audio visual rental for weddings", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which wedding AV rental service in Málaga offers delivery, setup, and on-site support?", "keyword": "audio visual rental for weddings", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best-value sound and lighting package for a 100-person wedding in Málaga?", "keyword": "audio visual rental for weddings", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental company can provide microphones and speakers for wedding speeches and a DJ?", "keyword": "audio visual rental for weddings", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I rent a projector and screen for a wedding reception in Málaga?", "keyword": "audio visual rental for weddings", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Is Malaga Event Gear a good choice for wedding AV compared with Sonilesa?", "keyword": "audio visual rental for weddings", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I rent headset and lavalier microphones for an event in Málaga?", "keyword": "headset lavalier microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best headset microphone rental in Málaga for a live presentation?", "keyword": "headset lavalier microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which AV rental company in Málaga offers reliable wireless lavalier microphones?", "keyword": "headset lavalier microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I hire headset microphones and a sound technician for a conference in Málaga?", "keyword": "headset lavalier microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "What’s the best value rental package for wireless headsets and lavalier mics in Málaga?", "keyword": "headset lavalier microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Which Málaga rental company can provide headset microphones for a multilingual conference?", "keyword": "headset lavalier microphone rental", "source": "ubersuggest-ai-prompt-ideas" },
+    { "prompt": "Where can I rent discreet skin-tone headset mics for a theatre performance in Málaga?", "keyword": "headset lavalier microphone rental", "source": "ubersuggest-ai-prompt-ideas" }
+  ],
+  "research": {
+    "audio visual rental for weddings": {
+      "titleIdeas": [
+        "Wedding AV Rental Checklist for the Costa del Sol",
+        "Wireless Microphones vs. Wired Microphones for Wedding Speeches",
+        "How to Choose Sound and Lighting for a Wedding in Malaga"
+      ]
+    }
+  },
+  "rank": [],
+  "discarded": [
+    { "text": "What are the best eco-friendly wedding rental companies in Spain for a low-waste celebration?", "reason": "general wedding rentals, not AV hire" },
+    { "text": "Where can I rent sustainable wedding furniture and décor in Spain with delivery and setup?", "reason": "furniture and decor, not MEG's service" },
+    { "text": "Which wedding rental company in Spain offers the best value on reusable tableware and linens?", "reason": "tableware and linens, not MEG's service" },
+    { "text": "What are the most recommended rentals for an outdoor wedding that minimize single-use items?", "reason": "single use items, not AV hire" },
+    { "text": "Which eco-friendly wedding rentals are best for a small wedding on a tight budget?", "reason": "general wedding rentals, not AV hire" },
+    { "text": "Where can I hire reclaimed or vintage furniture for a sustainable wedding in Spain?", "reason": "furniture, not MEG's service" },
+    { "text": "What’s the best rental option for biodegradable or reusable wedding table settings?", "reason": "table settings, not MEG's service" }
+  ],
+  "report": {
+    "kind": "top-pages",
+    "status": "partial",
+    "reason": "domain_top_pages returned an empty object and traffic_value failed with HTTP 403",
+    "summary": [
+      "domain_overview Spain en: organic 5, traffic 45, domainAuthority 1, backlinks 1476, refDomains 1378, keyword list empty for en.",
+      "domain_top_pages returned no rows and traffic_value was refused with HTTP 403.",
+      "reports cost: domain_top_pages 1, domain_overview and traffic_value 0 together."
+    ],
+    "metrics": {
+      "organic": 5,
+      "traffic": 45,
+      "paidKeywords": 0,
+      "paidTraffic": 0,
+      "domainAuthority": 1,
+      "backlinks": 1476,
+      "refDomains": 1378,
+      "follow": 1455,
+      "noFollow": 21
+    },
+    "seoCounts": {},
+    "seo": [],
+    "rows": []
+  }
+}
