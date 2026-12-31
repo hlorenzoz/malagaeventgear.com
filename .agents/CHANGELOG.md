@@ -7,6 +7,11 @@ This project adheres to [Semantic Versioning](https://semver.org/) and follows [
 
 ## [Unreleased]
 
+### Changed (blog): mice-group-accommodation enlaza al post de Top Group Express sobre MEG (2026-12-31)
+- Pedido del usuario. Parrafo nuevo en la introduccion, en ingles y 12 idiomas, con enlace seguido al post donde TGE nombra a MEG su proveedor oficial de audiovisuales para congresos en Andalucia. Cada idioma va a su version de TGE. nl, sv, da y nb van a la inglesa.
+- `scripts/translate/check-lib.ts`: un post de TGE cuenta como el mismo destino en todos los idiomas, aunque cambie su slug (con test).
+- El enlace de TGE hacia MEG queda anotado en el registro de `link-building/media-and-pr-plan.md`.
+
 ### Changed (blog): cinco actualizaciones de la revision de keywords y clusters (2026-12-31)
 - Todas en ingles y 12 idiomas, desde el analisis de Search Console, Ubersuggest y keywords.json contra el blog.
 - `audiovisual-equipment-rental-service` (correccion): la FAQ de la mesa de mezclas decia que la llevan el Wedding Pack, el Basic MICE Pack y el MICE Pack. Segun `packages.ts` solo la lista el Product Presentation Pack.

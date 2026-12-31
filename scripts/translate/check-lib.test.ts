@@ -220,6 +220,15 @@ describe('linksOf', () => {
 			linksOf('[a](https://topgroupexpress.com/zh)')
 		);
 	});
+
+	it('counts a Top Group Express post as one target in every language, apart from its home', () => {
+		const en = linksOf('<a href="https://topgroupexpress.com/blog/official-av-provider">x</a>');
+		const de = linksOf(
+			'<a href="https://topgroupexpress.com/de/blog/offizieller-av-partner">x</a>'
+		);
+		expect(en).toEqual(de);
+		expect(en).not.toEqual(linksOf('[a](https://topgroupexpress.com/en)'));
+	});
 });
 
 describe('numbersOf', () => {

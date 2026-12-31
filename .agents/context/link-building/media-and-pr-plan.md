@@ -242,7 +242,7 @@ directorios de relleno.
 
 | Fecha | Medio | Historia | URL publicada | Enlace | Anchor |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| | | | | | |
+| 2026-12-31 | Top Group Express (blog, socio) | Proveedor oficial de AV para congresos en Andalucia | https://topgroupexpress.com/es/blog/proveedor-oficial-av-congresos-andalucia (y sus versiones en, fr, it, de, pt, zh) | dofollow (rel="noopener"), a /blog/mice-group-accommodation/. Comprobado en la version española | "alojamiento de grupos MICE y tecnología para eventos en Málaga" |
 
 ## Sources
 

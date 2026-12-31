@@ -245,7 +245,15 @@ export function linksOf(body: string): string[] {
 	return targets
 		.map((t) => t.split('#')[0].split('?')[0])
 		.filter((t) => /^(\/|https?:|mailto:|tel:)/.test(t))
-		.map((t) => t.replace(/^(https:\/\/topgroupexpress\.com)\/[a-z-]+/, '$1/<lang>'))
+		.map((t) =>
+			t
+				// A Top Group Express post has its own slug in each language, and English has no prefix.
+				.replace(
+					/^(https:\/\/topgroupexpress\.com)(?:\/[a-z]{2})?\/blog\/[^/]+\/?$/,
+					'$1/<lang>/<post>'
+				)
+				.replace(/^(https:\/\/topgroupexpress\.com)\/[a-z-]+/, '$1/<lang>')
+		)
 		.sort();
 }
 
