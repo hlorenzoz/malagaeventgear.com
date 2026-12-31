@@ -771,7 +771,9 @@
       "anotada": "2026-11-02",
       "hecha": null,
       "origen": "ubersuggest (rank-tracking, rank/audiovisual-rental)",
-      "notas": [],
+      "notas": [
+        "2026-12-31: seccion con audiovisual rental en audio-visual-rental"
+      ],
       "descripcion": [
         "Base: mejor posicion de los ultimos 90 dias.",
         "Reporte rank-tracking de ubersuggest del 2026-11-02."
@@ -786,7 +788,9 @@
       "anotada": "2026-11-02",
       "hecha": null,
       "origen": "ubersuggest (rank-tracking, rank/event-av-spain)",
-      "notas": [],
+      "notas": [
+        "2026-12-31: seccion Event AV in Spain en event-technology-service"
+      ],
       "descripcion": [
         "Base: mejor posicion de los ultimos 90 dias.",
         "Reporte rank-tracking de ubersuggest del 2026-11-02."
@@ -816,7 +820,9 @@
       "anotada": "2026-10-26",
       "hecha": null,
       "origen": "ubersuggest (rank-tracking, rank/speaker-and-microphone-rental)",
-      "notas": [],
+      "notas": [
+        "2026-12-31: seccion de altavoces y microfono en sound-system-rental y enlace desde audio-visual-rental-companies"
+      ],
       "descripcion": [
         "Base: mejor posicion de los ultimos 90 dias.",
         "Reporte rank-tracking de ubersuggest del 2026-10-26."
