@@ -7,6 +7,13 @@ This project adheres to [Semantic Versioning](https://semver.org/) and follows [
 
 ## [Unreleased]
 
+### Added (blog): mice-group-accommodation, la colaboracion con Top Group Express (2026-12-31)
+- Tarea #T0212, pedida por el usuario. Post de soporte del silo event-technology-service, en ingles y 12 idiomas: que hace TGE, que hace MEG y como ayuda a eventos corporativos y MICE.
+- Enlace a TGE en el primer parrafo, seguido (sin nofollow ni sponsored) y en pestaña nueva, con la version de idioma de TGE que corresponde.
+- Cadena: mice-group-accommodation <-> mice-events-in-malaga, en el inicio. El enlace del pilar no se mueve.
+- 13 posts mas enlazan al post nuevo, en ingles y sus 12 traducciones: 5 con un parrafo nuevo sobre planificar habitaciones y audiovisuales a la vez (conferences, corporate-events, trade-shows, planning-timeline, corporate-meetings) y 8 con una frase nueva (gala-dinners, product-launches, sports-events, av-equipment-consultations, audio-visual-rental y las noticias de Bmotion en Benahavis, ECOC 2026 y PROGOLD SUMMIT 2026).
+- Terminos del SERP en `.agents/context/keywords/nlp-terms/2026-12-31-T0212.json`.
+
 ### Fixed (scripts): `just post-translate-finish <slug>` sin `--message` (2026-12-23)
 - Sin `--message`, `scripts/translate/finish.ts` descartaba el slug y salia con el mensaje de uso. Ahora lo encuentra con y sin esa opcion, en cualquier orden (`slugArg`, con tests).
 

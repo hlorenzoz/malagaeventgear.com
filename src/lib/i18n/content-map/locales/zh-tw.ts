@@ -503,6 +503,11 @@ export default {
 			slug: '馬拉加公司外出會議影音租賃',
 			keyword: '馬拉加公司外出會議影音租賃',
 			status: 'propuesta'
+		},
+		'mice-group-accommodation': {
+			slug: '會展團體飯店住宿',
+			keyword: '馬拉加 會展團體飯店住宿',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

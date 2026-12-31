@@ -543,6 +543,11 @@ export default {
 			slug: 'av-bedrijfsoffsite-malaga',
 			keyword: 'AV voor een bedrijfsoffsite in Malaga',
 			status: 'propuesta'
+		},
+		'mice-group-accommodation': {
+			slug: 'accommodatie-mice-groepen-malaga',
+			keyword: 'accommodatie voor MICE-groepen in Malaga',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

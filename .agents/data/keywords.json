@@ -44380,6 +44380,28 @@
       "notes": ""
     },
     {
+      "id": "mice-group-accommodation",
+      "keyword": "mice group accommodation",
+      "locale": "en",
+      "cluster": "event technology service",
+      "topic": null,
+      "intent": null,
+      "url": "/blog/mice-group-accommodation/",
+      "status": "published",
+      "reason": null,
+      "sources": {
+        "blog": {
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31"
+        }
+      },
+      "opportunity": null,
+      "opportunityReason": null,
+      "firstSeen": "2026-12-31",
+      "lastResearched": null,
+      "notes": ""
+    },
+    {
       "id": "mice-in-events",
       "keyword": "mice in events",
       "locale": "en",
@@ -88779,6 +88801,24 @@
       }
     },
     {
+      "id": "can-i-book-the-hotel-rooms-through-malaga-event-gear",
+      "question": "Can I book the hotel rooms through Malaga Event Gear?",
+      "keywordId": "mice-group-accommodation",
+      "cluster": "event technology service",
+      "url": "/blog/mice-group-accommodation/",
+      "status": "answered",
+      "reason": null,
+      "sources": {
+        "post": {
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "urls": [
+            "/blog/mice-group-accommodation/"
+          ]
+        }
+      }
+    },
+    {
       "id": "can-i-bring-my-own-devices-to-switch-between",
       "question": "Can I bring my own devices to switch between?",
       "keywordId": "video-switcher-rental",
@@ -93470,6 +93510,24 @@
         "site-faq": {
           "firstSeen": "2026-09-29",
           "lastSeen": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "how-does-the-group-booking-process-work",
+      "question": "How does the group booking process work?",
+      "keywordId": "mice-group-accommodation",
+      "cluster": "event technology service",
+      "url": "/blog/mice-group-accommodation/",
+      "status": "answered",
+      "reason": null,
+      "sources": {
+        "post": {
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "urls": [
+            "/blog/mice-group-accommodation/"
+          ]
         }
       }
     },
@@ -103856,6 +103914,24 @@
       }
     },
     {
+      "id": "which-package-fits-a-mice-event",
+      "question": "Which package fits a MICE event?",
+      "keywordId": "mice-group-accommodation",
+      "cluster": "event technology service",
+      "url": "/blog/mice-group-accommodation/",
+      "status": "answered",
+      "reason": null,
+      "sources": {
+        "post": {
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "urls": [
+            "/blog/mice-group-accommodation/"
+          ]
+        }
+      }
+    },
+    {
       "id": "which-package-fits-a-product-demo-at-our-stand",
       "question": "Which package fits a product demo at our stand?",
       "keywordId": "audio-visual-rental-for-trade-shows",
@@ -104031,6 +104107,24 @@
           "lastSeen": "2026-12-28",
           "seeds": [
             "protecting-your-wedding-rental-items"
+          ]
+        }
+      }
+    },
+    {
+      "id": "who-can-use-top-group-express",
+      "question": "Who can use Top Group Express?",
+      "keywordId": "mice-group-accommodation",
+      "cluster": "event technology service",
+      "url": "/blog/mice-group-accommodation/",
+      "status": "answered",
+      "reason": null,
+      "sources": {
+        "post": {
+          "firstSeen": "2026-12-31",
+          "lastSeen": "2026-12-31",
+          "urls": [
+            "/blog/mice-group-accommodation/"
           ]
         }
       }

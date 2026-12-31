@@ -507,6 +507,11 @@ export default {
 			slug: '马拉加公司外出会议视听租赁',
 			keyword: '马拉加公司外出会议视听租赁',
 			status: 'propuesta'
+		},
+		'mice-group-accommodation': {
+			slug: '会展团体酒店住宿',
+			keyword: '马拉加 会展团体酒店住宿',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

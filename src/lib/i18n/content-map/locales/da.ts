@@ -547,6 +547,11 @@ export default {
 			slug: 'firmaoffsite-malaga',
 			keyword: 'firmaoffsite i Malaga',
 			status: 'propuesta'
+		},
+		'mice-group-accommodation': {
+			slug: 'overnatning-mice-grupper-malaga',
+			keyword: 'overnatning til MICE-grupper i Malaga',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

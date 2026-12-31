@@ -539,6 +539,11 @@ export default {
 			slug: 'av-teknik-foretagsoffsite-malaga',
 			keyword: 'AV-teknik för en företagsoffsite i Malaga',
 			status: 'propuesta'
+		},
+		'mice-group-accommodation': {
+			slug: 'boende-mice-grupper-malaga',
+			keyword: 'boende för MICE-grupper i Malaga',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

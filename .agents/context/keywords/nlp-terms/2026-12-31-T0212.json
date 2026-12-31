@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-31",
+  "taskId": "#T0212",
+  "slug": "mice-group-accommodation",
+  "searchTerm": "mice group accommodation Group accommodation technology for MICE and corporate events",
+  "status": "partial",
+  "reason": "Positions 1, 2, 3, 5 gave HTTP 403. Skipped 6-8 (forms, blocked sites), 10-11 (job and category listings), 12 (software marketing). Read 4, 9, 13. Little on event technology.",
+  "serp": {
+    "query": "MICE group accommodation booking",
+    "localized": false,
+    "results": [
+      { "rank": 1, "url": "https://www.profitroom.com/articles/profitroom-booking-engine-360-for-groups-and-mice-guests", "title": "Profitroom Booking Engine 360 for Groups and MICE guests" },
+      { "rank": 2, "url": "https://sihot.com/en/solutions/hotel-mice-software", "title": "hotel mice software" },
+      { "rank": 3, "url": "https://www.barcelo.com/en-ae/meetings", "title": "Barcelo meetings" }
+    ]
+  },
+  "terms": [
+    { "term": "negotiated group rates", "kind": "related", "seenIn": 3 },
+    { "term": "group bookings", "kind": "related", "seenIn": 2 },
+    { "term": "cancellation policy", "kind": "related", "seenIn": 2 },
+    { "term": "conferences", "kind": "entity", "seenIn": 3 },
+    { "term": "corporate events", "kind": "entity", "seenIn": 1 },
+    { "term": "incentive trips", "kind": "entity", "seenIn": 1 },
+    { "term": "conventions", "kind": "entity", "seenIn": 1 },
+    { "term": "MICE delegates", "kind": "related", "seenIn": 2 },
+    { "term": "catering and banquets", "kind": "related", "seenIn": 2 },
+    { "term": "group check-in", "kind": "related", "seenIn": 1 },
+    { "term": "room inventory", "kind": "related", "seenIn": 1 },
+    { "term": "minimum length of stay", "kind": "related", "seenIn": 1 },
+    { "term": "group arrivals", "kind": "related", "seenIn": 1 },
+    { "term": "delegate registration", "kind": "related", "seenIn": 1 },
+    { "term": "event spaces", "kind": "related", "seenIn": 2 },
+    { "term": "plenary room", "kind": "entity", "seenIn": 1 },
+    { "term": "screens and projectors", "kind": "entity", "seenIn": 1 },
+    { "term": "sound systems", "kind": "entity", "seenIn": 1 },
+    { "term": "audiovisual equipment", "kind": "entity", "seenIn": 1 },
+    { "term": "translation booths", "kind": "entity", "seenIn": 1 },
+    { "term": "destination management companies", "kind": "related", "seenIn": 1 },
+    { "term": "gala dinners", "kind": "entity", "seenIn": 1 },
+    { "term": "site inspection visits", "kind": "related", "seenIn": 1 },
+    { "term": "How does the group booking process work", "kind": "question", "seenIn": 1 },
+    { "term": "Are there special rates for corporate groups", "kind": "question", "seenIn": 1 }
+  ],
+  "discarded": [
+    { "term": "Profitroom Booking Engine 360", "reason": "vendor product name" },
+    { "term": "Barcelo Pro Rewards", "reason": "hotel chain brand" },
+    { "term": "Meet Plan packages", "reason": "hotel chain brand" },
+    { "term": "promo codes", "reason": "hotel marketing, not vocabulary of this page" },
+    { "term": "property management system", "reason": "hotel software, out of scope" },
+    { "term": "upselling and cross-selling", "reason": "hotel sales jargon" },
+    { "term": "wedding guests", "reason": "not MICE or corporate" }
+  ]
+}

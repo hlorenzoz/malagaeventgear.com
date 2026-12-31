@@ -1573,6 +1573,24 @@
       "answer": "Book as early as you can once your date and venue are confirmed. Our services are available in Malaga, the Costa del Sol and Sevilla with no minimum order, and extend to Granada for rentals over 400 euros. We recommend booking at least 24 hours in advance."
     }
   ],
+  "mice-group-accommodation": [
+    {
+      "question": "Can I book the hotel rooms through Malaga Event Gear?",
+      "answer": "No. Lodging is not our service, and we do not quote or charge for hotel rooms. For group hotel stays we work with our partner Top Group Express, an independent company. We quote the audiovisual equipment and the technician for your event."
+    },
+    {
+      "question": "Who can use Top Group Express?",
+      "answer": "Its service is for travel professionals: travel agencies, DMCs and tour operators, and the hotels that quote for them. If your company organizes its own event, ask the agency or DMC that handles your travel to make the request."
+    },
+    {
+      "question": "How does the group booking process work?",
+      "answer": "The agency sends one request with the details of the group, several hotels answer with their quotes, and the agency compares them, confirms, pays and gets the invoice on the same platform. Each hotel quotes its own rate. Check the rate and the cancellation conditions before you confirm."
+    },
+    {
+      "question": "Which package fits a MICE event?",
+      "answer": "The Basic MICE Pack, at 295 euros ex VAT, is for up to 40 guests, with a projector, a 2x2 m screen, sound and a gooseneck microphone. The MICE Pack, at 490 euros ex VAT, is for up to 120 guests, with a 60 inch LED display, professional speakers, a gooseneck and a wireless handheld microphone and a technician for up to 6 hours. For a larger event, send us the room and the program."
+    }
+  ],
   "tips-for-reducing-wedding-rental-costs": [
     {
       "question": "Can I negotiate the price of a wedding AV package?",

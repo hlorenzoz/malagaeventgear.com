@@ -570,6 +570,11 @@ export default {
 			slug: 'audiovisuais-offsite-de-empresa-malaga',
 			keyword: 'audiovisuais para um offsite de empresa em Málaga',
 			status: 'propuesta'
+		},
+		'mice-group-accommodation': {
+			slug: 'alojamento-grupos-mice-malaga',
+			keyword: 'alojamento para grupos MICE em Málaga',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

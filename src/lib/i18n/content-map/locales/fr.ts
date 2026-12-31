@@ -563,6 +563,11 @@ export default {
 			slug: 'audiovisuel-seminaire-au-vert-malaga',
 			keyword: 'audiovisuel pour un séminaire au vert à Malaga',
 			status: 'propuesta'
+		},
+		'mice-group-accommodation': {
+			slug: 'hebergement-groupe-mice-malaga',
+			keyword: 'hébergement de groupe MICE à Malaga',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;

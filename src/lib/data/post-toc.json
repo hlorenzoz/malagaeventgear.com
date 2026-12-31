@@ -4760,6 +4760,98 @@
       "level": 3
     }
   ],
+  "mice-group-accommodation": [
+    {
+      "id": "brief-overview",
+      "text": "Brief Overview",
+      "level": 2
+    },
+    {
+      "id": "key-highlights",
+      "text": "Key Highlights",
+      "level": 2
+    },
+    {
+      "id": "what-top-group-express-does",
+      "text": "What Top Group Express Does",
+      "level": 2
+    },
+    {
+      "id": "what-malaga-event-gear-does",
+      "text": "What Malaga Event Gear Does",
+      "level": 2
+    },
+    {
+      "id": "who-handles-what",
+      "text": "Who Handles What",
+      "level": 2
+    },
+    {
+      "id": "how-it-helps-corporate-and-mice-events",
+      "text": "How It Helps Corporate and MICE Events",
+      "level": 2
+    },
+    {
+      "id": "conferences-and-conventions",
+      "text": "Conferences and Conventions",
+      "level": 3
+    },
+    {
+      "id": "incentive-trips",
+      "text": "Incentive Trips",
+      "level": 3
+    },
+    {
+      "id": "company-meetings-with-teams-from-abroad",
+      "text": "Company Meetings With Teams From Abroad",
+      "level": 3
+    },
+    {
+      "id": "planning-the-rooms-and-the-av-together",
+      "text": "Planning the Rooms and the AV Together",
+      "level": 2
+    },
+    {
+      "id": "our-side-of-a-hotel-event",
+      "text": "Our Side of a Hotel Event",
+      "level": 2
+    },
+    {
+      "id": "how-to-start",
+      "text": "How to Start",
+      "level": 2
+    },
+    {
+      "id": "conclusion",
+      "text": "Conclusion",
+      "level": 2
+    },
+    {
+      "id": "faqs",
+      "text": "FAQs",
+      "level": 2
+    },
+    {
+      "id": "can-i-book-the-hotel-rooms-through-malaga-event-gear",
+      "text": "Can I book the hotel rooms through Malaga Event Gear?",
+      "level": 3
+    },
+    {
+      "id": "who-can-use-top-group-express",
+      "text": "Who can use Top Group Express?",
+      "level": 3
+    },
+    {
+      "id": "how-does-the-group-booking-process-work",
+      "text": "How does the group booking process work?",
+      "level": 3
+    },
+    {
+      "id": "which-package-fits-a-mice-event",
+      "text": "Which package fits a MICE event?",
+      "level": 3
+    }
+  ],
   "tips-for-reducing-wedding-rental-costs": [
     {
       "id": "brief-overview",

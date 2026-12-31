@@ -555,6 +555,11 @@ export default {
 			slug: 'teknikk-firmaoffsite-malaga',
 			keyword: 'teknikk til firmaoffsite i Malaga',
 			status: 'propuesta'
+		},
+		'mice-group-accommodation': {
+			slug: 'overnatting-mice-grupper-malaga',
+			keyword: 'overnatting for MICE-grupper i Malaga',
+			status: 'propuesta'
 		}
 	}
 } satisfies LocaleContentMap;
