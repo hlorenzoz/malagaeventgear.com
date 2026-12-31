@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "tasks": [
     {
       "id": "#T0085",
@@ -1402,6 +1402,20 @@
         "aclarada por el usuario el 2026-10-08: es un sistema de comentarios como el de WordPress. Necesita base de datos integrada y NO se hace por el momento"
       ],
       "descripcion": []
+    },
+    {
+      "id": "#T0212",
+      "estado": "hecha",
+      "prioridad": "alta",
+      "tipo": "contenido",
+      "titulo": "Post nuevo /blog/mice-group-accommodation/: colaboracion MEG y Top Group Express",
+      "anotada": "2026-12-31",
+      "hecha": "2026-12-31",
+      "origen": "usuario",
+      "notas": [],
+      "descripcion": [
+        "Post pedido por el usuario el 2026-12-31 sobre la colaboracion con TGE para eventos corporativos y MICE, en los 13 idiomas, con enlace seguido a TGE al inicio en pestaña nueva."
+      ]
     },
     {
       "id": "#T0158",
