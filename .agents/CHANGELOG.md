@@ -7,6 +7,16 @@ This project adheres to [Semantic Versioning](https://semver.org/) and follows [
 
 ## [Unreleased]
 
+### Changed (blog): cinco actualizaciones de la revision de keywords y clusters (2026-12-31)
+- Todas en ingles y 12 idiomas, desde el analisis de Search Console, Ubersuggest y keywords.json contra el blog.
+- `audiovisual-equipment-rental-service` (correccion): la FAQ de la mesa de mezclas decia que la llevan el Wedding Pack, el Basic MICE Pack y el MICE Pack. Segun `packages.ts` solo la lista el Product Presentation Pack.
+- `sound-system-rental`: H3 "Speaker and Microphone Rental for Events", que paquete encaja segun quien habla.
+- `event-technology-service`: H2 "Event AV in Spain: What Audiovisual Events Need".
+- `audio-visual-rental`: H3 "Audiovisual Rental, Audio Visual Rental or AV Hire?".
+- `audio-visual-rental-for-outdoor-events`: los enlaces a music-performances y press-conferences pasan a projector-rental y tv-screen-rental.
+- `audio-visual-rental-companies`: el enlace a conferences pasa a sound-system-rental. `silo-cycle-debt.ts` baja 4 entradas.
+- Terminos del SERP en `.agents/context/keywords/nlp-terms/2026-12-31-T0156.json`, `...-T0176.json` y `...-T0177.json` (sin localizar a España).
+
 ### Added (blog): mice-group-accommodation, la colaboracion con Top Group Express (2026-12-31)
 - Tarea #T0212, pedida por el usuario. Post de soporte del silo event-technology-service, en ingles y 12 idiomas: que hace TGE, que hace MEG y como ayuda a eventos corporativos y MICE.
 - Enlace a TGE en el primer parrafo, seguido (sin nofollow ni sponsored) y en pestaña nueva, con la version de idioma de TGE que corresponde.

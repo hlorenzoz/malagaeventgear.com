@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-31",
+  "taskId": "#T0176",
+  "slug": "audio-visual-rental",
+  "searchTerm": "audio visual rental Audiovisual Rental or AV Hire: The Same Service",
+  "status": "ok",
+  "serp": {
+    "query": "audiovisual rental AV hire projector screen rental for events",
+    "localized": false,
+    "results": [
+      { "rank": 1, "url": "https://rentforevent.com/projector-and-screen-rental/", "title": "Projector and Screen Rental" },
+      { "rank": 2, "url": "https://ems-events.co.uk/?p=628", "title": "AV EQUIPMENT HIRE" },
+      { "rank": 3, "url": "https://4wall.com/rentals/audio-equipment", "title": "Audiovisual Production Equipment Rentals" }
+    ]
+  },
+  "terms": [
+    { "term": "conferences", "kind": "entity", "seenIn": 3 },
+    { "term": "audio system rental", "kind": "related", "seenIn": 3 },
+    { "term": "live streaming", "kind": "related", "seenIn": 3 },
+    { "term": "AV technician", "kind": "related", "seenIn": 3 },
+    { "term": "corporate events", "kind": "entity", "seenIn": 2 },
+    { "term": "AV equipment hire", "kind": "related", "seenIn": 2 },
+    { "term": "projector hire", "kind": "related", "seenIn": 2 },
+    { "term": "wireless microphones", "kind": "entity", "seenIn": 2 },
+    { "term": "speakers", "kind": "entity", "seenIn": 2 },
+    { "term": "LED video wall", "kind": "entity", "seenIn": 2 },
+    { "term": "TV and monitor rental", "kind": "related", "seenIn": 2 },
+    { "term": "lighting rental", "kind": "related", "seenIn": 2 },
+    { "term": "stage hire", "kind": "related", "seenIn": 2 },
+    { "term": "full AV production", "kind": "related", "seenIn": 2 },
+    { "term": "trade shows", "kind": "entity", "seenIn": 2 },
+    { "term": "projection screen rental", "kind": "related", "seenIn": 1 },
+    { "term": "delivery and setup", "kind": "related", "seenIn": 1 },
+    { "term": "weddings", "kind": "entity", "seenIn": 1 },
+    { "term": "product launches", "kind": "entity", "seenIn": 1 },
+    { "term": "gala dinners", "kind": "entity", "seenIn": 1 },
+    { "term": "outdoor movie rental", "kind": "related", "seenIn": 1 },
+    { "term": "hybrid events", "kind": "related", "seenIn": 1 },
+    { "term": "lavalier and headset microphones", "kind": "entity", "seenIn": 1 },
+    { "term": "Which event types do you serve", "kind": "question", "seenIn": 2 },
+    { "term": "What AV equipment can I hire", "kind": "question", "seenIn": 1 }
+  ],
+  "discarded": [
+    { "term": "Absen", "reason": "brand named by another hire company page, not topic vocabulary" },
+    { "term": "London venues", "reason": "place outside Spain" }
+  ]
+}

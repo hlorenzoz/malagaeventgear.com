@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-31",
+  "taskId": "#T0177",
+  "slug": "event-technology-service",
+  "searchTerm": "event technology service Event AV in Spain: What an Audiovisual Event Needs",
+  "status": "partial",
+  "reason": "Skipped Google position 3 (marketplace listing of another market) and position 4 (page not found). Search not localized to Spain and the pages read are not about Spain.",
+  "serp": {
+    "query": "event technology service event AV audiovisual equipment for events",
+    "localized": false,
+    "results": [
+      { "rank": 1, "url": "https://store.gl-events.com/en/c/02", "title": "store.gl-events.com" },
+      { "rank": 2, "url": "https://oumnh.ox.ac.uk/node/3491741", "title": "oumnh.ox.ac.uk" },
+      { "rank": 3, "url": "https://www.ems-events.co.uk/what-we-do/audio-visual-hire-sales", "title": "AV EQUIPMENT HIRE" }
+    ]
+  },
+  "terms": [
+    { "term": "projectors", "kind": "entity", "seenIn": 3 },
+    { "term": "projection screens", "kind": "entity", "seenIn": 3 },
+    { "term": "microphones", "kind": "entity", "seenIn": 3 },
+    { "term": "staging", "kind": "related", "seenIn": 3 },
+    { "term": "PA systems", "kind": "entity", "seenIn": 2 },
+    { "term": "sound systems", "kind": "entity", "seenIn": 2 },
+    { "term": "stage lighting", "kind": "entity", "seenIn": 2 },
+    { "term": "mixers", "kind": "entity", "seenIn": 2 },
+    { "term": "technical crew", "kind": "related", "seenIn": 2 },
+    { "term": "hybrid events", "kind": "entity", "seenIn": 2 },
+    { "term": "virtual events", "kind": "entity", "seenIn": 2 },
+    { "term": "live streaming", "kind": "related", "seenIn": 2 },
+    { "term": "simultaneous interpretation", "kind": "related", "seenIn": 2 },
+    { "term": "video walls", "kind": "entity", "seenIn": 2 },
+    { "term": "intercom", "kind": "entity", "seenIn": 2 },
+    { "term": "dry hire", "kind": "related", "seenIn": 2 },
+    { "term": "logistics", "kind": "related", "seenIn": 2 },
+    { "term": "conferences", "kind": "entity", "seenIn": 1 },
+    { "term": "corporate events", "kind": "entity", "seenIn": 1 },
+    { "term": "product launches", "kind": "entity", "seenIn": 1 },
+    { "term": "lecterns", "kind": "entity", "seenIn": 1 },
+    { "term": "What does AV equipment include?", "kind": "question", "seenIn": 1 },
+    { "term": "What audiovisual needs does an event have?", "kind": "question", "seenIn": 1 },
+    { "term": "Do you offer dry hire or technicians?", "kind": "question", "seenIn": 1 },
+    { "term": "How far in advance should I book?", "kind": "question", "seenIn": 1 }
+  ],
+  "discarded": [
+    { "term": "GL Events", "reason": "competitor name" },
+    { "term": "EMS Events", "reason": "competitor name" },
+    { "term": "Core Events", "reason": "competitor name" },
+    { "term": "Startech Productions", "reason": "competitor name" },
+    { "term": "THAT event company", "reason": "competitor name" },
+    { "term": "Central London warehouse", "reason": "place outside Spain" }
+  ]
+}

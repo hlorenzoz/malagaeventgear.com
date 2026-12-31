@@ -1363,6 +1363,11 @@
       "level": 2
     },
     {
+      "id": "audiovisual-rental-audio-visual-rental-or-av-hire",
+      "text": "Audiovisual Rental, Audio Visual Rental or AV Hire?",
+      "level": 3
+    },
+    {
       "id": "serving-malaga-and-the-whole-costa-del-sol",
       "text": "Serving Malaga and the Whole Costa del Sol",
       "level": 2
@@ -3071,6 +3076,11 @@
       "level": 3
     },
     {
+      "id": "event-av-in-spain-what-audiovisual-events-need",
+      "text": "Event AV in Spain: What Audiovisual Events Need",
+      "level": 2
+    },
+    {
       "id": "event-logistics-meeting-and-convention-services-in-malaga",
       "text": "Event Logistics, Meeting and Convention Services in Malaga",
       "level": 2
@@ -4289,6 +4299,11 @@
     {
       "id": "audio-equipment-rental-speakers-mixers-and-microphones",
       "text": "Audio Equipment Rental: Speakers, Mixers and Microphones",
+      "level": 3
+    },
+    {
+      "id": "speaker-and-microphone-rental-for-events",
+      "text": "Speaker and Microphone Rental for Events",
       "level": 3
     },
     {

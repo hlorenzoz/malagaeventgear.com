@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-31",
+  "taskId": "#T0156",
+  "slug": "sound-system-rental",
+  "searchTerm": "sound system rental Speaker and Microphone Rental: What Comes Together",
+  "status": "partial",
+  "reason": "Search not localized to Spain and thin, mostly US pages. Skipped result positions 2, 3, 6 (HTTP 403), 4 (booking form), 5 (retail listing), 7, 8, 9 (HTTP 404). Pages read were positions 1, 10 and 11.",
+  "serp": {
+    "query": "speaker and microphone rental for events",
+    "localized": false,
+    "results": [
+      { "rank": 1, "url": "https://eventservices.uccs.edu/audio-equipment", "title": "Audio Equipment" },
+      { "rank": 2, "url": "https://audio-video-nyc.github.io/speaker-rental", "title": "What Is Speaker Rental?" },
+      { "rank": 3, "url": "https://rentforevent.com/ny/?p=4497", "title": "AUDIO EQUIPMENT" }
+    ]
+  },
+  "terms": [
+    { "term": "wireless microphones", "kind": "entity", "seenIn": 3 },
+    { "term": "conferences", "kind": "entity", "seenIn": 3 },
+    { "term": "delivery and setup", "kind": "related", "seenIn": 3 },
+    { "term": "PA systems", "kind": "entity", "seenIn": 2 },
+    { "term": "handheld microphones", "kind": "entity", "seenIn": 2 },
+    { "term": "lavalier microphones", "kind": "entity", "seenIn": 2 },
+    { "term": "mixers", "kind": "entity", "seenIn": 2 },
+    { "term": "speaker rental", "kind": "related", "seenIn": 2 },
+    { "term": "audio technician", "kind": "related", "seenIn": 2 },
+    { "term": "wedding ceremonies", "kind": "entity", "seenIn": 2 },
+    { "term": "corporate events", "kind": "entity", "seenIn": 2 },
+    { "term": "trade shows", "kind": "entity", "seenIn": 2 },
+    { "term": "panel discussions", "kind": "entity", "seenIn": 2 },
+    { "term": "outdoor events", "kind": "related", "seenIn": 2 },
+    { "term": "DJ equipment", "kind": "related", "seenIn": 2 },
+    { "term": "Do I need an audio technician?", "kind": "question", "seenIn": 2 },
+    { "term": "powered speakers", "kind": "entity", "seenIn": 1 },
+    { "term": "passive speakers", "kind": "entity", "seenIn": 1 },
+    { "term": "subwoofers", "kind": "entity", "seenIn": 1 },
+    { "term": "speaker stands", "kind": "entity", "seenIn": 1 },
+    { "term": "gooseneck podium microphones", "kind": "entity", "seenIn": 1 },
+    { "term": "headset microphones", "kind": "entity", "seenIn": 1 },
+    { "term": "XLR cables", "kind": "entity", "seenIn": 1 },
+    { "term": "What do speaker rentals include?", "kind": "question", "seenIn": 1 },
+    { "term": "What speaker size do I need?", "kind": "question", "seenIn": 1 }
+  ],
+  "discarded": [
+    { "term": "Berger Hall", "reason": "venue outside Spain" },
+    { "term": "Gallogly Event Center", "reason": "venue outside Spain" },
+    { "term": "Event Services", "reason": "name of another provider" },
+    { "term": "Damage deposits", "reason": "other provider rental terms" },
+    { "term": "Late charges", "reason": "other provider rental terms" }
+  ]
+}
