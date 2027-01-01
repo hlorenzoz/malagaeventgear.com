@@ -1410,6 +1410,57 @@
       "descripcion": []
     },
     {
+      "id": "#T0213",
+      "estado": "hecha",
+      "prioridad": "alta",
+      "tipo": "visibilidad-ia",
+      "titulo": "Visibilidad en IA: pantallas de TV para stands de expositores en /blog/audio-visual-rental-for-trade-shows/",
+      "anotada": "2027-01-01",
+      "hecha": "2027-01-01",
+      "origen": "usuario",
+      "notas": [
+        "2027-01-01: publicado en local en 13 idiomas",
+        "pendiente de push"
+      ],
+      "descripcion": [
+        "Ubersuggest 2027-01-01: ChatGPT no nombra a MEG en 'Who rents TV screens for exhibitor stands at a trade fair in Malaga?'. Responder al principio del post, con ECOC 2026 (FYCMA) como caso real."
+      ]
+    },
+    {
+      "id": "#T0214",
+      "estado": "hecha",
+      "prioridad": "alta",
+      "tipo": "visibilidad-ia",
+      "titulo": "Visibilidad en IA: proyector y pantalla para una conferencia en /blog/projector-rental/",
+      "anotada": "2027-01-01",
+      "hecha": "2027-01-01",
+      "origen": "usuario",
+      "notas": [
+        "2027-01-01: publicado en local en 13 idiomas",
+        "pendiente de push"
+      ],
+      "descripcion": [
+        "Ubersuggest 2027-01-01: ChatGPT no nombra a MEG en 'Where can I rent a projector and screen for a conference in Malaga?'."
+      ]
+    },
+    {
+      "id": "#T0215",
+      "estado": "hecha",
+      "prioridad": "alta",
+      "tipo": "visibilidad-ia",
+      "titulo": "Visibilidad en IA: sonido y luces para bodas en Marbella en /blog/wedding-rentals/",
+      "anotada": "2027-01-01",
+      "hecha": "2027-01-01",
+      "origen": "usuario",
+      "notas": [
+        "2027-01-01: ya cubierta. wedding-rentals tiene dos FAQs que responden a esa consulta (altavoces y microfonos en la Costa del Sol",
+        "y sonido y luces en Marbella). Sin cambio de contenido"
+      ],
+      "descripcion": [
+        "Ubersuggest 2027-01-01: ChatGPT no nombra a MEG en 'Which company provides sound and lighting hire for weddings in Marbella?'. Seccion en el pilar, nunca una pagina por localidad."
+      ]
+    },
+    {
       "id": "#T0166",
       "estado": "hecha",
       "prioridad": "alta",
