@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-01",
+  "taskId": "#T0213",
+  "slug": "audio-visual-rental-for-trade-shows",
+  "searchTerm": "audio visual rental for trade shows TV Screens for Exhibitor Stands in Malaga",
+  "status": "ok",
+  "serp": {
+    "query": "TV screen rental for exhibition stand trade show",
+    "localized": false,
+    "results": [
+      { "rank": 1, "url": "https://clutch.co/profile/tv-rental-nyc", "title": "Contact TV Rental NYC" },
+      { "rank": 2, "url": "https://assets.informa.com/connectls/2024/GPRAS/European%20-%20Exhibition%20Price%20List%202024_GPRAS.pdf", "title": "European - Exhibition Price List 2024 GPRAS" },
+      { "rank": 3, "url": "https://europe.4wall.com/rentals/9758809/42-inch-lg-hd-screen", "title": "Rentals - Inventory - Video Solutions - Screens" }
+    ]
+  },
+  "terms": [
+    { "term": "setup", "kind": "related", "seenIn": 3 },
+    { "term": "floor stand", "kind": "entity", "seenIn": 2 },
+    { "term": "wall mount", "kind": "entity", "seenIn": 2 },
+    { "term": "monitors", "kind": "entity", "seenIn": 2 },
+    { "term": "LCD screen", "kind": "entity", "seenIn": 2 },
+    { "term": "HD screen", "kind": "entity", "seenIn": 2 },
+    { "term": "exhibition stand", "kind": "related", "seenIn": 2 },
+    { "term": "trade show", "kind": "entity", "seenIn": 2 },
+    { "term": "screen size", "kind": "related", "seenIn": 2 },
+    { "term": "delivery", "kind": "related", "seenIn": 2 },
+    { "term": "collection", "kind": "related", "seenIn": 2 },
+    { "term": "conferences", "kind": "entity", "seenIn": 2 },
+    { "term": "product launches", "kind": "entity", "seenIn": 2 },
+    { "term": "Samsung", "kind": "entity", "seenIn": 2 },
+    { "term": "speakers", "kind": "entity", "seenIn": 1 },
+    { "term": "trade show booth screens", "kind": "related", "seenIn": 1 },
+    { "term": "portrait stands", "kind": "entity", "seenIn": 1 },
+    { "term": "touch screens", "kind": "entity", "seenIn": 1 },
+    { "term": "video walls", "kind": "entity", "seenIn": 1 },
+    { "term": "digital signage", "kind": "related", "seenIn": 1 },
+    { "term": "16 9 aspect", "kind": "related", "seenIn": 1 },
+    { "term": "laptops and iPads", "kind": "entity", "seenIn": 1 },
+    { "term": "content testing", "kind": "related", "seenIn": 1 },
+    { "term": "troubleshooting", "kind": "related", "seenIn": 1 },
+    { "term": "Is delivery and installation included?", "kind": "question", "seenIn": 1 }
+  ],
+  "discarded": [
+    { "term": "TV Rental NYC", "reason": "competitor name" },
+    { "term": "CrownTV", "reason": "competitor name" },
+    { "term": "ThreeSixty Events", "reason": "competitor name" },
+    { "term": "Javits Center", "reason": "place outside Spain" },
+    { "term": "TV rental cost in NYC", "reason": "price question for a place outside Spain" },
+    { "term": "Prices exclude VAT", "reason": "price wording" }
+  ]
+}

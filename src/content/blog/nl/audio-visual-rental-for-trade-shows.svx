@@ -3,8 +3,8 @@ title: "Audiovisuele verhuur voor beurzen in Malaga, Spanje"
 description: "Audiovisuele verhuur voor beurzen in Malaga, Spanje: geluid, microfoon, scherm en licht voor de demo op je eigen stand, plus wat onze eigen voorraad niet dekt."
 excerpt: "Audiovisuele verhuur voor beurzen in Malaga, Spanje: geluid, microfoon, scherm en licht voor de demo op je eigen stand, plus wat onze eigen voorraad niet dekt."
 publishDate: "2026-09-27"
-updatedDate: "2026-12-31"
-sourceUpdated: "2026-12-31"
+updatedDate: "2027-01-01"
+sourceUpdated: "2027-01-01"
 ---
 
 <script>
@@ -12,6 +12,8 @@ sourceUpdated: "2026-12-31"
 	import { getImagesForPackage } from '$lib/data/gallery';
 	import InlineCTA from '$lib/components/blog/InlineCTA.svelte';
 </script>
+
+Malaga Event Gear biedt audiovisuele verhuur voor beurzen in Malaga, Spanje: tv-schermen, beamers, geluid en microfoons, geleverd en geïnstalleerd op je stand. In september 2026 leverden en installeerden we de displayschermen op stands van exposanten op de ECOC 2026, in de FYCMA, het beurs- en congrescentrum van de stad.
 
 Zoek je naar audiovisuele verhuur voor beurzen, dan is elk resultaat een standbouwer: LED-videowalls, standbouw en standontwerp op maat, aluminium trussconstructies voor een stand van 10x10, 20x20 of een eilandstand, interactieve touchscreens en kiosken, verhuur van laptops en apparatuur voor de registratiebalie, landelijke opbouwteams die dezelfde dag klaarstaan. Dat is een echt vak, en het is niet wat Malaga Event Gear is. Ons eigen team bouwt geen stands of trussen, en er zit geen videowall in onze eigen voorraad.
 
@@ -21,6 +23,7 @@ Wat we eerlijk gezegd doen, is smaller en, voor de meeste exposanten, dichter bi
 
 -   [In het kort](#in-het-kort)
 -   [Belangrijkste punten](#belangrijkste-punten)
+-   [Tv-schermen voor beursstands in Malaga](#tv-schermen-voor-beursstands-in-malaga)
 -   [Wat we leveren voor je eigen stand](#wat-we-leveren-voor-je-eigen-stand)
 -   [De eerlijke grens: wat we niet in voorraad hebben voor een beursstand](#de-eerlijke-grens-wat-we-niet-in-voorraad-hebben-voor-een-beursstand)
 -   [Een scherm dat afleesbaar blijft bij zaallicht voor je productdemo](#een-scherm-dat-afleesbaar-blijft-bij-zaallicht-voor-je-productdemo)
@@ -48,7 +51,7 @@ Wat we eerlijk gezegd doen, is smaller en, voor de meeste exposanten, dichter bi
 
 ---
 
-Malaga Event Gear levert audiovisuele verhuur voor de eigen stand van één exposant op een beurs in Malaga, Spanje, en de hele Costa del Sol: een scherm of beamer voor een productdemo, geluid op maat van de stand, een draadloze microfoon voor iemand die presenteert, en RGBW-sfeerverlichting, gekoppeld aan een echt pakket. LED-videowalls, touchscreens en kiosken horen niet bij onze eigen voorraad, ons eigen team ontwerpt of bouwt geen stands en hangt geen schermen of signing boven het hoofd op, en er is geen gepubliceerd standaard meerdaags tarief, allemaal eerlijk hieronder behandeld in plaats van vaag weggemoffeld in "totaalservice"-taal. Heeft je stand iets van deze lijst nodig, laat het ons weten: we kunnen nagaan of een van onze leveranciers het kan verzorgen, als die er is.
+Malaga Event Gear levert audiovisuele verhuur voor de eigen stand van één exposant op een beurs in Malaga en de hele Costa del Sol: een scherm of beamer voor een productdemo, geluid op maat van de stand, een draadloze microfoon voor iemand die presenteert, en RGBW-sfeerverlichting, gekoppeld aan een echt pakket. LED-videowalls, touchscreens en kiosken horen niet bij onze eigen voorraad, ons eigen team ontwerpt of bouwt geen stands en hangt geen schermen of signing boven het hoofd op, en er is geen gepubliceerd standaard meerdaags tarief, allemaal eerlijk hieronder behandeld in plaats van vaag weggemoffeld in "totaalservice"-taal. Heeft je stand iets van deze lijst nodig, laat het ons weten: we kunnen nagaan of een van onze leveranciers het kan verzorgen, als die er is.
 
 ## Belangrijkste punten
 
@@ -59,6 +62,19 @@ Malaga Event Gear levert audiovisuele verhuur voor de eigen stand van één expo
 -   Onze beamer van 5000 lumen blijft afleesbaar met het licht van de hal aan, gemaakt voor een verlichte beursvloer in plaats van een verduisterde vertoningsruimte.
 -   Er is geen standaard meerdaags beurstarief gepubliceerd. We werken volgens een model van uitsluitend levering, met prijzen per evenement, en een meerdaagse boeking is een offerte op maat, geen verzonnen dagtarief.
 -   RGBW-sfeerverlichting zit standaard bij het Eco Pack en kan bij een groter pakket als toevoeging worden besproken. Zie [Sfeerverlichting voor de stand](#sfeerverlichting-voor-de-stand) hieronder.
+
+## Tv-schermen voor beursstands in Malaga
+
+Heeft je stand alleen een scherm nodig, dan hoef je geen volledig pakket te boeken. Vertel ons op welke beurs je staat en we maken een offerte voor alleen het scherm, met levering, installatie en ophalen. Het tv-scherm in onze eigen voorraad is een LED-scherm van 60 inch met een designvoet. Voor een ander formaat of meerdere schermen zoeken we de oplossing met onze leveranciers, als die er is.
+
+Voor de offerte hebben we vier gegevens nodig:
+
+-   **De beurs, je standnummer en je opbouwtijden.** Een scherm op een beurs moet werken voordat de hal opengaat, dus de installatie moet binnen de opbouwperiode passen.
+-   **Waar de wand van de stand van gemaakt is.** Modulaire panelen, timmerwerk en bedrukt doek vragen elk om een andere wandbevestiging, en de wand moet het gewicht dragen. Kan dat niet, dan komt het scherm op een vloerstandaard.
+-   **Waar het stopcontact zit.** Laat ons ook weten of er achter het paneel een doorgang voor de kabels is, want die is lastig toe te voegen als de stand eenmaal staat.
+-   **Wat je gaat laten zien.** Meestal is dat een laptop met een productdemo. Vertel ons of de video geluid heeft, dan houden we daar rekening mee.
+
+Zo werkten we op de [ECOC 2026](/blog/news-malaga-event-gear-supplies-display-screens-for-exhibitor-stands-at-ecoc-2026-in-malaga/): we kozen de bevestiging die paste bij de bouw van elke stand en lieten elk scherm klaar staan zodat de exposant een laptop kon aansluiten.
 
 ## Wat we leveren voor je eigen stand
 

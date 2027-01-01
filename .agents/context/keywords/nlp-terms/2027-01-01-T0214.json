@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-01",
+  "taskId": "#T0214",
+  "slug": "projector-rental",
+  "searchTerm": "projector rental Projector and Screen Rental for a Conference in Malaga",
+  "status": "partial",
+  "reason": "Read 3 pages, skipped search positions 2 and 5 (HTTP 410), 3 and 4 (PDF text unreadable), 6 (404), 8 (403), 9 (page does not cover the topic). Two other pages of the rank 3 site listed earlier were passed over for its conference package page. Results are mostly US and not localized to Spain.",
+  "serp": {
+    "query": "projector and screen rental for conference",
+    "localized": false,
+    "results": [
+      { "rank": 1, "url": "https://meetings.skift.com/?p=26594", "title": "CollaboCrate: Low Cost AV Rentals [AV Review]" },
+      { "rank": 2, "url": "https://www.rentacomputer.com/rentals/audio-visual/projectors/screens", "title": "www.rentacomputer.com" },
+      { "rank": 3, "url": "https://meetingtomorrow.com/projector-screen-package-rental/", "title": "meeting tomorrow logo" }
+    ]
+  },
+  "terms": [
+    { "term": "projectors", "kind": "entity", "seenIn": 3 },
+    { "term": "projection screen", "kind": "entity", "seenIn": 3 },
+    { "term": "lumens brightness", "kind": "related", "seenIn": 3 },
+    { "term": "HD resolution", "kind": "related", "seenIn": 3 },
+    { "term": "HDMI", "kind": "related", "seenIn": 3 },
+    { "term": "setup", "kind": "related", "seenIn": 3 },
+    { "term": "short throw projector", "kind": "entity", "seenIn": 2 },
+    { "term": "tripod screen", "kind": "entity", "seenIn": 2 },
+    { "term": "fast fold screen", "kind": "entity", "seenIn": 2 },
+    { "term": "screen size", "kind": "related", "seenIn": 2 },
+    { "term": "conferences", "kind": "entity", "seenIn": 2 },
+    { "term": "meeting rooms", "kind": "related", "seenIn": 2 },
+    { "term": "breakout sessions", "kind": "entity", "seenIn": 2 },
+    { "term": "hybrid events", "kind": "entity", "seenIn": 2 },
+    { "term": "microphones", "kind": "entity", "seenIn": 2 },
+    { "term": "VGA", "kind": "related", "seenIn": 2 },
+    { "term": "laptops", "kind": "entity", "seenIn": 2 },
+    { "term": "adapters", "kind": "related", "seenIn": 2 },
+    { "term": "throw distance", "kind": "related", "seenIn": 1 },
+    { "term": "ambient light", "kind": "related", "seenIn": 1 },
+    { "term": "wireless slide advancer", "kind": "entity", "seenIn": 1 },
+    { "term": "How do I match projector brightness to a room?", "kind": "question", "seenIn": 1 },
+    { "term": "Do projector rentals include screens?", "kind": "question", "seenIn": 1 },
+    { "term": "Which projector and screen package fits my audience?", "kind": "question", "seenIn": 1 },
+    { "term": "Who handles delivery and setup?", "kind": "question", "seenIn": 1 }
+  ],
+  "discarded": [
+    { "term": "CollaboCrate", "reason": "competitor name" },
+    { "term": "Meeting Tomorrow", "reason": "competitor name" },
+    { "term": "Rentacomputer", "reason": "competitor name" },
+    { "term": "daily weekly monthly rates", "reason": "pricing vocabulary" },
+    { "term": "next day air shipping", "reason": "another market, mail order rental" }
+  ]
+}

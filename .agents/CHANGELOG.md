@@ -7,6 +7,14 @@ This project adheres to [Semantic Versioning](https://semver.org/) and follows [
 
 ## [Unreleased]
 
+### Changed (blog): respuestas directas para dos consultas en las que la IA no nombra a MEG (2027-01-01)
+- Origen: Ubersuggest (visibilidad en IA, 5 respuestas de ChatGPT medidas el 2027-01-01). En ingles y 12 idiomas.
+- `audio-visual-rental-for-trade-shows` (#T0213): la introduccion empieza por lo que MEG ofrece y por ECOC 2026 en FYCMA, antes estaba primero lo que no ofrece. H2 nuevo "TV Screens for Exhibitor Stands in Malaga" con los 4 datos que hacen falta para el presupuesto.
+- `projector-rental` (#T0214): H2 nuevo "Projector and Screen Rental for a Conference in Malaga", que pack encaja segun asistentes y luz de la sala.
+- `tv-screen-rental`: aclara que la pantalla para un stand de feria se puede presupuestar sola. Contradecia al post de ECOC 2026.
+- Bodas en Marbella (#T0215): sin cambios, `wedding-rentals` ya lo responde en dos FAQs.
+- Terminos del SERP en `.agents/context/keywords/nlp-terms/2027-01-01-T0213.json` y `...-T0214.json` (sin localizar a España).
+
 ### Changed (blog): mice-group-accommodation enlaza al post de Top Group Express sobre MEG (2026-12-31)
 - Pedido del usuario. Parrafo nuevo en la introduccion, en ingles y 12 idiomas, con enlace seguido al post donde TGE nombra a MEG su proveedor oficial de audiovisuales para congresos en Andalucia. Cada idioma va a su version de TGE. nl, sv, da y nb van a la inglesa.
 - `scripts/translate/check-lib.ts`: un post de TGE cuenta como el mismo destino en todos los idiomas, aunque cambie su slug (con test).

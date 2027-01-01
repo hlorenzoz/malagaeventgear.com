@@ -3,8 +3,8 @@ title: "Messeteknik i Malaga, Spanien"
 description: "Messeteknik i Malaga, Spanien: lyd, mikrofon, skærm og lys til demoen på din egen stand, plus det vores eget lager ikke dækker."
 excerpt: "Messeteknik i Malaga, Spanien: lyd, mikrofon, skærm og lys til demoen på din egen stand, plus det vores eget lager ikke dækker."
 publishDate: "2026-09-27"
-updatedDate: "2026-12-31"
-sourceUpdated: "2026-12-31"
+updatedDate: "2027-01-01"
+sourceUpdated: "2027-01-01"
 ---
 
 <script>
@@ -12,6 +12,8 @@ sourceUpdated: "2026-12-31"
 	import { getImagesForPackage } from '$lib/data/gallery';
 	import InlineCTA from '$lib/components/blog/InlineCTA.svelte';
 </script>
+
+Malaga Event Gear udlejer messeteknik og AV-udstyr i Malaga, Spanien: tv-skærme, projektorer, lyd og mikrofoner, leveret og installeret på din stand. I september 2026 leverede og installerede vi displayskærmene på udstillernes stande på ECOC 2026 i FYCMA, byens messe- og kongrescenter.
 
 Søg efter messeteknik, og hvert resultat er en messebygger: LED-videovægge, skræddersyet standbyggeri og standdesign, aluminiumstrusskonstruktioner tilpasset en stand på 10x10, 20x20 eller en ø-stand, interaktive touchskærme og kiosker, udlejning af bærbare computere og udstyr til receptionen, opsætningshold samme dag i hele landet. Det er en rigtig branche, og det er ikke det, Malaga Event Gear er. Vores eget team bygger hverken stande eller truss, og der er ingen videovæg på vores eget lager.
 
@@ -21,6 +23,7 @@ Det, vi ærligt talt tilbyder, er smallere og, for de fleste udstillere, tætter
 
 -   [Kort overblik](#kort-overblik)
 -   [Det vigtigste](#det-vigtigste)
+-   [Tv-skærme til messestande i Malaga](#tv-skærme-til-messestande-i-malaga)
 -   [Det leverer vi til din egen messestand](#det-leverer-vi-til-din-egen-messestand)
 -   [Den ærlige grænse: det har vi ikke på lager til en messestand](#den-ærlige-grænse-det-har-vi-ikke-på-lager-til-en-messestand)
 -   [En skærm, der er let at læse i oplyst lokale, til din produktdemo](#en-skærm-der-er-let-at-læse-i-oplyst-lokale-til-din-produktdemo)
@@ -48,7 +51,7 @@ Det, vi ærligt talt tilbyder, er smallere og, for de fleste udstillere, tætter
 
 ---
 
-Malaga Event Gear leverer messeteknik til den enkelte udstillers egen stand på en messe i Malaga, Spanien, og hele Costa del Sol: en skærm eller projektor til en produktdemo, lyd tilpasset standens eget areal, en trådløs mikrofon til den, der præsenterer, og RGBW-stemningsbelysning, matchet med en rigtig pakke. LED-videovægge, touchskærme og kiosker findes ikke på vores eget lager, vores eget team designer eller fremstiller ikke stande og hænger ikke skærme eller skiltning op over hovedhøjde, og der findes ingen offentliggjort standardtakst per dag for flere dage, alt sammen behandlet klart nedenfor i stedet for udvisket i et vagt "helhedsløsning"-sprog. Har din stand brug for noget fra denne liste, så sig til: vi kan undersøge, om en af vores leverandører kan klare det, hvis der findes en.
+Malaga Event Gear leverer messeteknik til den enkelte udstillers egen stand på en messe i Malaga og hele Costa del Sol: en skærm eller projektor til en produktdemo, lyd tilpasset standens eget areal, en trådløs mikrofon til den, der præsenterer, og RGBW-stemningsbelysning, matchet med en rigtig pakke. LED-videovægge, touchskærme og kiosker findes ikke på vores eget lager, vores eget team designer eller fremstiller ikke stande og hænger ikke skærme eller skiltning op over hovedhøjde, og der findes ingen offentliggjort standardtakst per dag for flere dage, alt sammen behandlet klart nedenfor i stedet for udvisket i et vagt "helhedsløsning"-sprog. Har din stand brug for noget fra denne liste, så sig til: vi kan undersøge, om en af vores leverandører kan klare det, hvis der findes en.
 
 ## Det vigtigste
 
@@ -59,6 +62,19 @@ Malaga Event Gear leverer messeteknik til den enkelte udstillers egen stand på 
 -   Vores projektor på 5000 lumen forbliver læsbar med hallens eget lys tændt, bygget til et oplyst messegulv i stedet for et mørklagt fremvisningslokale.
 -   Der er ikke offentliggjort nogen standardtakst for flere dage. Vi arbejder kun med levering, prissat per enkeltevent, og en booking over flere dage er et individuelt tilbud, ikke en opdigtet dagstakst.
 -   RGBW-stemningsbelysning følger med som standard i Eco Pack og kan drøftes som tilkøb på en større pakke. Se [Stemningsbelysning til standen](#stemningsbelysning-til-standen) nedenfor.
+
+## Tv-skærme til messestande i Malaga
+
+Hvis din stand kun har brug for en skærm, behøver du ikke at booke en hel pakke. Fortæl os, hvilken messe du udstiller på, så giver vi et tilbud på skærmen alene, med levering, installation og afhentning. Tv-skærmen på vores eget lager er en LED-skærm på 60 tommer med designstativ. Til en anden størrelse eller flere skærme leder vi efter løsningen sammen med vores leverandører, hvis der findes en.
+
+Til tilbuddet skal vi bruge fire oplysninger:
+
+-   **Messen, dit standnummer og dine opbygningstider.** En skærm på en messe skal virke, før hallen åbner, så installationen skal passe ind i opbygningsperioden.
+-   **Hvad standens væg er lavet af.** Modulpaneler, snedkerarbejde og trykt stof kræver hver sit vægbeslag, og væggen skal kunne bære vægten. Kan den ikke det, kommer skærmen på et gulvstativ.
+-   **Hvor stikkontakten sidder.** Fortæl os også, om der er en vej til kablerne bag panelet, for den er svær at tilføje, når standen først er bygget.
+-   **Hvad du vil vise.** Som regel er det en bærbar computer med en produktdemo. Sig til, hvis videoen har lyd, så tager vi højde for det.
+
+Sådan arbejdede vi på [ECOC 2026](/blog/news-malaga-event-gear-supplies-display-screens-for-exhibitor-stands-at-ecoc-2026-in-malaga/): vi valgte beslaget ud fra, hvordan hver stand var bygget, og efterlod hver skærm klar, så udstilleren kunne tilslutte en bærbar computer.
 
 ## Det leverer vi til din egen messestand
 

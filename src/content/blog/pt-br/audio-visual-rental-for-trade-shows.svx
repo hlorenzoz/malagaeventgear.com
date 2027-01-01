@@ -3,8 +3,8 @@ title: "Material audiovisual para feira em Málaga, Espanha"
 description: "Material audiovisual para feira em Málaga, Espanha: som, microfone, tela e luz para a demo do seu estande, e o que o nosso estoque não cobre."
 excerpt: "Material audiovisual para feira em Málaga, Espanha: som, microfone, tela e luz para a demo do seu estande, e o que o nosso estoque não cobre."
 publishDate: "2026-09-27"
-updatedDate: "2026-12-31"
-sourceUpdated: "2026-12-31"
+updatedDate: "2027-01-01"
+sourceUpdated: "2027-01-01"
 ---
 
 <script>
@@ -12,6 +12,8 @@ sourceUpdated: "2026-12-31"
 	import { getImagesForPackage } from '$lib/data/gallery';
 	import InlineCTA from '$lib/components/blog/InlineCTA.svelte';
 </script>
+
+A Malaga Event Gear oferece aluguel de material audiovisual para feira em Málaga, Espanha: telas de TV, projetores, som e microfones, entregues e instalados no seu estande. Em setembro de 2026, fornecemos e instalamos as telas em estandes de expositores na ECOC 2026, na FYCMA, o centro de feiras e congressos da cidade.
 
 Procure material audiovisual para feira e todo resultado é de uma montadora de estandes: videowalls de LED, montagem de estandes sob medida e design de estande, estruturas de treliça de alumínio dimensionadas para um estande 10x10, 20x20 ou uma ilha, totens interativos e telas touch, aluguel de notebooks e equipamento para o balcão de credenciamento, equipes de montagem no mesmo dia em todo o país. Isso é um negócio de verdade, e não é o que a Malaga Event Gear é. Nossa própria equipe não constrói estandes nem treliça, e não existe videowall no nosso estoque próprio.
 
@@ -21,6 +23,7 @@ O que a gente faz de fato, com honestidade, é mais restrito e, para a maioria d
 
 -   [Resumo](#resumo)
 -   [Destaques](#destaques)
+-   [Telas de TV para estandes de expositores em Málaga](#telas-de-tv-para-estandes-de-expositores-em-málaga)
 -   [O que fornecemos para o seu estande](#o-que-fornecemos-para-o-seu-estande)
 -   [A linha honesta: o que não temos em estoque para um estande de feira](#a-linha-honesta-o-que-não-temos-em-estoque-para-um-estande-de-feira)
 -   [Uma tela legível em sala iluminada para a demonstração do seu produto](#uma-tela-legível-em-sala-iluminada-para-a-demonstração-do-seu-produto)
@@ -48,7 +51,7 @@ O que a gente faz de fato, com honestidade, é mais restrito e, para a maioria d
 
 ---
 
-A Malaga Event Gear fornece material audiovisual para o estande próprio de um único expositor em uma feira em Málaga, Espanha, e em toda a Costa del Sol: uma tela ou projetor para uma demonstração de produto, som dimensionado para o espaço do estande, um microfone sem fio para quem apresenta e iluminação RGBW ambiente, combinados com um pacote real. Videowalls de LED, telas touch e totens interativos não fazem parte do nosso estoque próprio, a nossa própria equipe não projeta nem fabrica estandes e não monta telas nem sinalização no alto, e não existe uma diária padrão publicada para vários dias, tudo tratado com clareza logo abaixo em vez de diluído numa linguagem vaga de "serviço completo". Se o seu estande precisar de algo dessa lista, nos avise: podemos verificar se um dos nossos fornecedores consegue cobrir, caso exista algum.
+A Malaga Event Gear fornece material audiovisual para o estande próprio de um único expositor em uma feira em Málaga e em toda a Costa del Sol: uma tela ou projetor para uma demonstração de produto, som dimensionado para o espaço do estande, um microfone sem fio para quem apresenta e iluminação RGBW ambiente, combinados com um pacote real. Videowalls de LED, telas touch e totens interativos não fazem parte do nosso estoque próprio, a nossa própria equipe não projeta nem fabrica estandes e não monta telas nem sinalização no alto, e não existe uma diária padrão publicada para vários dias, tudo tratado com clareza logo abaixo em vez de diluído numa linguagem vaga de "serviço completo". Se o seu estande precisar de algo dessa lista, nos avise: podemos verificar se um dos nossos fornecedores consegue cobrir, caso exista algum.
 
 ## Destaques
 
@@ -59,6 +62,19 @@ A Malaga Event Gear fornece material audiovisual para o estande próprio de um �
 -   Nosso projetor de 5000 lumens continua legível com as luzes do pavilhão acesas, feito para um piso de feira iluminado em vez de uma sala de projeção no escuro.
 -   Nenhuma diária padrão para vários dias é publicada. Trabalhamos só com entrega, com preço por evento único, e uma reserva de vários dias é um orçamento sob medida, não uma diária inventada.
 -   A iluminação RGBW ambiente já vem incluída no Eco Pack e pode ser combinada como adicional em um pacote maior. Veja [Iluminação ambiente para o estande](#iluminação-ambiente-para-o-estande) logo abaixo.
+
+## Telas de TV para estandes de expositores em Málaga
+
+Se o seu estande só precisa de uma tela, você não tem que reservar um pacote completo. Conte para a gente em qual feira você vai expor e fazemos um orçamento só para a tela, com entrega, instalação e retirada. A tela de TV do nosso estoque próprio é um LED de 60 polegadas com suporte de design. Para outro tamanho, ou para várias telas, procuramos a solução com os nossos fornecedores, se houver.
+
+Para o orçamento, precisamos de quatro dados:
+
+-   **A feira, o número do estande e os horários de montagem.** Uma tela em feira precisa funcionar antes de o pavilhão abrir, então a instalação tem que caber no período de montagem.
+-   **De que é feita a parede do estande.** Painéis modulares, marcenaria e tecido impresso pedem suportes de parede diferentes, e a parede precisa aguentar o peso. Se não aguentar, a tela fica em um suporte de chão.
+-   **Onde fica a tomada.** Diga também se há uma passagem para os cabos atrás do painel, porque é difícil acrescentar uma depois que o estande está montado.
+-   **O que você vai mostrar.** Normalmente é um notebook com uma demo do produto. Avise se o vídeo tem som, para a gente já prever isso.
+
+Foi assim que trabalhamos na [ECOC 2026](/blog/news-malaga-event-gear-supplies-display-screens-for-exhibitor-stands-at-ecoc-2026-in-malaga/): escolhemos o suporte de acordo com a construção de cada estande e deixamos cada tela pronta para o expositor conectar um notebook.
 
 ## O que fornecemos para o seu estande
 

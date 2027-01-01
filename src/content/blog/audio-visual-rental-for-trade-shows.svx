@@ -4,7 +4,7 @@ description: "Audio visual rental for trade shows in Malaga, Spain: sound, mic, 
 author: Hector Luis Lorenzo
 slug: audio-visual-rental-for-trade-shows
 publishDate: "2026-08-05"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-01"
 excerpt: "Audio visual rental for trade shows in Malaga, Spain: sound, mic, screen and lighting for your own stand's demo, plus what our own inventory doesn't cover."
 coverImage: https://cdn.malagaeventgear.com/blog/1266/volvo_mice_event_setup-scaled.webp
 categories: [Audio Visual Rental, Corporate & Enterprise, Events]
@@ -21,6 +21,8 @@ targetPage: "/blog/audio-visual-rental/"
 	import InlineCTA from '$lib/components/blog/InlineCTA.svelte';
 </script>
 
+Malaga Event Gear offers audio visual rental for trade shows in Malaga, Spain: TV screens, projectors, sound and microphones, delivered and installed on your exhibitor stand. In September 2026 we supplied and installed the display screens on exhibitor stands at ECOC 2026, held at FYCMA, the city's trade fair and congress venue.
+
 Search for audio visual rental for trade shows and every result is an exhibit house: LED video walls, custom booth fabrication and stand design, aluminum truss structures sized to a 10x10, 20x20 or island footprint, interactive touchscreens and kiosks, laptop and registration desk computer rental, nationwide same day setup crews. That is a real business, and it is not what Malaga Event Gear is. Our own crew does not build booths or truss, and there is no video wall in our own inventory.
 
 What we honestly do is narrower and, for most exhibitors, closer to what a single stand actually needs: the AV for your own stand's demo or presentation, not a full exhibit production build. A screen or projector for a product reel, sound sized to your stand's own footprint, a wireless microphone for a presenter, and ambient lighting for the area around it. If that is what you are looking for, [contact us](/contact/) with your stand size and what you want to show, and if what you actually need is a full booth build, this page tells you plainly where our own crew and inventory stop.
@@ -29,6 +31,7 @@ What we honestly do is narrower and, for most exhibitors, closer to what a singl
 
 -   [Brief Overview](#brief-overview)
 -   [Key Highlights](#key-highlights)
+-   [TV Screens for Exhibitor Stands in Malaga](#tv-screens-for-exhibitor-stands-in-malaga)
 -   [What We Provide for Your Own Stand](#what-we-provide-for-your-own-stand)
 -   [The Honest Line: What We Don't Stock for a Trade Show Booth](#the-honest-line-what-we-dont-stock-for-a-trade-show-booth)
 -   [A Lit Room Legible Screen for Your Product Demo](#a-lit-room-legible-screen-for-your-product-demo)
@@ -56,7 +59,7 @@ What we honestly do is narrower and, for most exhibitors, closer to what a singl
 
 ---
 
-Malaga Event Gear provides audio visual rental for a single exhibitor's own stand at a trade show or feria in Malaga, Spain, and the wider Costa del Sol: a screen or projector for a product demo, sound sized to the stand's own footprint, a wireless microphone for a presenter, and ambient RGBW lighting, matched to a real package. LED video walls, touchscreens and kiosks are not in our own inventory, our own crew does not design or fabricate booths or rig screens and signage overhead, and there is no standard published multi day rate, all covered plainly below rather than blurred into vague "full service" language. If your stand needs something from that list, tell us: we can find out whether one of our suppliers could handle it, if any can.
+Malaga Event Gear provides audio visual rental for a single exhibitor's own stand at a trade show or feria in Malaga and the wider Costa del Sol: a screen or projector for a product demo, sound sized to the stand's own footprint, a wireless microphone for a presenter, and ambient RGBW lighting, matched to a real package. LED video walls, touchscreens and kiosks are not in our own inventory, our own crew does not design or fabricate booths or rig screens and signage overhead, and there is no standard published multi day rate, all covered plainly below rather than blurred into vague "full service" language. If your stand needs something from that list, tell us: we can find out whether one of our suppliers could handle it, if any can.
 
 ## Key Highlights
 
@@ -67,6 +70,19 @@ Malaga Event Gear provides audio visual rental for a single exhibitor's own stan
 -   Our 5000 lumen projector stays legible with the hall's own lights on, built for a lit exhibition floor rather than a darkened screening room.
 -   No standard multi day trade show rate is published. We operate delivery only, single event pricing, and a multi day booking is a custom quote, not an invented day rate.
 -   RGBW ambient lighting comes standard on the Eco Pack and can be discussed as an addition on a larger package. See [Ambient Lighting for the Stand](#ambient-lighting-for-the-stand) below.
+
+## TV Screens for Exhibitor Stands in Malaga
+
+If a screen is all your stand needs, you do not have to book a full package. Tell us which trade fair you are exhibiting at and we quote the stand screen on its own, with delivery, installation and collection. The TV screen in our own inventory is a 60 inch LED display with a designer stand. For another screen size, or for several screens, we look for the solution with our suppliers, if there is one.
+
+To quote it, we need four details:
+
+-   **The fair, your stand number and your build up times.** An exhibition screen has to work before the hall opens, so the installation has to fit inside the build up window.
+-   **What the stand wall is made of.** Modular panels, carpentry and printed fabric each need a different wall mount, and the wall has to carry the weight. If it cannot, the screen goes on a floor stand.
+-   **Where the power point is.** Tell us too if there is a route for the cables behind the panel, because it is hard to add one once the stand is built.
+-   **What you will show.** Usually that is a laptop with a product demo. Tell us if the video has sound, so we can plan for it.
+
+That is how we worked at [ECOC 2026](/blog/news-malaga-event-gear-supplies-display-screens-for-exhibitor-stands-at-ecoc-2026-in-malaga/): we chose the mount for what each stand was built from and left every screen ready for the exhibitor to connect a laptop.
 
 ## What We Provide for Your Own Stand
 
